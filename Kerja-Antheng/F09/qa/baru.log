@@ -1,0 +1,33 @@
+00:00.031  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.2\5.2\datafiles\colormanagement\config.ocio
+D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\build_antheng.py:40: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  s.world.use_nodes=True
+00:02.031  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\build_antheng.py:81: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=D.materials.new(n);mats[n]=m;m.use_nodes=True
+RENDER baru_ISO
+00:05.969  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\baru_ISO.png'
+RENDER baru_DEPAN_ATAS
+00:08.469  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\baru_DEPAN_ATAS.png'
+RENDER baru_TAPAK
+00:10.578  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\baru_TAPAK.png'
+RENDER baru_ENTRY
+00:13.422  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\baru_ENTRY.png'
+RENDER baru_CASHIER
+00:16.250  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\baru_CASHIER.png'
+RENDER baru_WHITE
+00:19.078  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\baru_WHITE.png'
+RENDER baru_TRAY
+00:21.953  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\baru_TRAY.png'
+RENDER baru_COURT
+00:24.391  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\baru_COURT.png'
+RENDER baru_STEEL
+00:27.313  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\baru_STEEL.png'
+RENDER baru_PANEL
+00:29.969  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\baru_PANEL.png'
+RENDER baru_FRONT
+00:32.063  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\baru_FRONT.png'
+RENDER baru_K06
+00:34.703  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\baru_K06.png'
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

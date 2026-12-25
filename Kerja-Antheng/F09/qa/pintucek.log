@@ -1,0 +1,17 @@
+00:00.032  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.2\5.2\datafiles\colormanagement\config.ocio
+D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\build_antheng.py:43: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  s.world.use_nodes=True
+00:01.907  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\build_antheng.py:88: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=D.materials.new(n);mats[n]=m;m.use_nodes=True
+RENDER cek_PINTU
+00:08.813  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\cek_PINTU.png'
+RENDER cek_ENTRY
+00:14.250  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\cek_ENTRY.png'
+RENDER cek_KELUAR
+00:19.172  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\cek_KELUAR.png'
+RENDER cek_ISO
+00:23.844  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\cek_ISO.png'
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

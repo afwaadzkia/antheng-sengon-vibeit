@@ -1,0 +1,6 @@
+ID,Status,Dasar,Tindak lanjut
+area-a,Simulasi halaman terbuka,TT-H01 TT-H03 U3,Periksa batas pengamatan staf di lapangan
+area-b,Simulasi kelompok duduk teduh depan belakang dan selasar,TT-T01 TT-T03 U1 U3 U8,Periksa kemampuan staf mengamati bersama sebelum mengesahkan ID
+LANDMARK_CASHIER,Patokan saja,TT-K01 TT-K06 U4 U7,Ukur dari sekat dapur dan cek ujung antrean
+Tanpa ID,Selubung indoor tamu U3 U4 dan dapur U4,Konfirmasi fungsi ruang dari tim tanpa ukuran,Jangan aktifkan titik pilih
+Tanpa ID,Parkir akses tangga jalur bersama dan akses kamar mandi,U1 U5 U6 U7 U8 U9,Tetap bebas dari pemilihan

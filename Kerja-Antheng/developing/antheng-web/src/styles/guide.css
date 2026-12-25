@@ -1,0 +1,103 @@
+.guide {
+  min-height: 100vh;
+}
+
+.guide__bar {
+  background: var(--tinta);
+  color: var(--krem);
+}
+
+.guide__bar .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 20px;
+  min-height: 64px;
+}
+
+.guide__bar strong {
+  font: 800 1.125rem/1.3 var(--judul);
+}
+
+.guide__bar nav {
+  display: flex;
+  margin-inline: -12px;
+}
+
+.guide__bar nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 12px;
+  font: 600 1rem/1.2 var(--judul);
+}
+
+.guide__bar :focus-visible,
+.guide #lokasi :focus-visible {
+  outline-color: var(--kuning);
+  box-shadow: none;
+}
+
+.guide h1 {
+  max-width: 12ch;
+  font-size: clamp(2.75rem, 1.4rem + 5vw, 6.5rem);
+}
+
+.guide__intro {
+  display: grid;
+  gap: 18px;
+}
+
+.guide__intro p,
+.guide__intro address,
+.guide__list p {
+  max-width: 56ch;
+}
+
+.guide__waiting li {
+  padding: 14px 18px;
+  border-left: 8px solid var(--kuning);
+  background: var(--beton-terang);
+  font: 600 1.0625rem/1.4 var(--judul);
+}
+
+.guide__waiting li + li {
+  margin-top: 8px;
+}
+
+.guide h3 {
+  margin-bottom: 6px;
+  font-size: 1.5rem;
+}
+
+.guide__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 28px 40px;
+  margin-block: 28px;
+}
+
+.guide__list li {
+  padding-top: 14px;
+  border-top: 3px solid var(--tinta);
+}
+
+.guide #menu {
+  background: var(--kuning);
+}
+
+.guide #lokasi {
+  background: var(--hijau);
+  color: var(--krem);
+}
+
+.guide #lokasi .button {
+  border-color: var(--kuning);
+  background: var(--kuning);
+  color: var(--tinta);
+}
+
+.guide address {
+  font: 600 1.25rem/1.45 var(--judul);
+}

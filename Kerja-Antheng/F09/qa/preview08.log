@@ -1,0 +1,29 @@
+00:00.031  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.2\5.2\datafiles\colormanagement\config.ocio
+D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\build_antheng.py:44: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  s.world.use_nodes=True
+00:01.812  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\build_antheng.py:89: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=D.materials.new(n);mats[n]=m;m.use_nodes=True
+D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\build_antheng.py:89: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=D.materials.new(n);mats[n]=m;m.use_nodes=True
+RENDER pbr_CVO
+00:10.031  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\pbr_CVO.png'
+RENDER pbr_PARKIR_TIMUR
+00:12.562  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\pbr_PARKIR_TIMUR.png'
+RENDER pbr_PARKIR_DUA
+00:15.078  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\pbr_PARKIR_DUA.png'
+RENDER pbr_TAMAN
+00:17.484  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\pbr_TAMAN.png'
+RENDER pbr_ISO
+00:19.890  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\pbr_ISO.png'
+RENDER pbr_COURT
+00:22.469  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\pbr_COURT.png'
+RENDER pbr_PANEL
+00:24.969  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\pbr_PANEL.png'
+RENDER pbr_CASHIER
+00:27.469  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\pbr_CASHIER.png'
+RENDER pbr_MOBIL
+00:29.797  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\pbr_MOBIL.png'
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

@@ -1,0 +1,221 @@
+00:00.031  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.2\5.2\datafiles\colormanagement\config.ocio
+D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\build_antheng.py:40: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  s.world.use_nodes=True
+00:02.937  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\build_antheng.py:84: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=D.materials.new(n);mats[n]=m;m.use_nodes=True
+TOPO ['HIT_B', 43, 172, 0, 0, 0, 0]
+TOPO ['HIT_A', 40, 160, 0, 0, 0, 0]
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+21:37:54 | INFO: Starting glTF 2.0 export
+21:37:54 | INFO: Extracting primitive: ((16.6, 0.2, 0.38), 'plaster')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((10.6, 0.2, 0.38), 'plaster')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((6.233145273455449, 0.185, 0.06), 'wood')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((2.8672468257895063, 0.185, 0.06), 'wood')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((8.185, 0.185, 0.06), 'wood')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((4.8, 0.33999999999999986, 0.09), 'tile')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Kisi_depan_0
+21:37:54 | INFO: Primitives created: 2
+21:37:54 | INFO: Extracting primitive: Kisi_depan_1
+21:37:54 | INFO: Primitives created: 2
+21:37:54 | INFO: Extracting primitive: ((14.0, 2, 0.065), 'grout')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Papan_dua_kaki
+21:37:54 | INFO: Primitives created: 3
+21:37:54 | INFO: Extracting primitive: Paving_1
+21:37:54 | INFO: Primitives created: 3
+21:37:54 | INFO: Extracting primitive: ((6.233145273455449, 0.062, 0.045), 'slate')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((2.8672468257895063, 0.062, 0.045), 'slate')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((8.185, 0.062, 0.045), 'slate')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((6.233145273455449, 0.16, 0.86), 'plaster')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((2.8672468257895063, 0.16, 0.86), 'plaster')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((8.185, 0.16, 0.86), 'plaster')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((0.036, 0.036, 0.326), 'alloy')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Lite_Chair_Outdoor
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Lite_Stool
+21:37:54 | INFO: Primitives created: 2
+21:37:54 | INFO: Extracting primitive: Lite_Table_Outdoor
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Lite_Chair_Bench
+21:37:54 | INFO: Primitives created: 3
+21:37:54 | INFO: Extracting primitive: Lite_Chair_Metal
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Lite_Chair_Panel
+21:37:54 | INFO: Primitives created: 2
+21:37:54 | INFO: Extracting primitive: Lite_Table_Bench
+21:37:54 | INFO: Primitives created: 4
+21:37:54 | INFO: Extracting primitive: Lite_Table_Metal
+21:37:54 | INFO: Primitives created: 2
+21:37:54 | INFO: Extracting primitive: Lite_Table_Panel
+21:37:54 | INFO: Primitives created: 4
+21:37:54 | INFO: Extracting primitive: ((20, 0.15, 2.62), 'plaster')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Lite_Batu_saluran
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((38.5, 0.3100000000000005, 0.23), 'concrete')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((1.35, 0.1, 2.04), 'void')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((1.02, 0.11, 1.55), 'ochre')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((1.052, 0.07, 1.58), 'warm')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Lite_Rak_R07
+21:37:54 | INFO: Primitives created: 4
+21:37:54 | INFO: Extracting primitive: ((1.68, 0.57, 0.156), 'tile')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((38.5, 0.33999999999999986, 0.05), 'void')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Dudukan_jalan_dugaan
+21:37:54 | INFO: Primitives created: 2
+21:37:54 | INFO: Extracting primitive: ((0.25, 0.25, 3.37), 'concrete')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((0.16, 11, 3.37), 'wood')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((14.0, 22, 0.08800000000000001), 'pebble')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: HIT_A
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: HIT_B
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Batas_kaca_dugaan
+21:37:54 | INFO: Primitives created: 4
+21:37:54 | INFO: Extracting primitive: ((0.176, 31, 3.25), 'plaster')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((6.24, 0.17, 3.25), 'concrete')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Lite_Baki
+21:37:54 | INFO: Primitives created: 2
+21:37:54 | INFO: Extracting primitive: Lite_Roti0
+21:37:54 | INFO: Primitives created: 2
+21:37:54 | INFO: Extracting primitive: Lite_Roti1
+21:37:54 | INFO: Primitives created: 2
+21:37:54 | INFO: Extracting primitive: Lite_Bangku_depan_kasir
+21:37:54 | INFO: Primitives created: 3
+21:37:54 | INFO: Extracting primitive: Lite_bottle
+21:37:54 | INFO: Primitives created: 2
+21:37:54 | INFO: Extracting primitive: Kasir_tujuh_panel
+21:37:54 | INFO: Primitives created: 5
+21:37:54 | INFO: Extracting primitive: Lite_Kipas_meja
+21:37:54 | INFO: Primitives created: 2
+21:37:54 | INFO: Extracting primitive: Lite_Kotak_bertutup
+21:37:54 | INFO: Primitives created: 2
+21:37:54 | INFO: Extracting primitive: Panel_belakang_netral
+21:37:54 | INFO: Primitives created: 5
+21:37:54 | INFO: Extracting primitive: Lite_pump
+21:37:54 | INFO: Primitives created: 2
+21:37:54 | INFO: Extracting primitive: Lite_terminal
+21:37:54 | INFO: Primitives created: 3
+21:37:54 | INFO: Extracting primitive: Sabuk_1
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Sabuk_2
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Sabuk_3
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Lite_Tiang
+21:37:54 | INFO: Primitives created: 3
+21:37:54 | INFO: Extracting primitive: Lite_Cup
+21:37:54 | INFO: Primitives created: 2
+21:37:54 | INFO: Extracting primitive: ((6.0, 26, 0.22), 'concrete')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((6.5, 31, 0.22), 'tile')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((6.0, 31, 0.22), 'concrete')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Lite_Motor
+21:37:54 | INFO: Primitives created: 6
+21:37:54 | INFO: Extracting primitive: ((38.5, 4.6, 0.065), 'grout')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Paving_0
+21:37:54 | INFO: Primitives created: 3
+21:37:54 | INFO: Extracting primitive: Paving_2
+21:37:54 | INFO: Primitives created: 3
+21:37:54 | INFO: Extracting primitive: Penanda_halaman_tanpa_teks
+21:37:54 | INFO: Primitives created: 4
+21:37:54 | INFO: Extracting primitive: Lite_Botani_Pangkas
+21:37:54 | INFO: Primitives created: 4
+21:37:54 | INFO: Extracting primitive: Lite_Botani_Ramping
+21:37:54 | INFO: Primitives created: 5
+21:37:54 | INFO: Extracting primitive: Lite_Botani_Jalan
+21:37:54 | INFO: Primitives created: 5
+21:37:54 | INFO: Extracting primitive: ((38.5, 36.25, 0.42), 'base')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((6.5, 31, 0.188), 'white')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((6.5, 31, 0.158), 'sheet')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((0.2, 31, 0.22), 'alloy')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((0.097, 31, 0.4), 'plaster')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((6, 0.1, 0.4), 'plaster')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((6, 31, 0.116), 'sheet')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Rusuk_sel
+21:37:54 | INFO: Primitives created: 2
+21:37:54 | INFO: Extracting primitive: Lite_Sorot
+21:37:54 | INFO: Primitives created: 4
+21:37:54 | INFO: Extracting primitive: ((26.0, 0.22, 0.22), 'plaster')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((26.24, 5.691162443648924, 0.083), 'sheet')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Lite_Rusuk
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Kisi_pijar
+21:37:54 | INFO: Primitives created: 3
+21:37:54 | INFO: Extracting primitive: Lite_Tanam
+21:37:54 | INFO: Primitives created: 3
+21:37:54 | INFO: Extracting primitive: ((26.16, 0.083, 0.42), 'white')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((26.14, 11.12, 0.094), 'white')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Gable
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((0.21, 26, 0.22), 'plaster')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Lite_Grid_rusuk_sambungan
+21:37:54 | INFO: Primitives created: 2
+21:37:54 | INFO: Extracting primitive: Lite_Hub
+21:37:54 | INFO: Primitives created: 2
+21:37:54 | INFO: Extracting primitive: Rotor
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Lite_Lis_Baja
+21:37:54 | INFO: Primitives created: 2
+21:37:54 | INFO: Extracting primitive: ((6.478238100749308, 26.24, 0.09), 'sheet')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Blok
+21:37:54 | INFO: Primitives created: 3
+21:37:54 | INFO: Extracting primitive: ((0.25, 0.25, 3.25), 'concrete')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((6, 0.15, 2.5), 'plaster')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: Lite_Cermin_cembung
+21:37:54 | INFO: Primitives created: 4
+21:37:54 | INFO: Extracting primitive: Jendela_menerus
+21:37:54 | INFO: Primitives created: 5
+21:37:54 | INFO: Extracting primitive: ((38.5, 35.6, 0.17), 'foundation')
+21:37:54 | INFO: Primitives created: 1
+21:37:54 | INFO: Extracting primitive: ((26.0, 11, 0.1), 'concrete')
+21:37:54 | INFO: Primitives created: 1
+21:37:55 | INFO: Finished glTF 2.0 export in 0.40306591987609863 s
+
+GLB 2518708
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

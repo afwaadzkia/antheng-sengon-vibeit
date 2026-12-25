@@ -1,0 +1,26 @@
+{
+  "mode": "demo",
+  "as_of": "2026-12-25T11:40:00Z",
+  "ttl_seconds": 600,
+  "intake_open": true,
+  "areas": [
+    {
+      "id": "area-a",
+      "name": "Area A",
+      "status": "open",
+      "observed_at": "2026-12-25T11:38:00Z",
+      "version": 1,
+      "needs_recheck": false,
+      "active": true
+    },
+    {
+      "id": "area-b",
+      "name": "Area B",
+      "status": "limited",
+      "observed_at": "2026-12-25T11:39:00Z",
+      "version": 2,
+      "needs_recheck": false,
+      "active": true
+    }
+  ]
+}

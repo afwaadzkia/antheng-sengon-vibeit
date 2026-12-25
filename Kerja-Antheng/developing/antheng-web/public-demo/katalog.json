@@ -1,0 +1,316 @@
+{
+  "version": 10,
+  "mode": "demo",
+  "illustrative": true,
+  "label": "Ilustrasi area · tata letak simulasi",
+  "manifest": "scene.json",
+  "credits": "sketchfab/kredit.md",
+  "camera": {
+    "projection": "orthographic",
+    "position": [
+      22.392252,
+      41.257999,
+      -55.338882
+    ],
+    "target": [
+      -6.25,
+      1.24,
+      -12.875
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "width": 63.0,
+    "height": 47.25
+  },
+  "poster": {
+    "width": 1600,
+    "height": 1200,
+    "origin": "top-left",
+    "pins": [
+      {
+        "node": "HIT_A",
+        "area_id": "area-a",
+        "uv": [
+          0.486668,
+          0.616616
+        ],
+        "world": [
+          -1.78,
+          -0.48,
+          -18
+        ]
+      },
+      {
+        "node": "HIT_B",
+        "area_id": "area-b",
+        "uv": [
+          0.340891,
+          0.499738
+        ],
+        "world": [
+          1.17,
+          0.012,
+          -5.95
+        ]
+      },
+      {
+        "node": "LANDMARK_CASHIER",
+        "area_id": null,
+        "uv": [
+          0.56283,
+          0.357674
+        ],
+        "world": [
+          -15.79,
+          1.03,
+          -5.81
+        ]
+      }
+    ]
+  },
+  "images": [
+    {
+      "id": "pintu",
+      "role": "pembuka",
+      "area_id": null,
+      "alt": "Akses serong melalui panel terang dan pagar berkisi, dengan parkir di depan.",
+      "sources": [
+        {
+          "src": "images/pintu-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 27604
+        },
+        {
+          "src": "images/pintu-1000.webp",
+          "width": 1000,
+          "height": 750,
+          "bytes": 79040
+        }
+      ]
+    },
+    {
+      "id": "masuk",
+      "role": "orientasi",
+      "area_id": null,
+      "alt": "Dari ambang masuk terlihat teras depan serta jalur ke kasir.",
+      "sources": [
+        {
+          "src": "images/masuk-1000.webp",
+          "width": 1000,
+          "height": 750,
+          "bytes": 51020
+        }
+      ]
+    },
+    {
+      "id": "halaman",
+      "role": "area",
+      "area_id": "area-a",
+      "alt": "Deretan meja dan kursi hitam mengapit jalur terbuka di halaman.",
+      "sources": [
+        {
+          "src": "images/halaman-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 36034
+        },
+        {
+          "src": "images/halaman-1000.webp",
+          "width": 1000,
+          "height": 750,
+          "bytes": 123696
+        }
+      ]
+    },
+    {
+      "id": "halaman-detail",
+      "role": "detail",
+      "area_id": "area-a",
+      "alt": "Bilah kursi dan meja berkaki logam di atas kerikil.",
+      "sources": [
+        {
+          "src": "images/halaman-detail-1000.webp",
+          "width": 1000,
+          "height": 750,
+          "bytes": 135592
+        }
+      ]
+    },
+    {
+      "id": "teras",
+      "role": "area",
+      "area_id": "area-b",
+      "alt": "Teras depan berplafon putih dengan kursi panel kayu.",
+      "sources": [
+        {
+          "src": "images/teras-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 19148
+        },
+        {
+          "src": "images/teras-1000.webp",
+          "width": 1000,
+          "height": 750,
+          "bytes": 56576
+        }
+      ]
+    },
+    {
+      "id": "teras-belakang",
+      "role": "detail",
+      "area_id": "area-b",
+      "alt": "Deretan bangku dekat jendela di bawah atap rangka baja.",
+      "sources": [
+        {
+          "src": "images/teras-belakang-1000.webp",
+          "width": 1000,
+          "height": 750,
+          "bytes": 80542
+        }
+      ]
+    },
+    {
+      "id": "selasar",
+      "role": "detail",
+      "area_id": "area-b",
+      "alt": "Selasar beratap di samping jendela ruang dalam.",
+      "sources": [
+        {
+          "src": "images/selasar-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 107650
+        }
+      ]
+    },
+    {
+      "id": "kasir",
+      "role": "patokan",
+      "area_id": null,
+      "alt": "Konter kasir berpanel kayu dengan jalur antre di depan.",
+      "sources": [
+        {
+          "src": "images/kasir-1000.webp",
+          "width": 1000,
+          "height": 750,
+          "bytes": 52628
+        }
+      ]
+    },
+    {
+      "id": "tangga",
+      "role": "orientasi",
+      "area_id": null,
+      "alt": "Tangga turun dari ujung kasir ke arah selasar.",
+      "sources": [
+        {
+          "src": "images/tangga-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 163048
+        }
+      ]
+    },
+    {
+      "id": "indoor",
+      "role": "suasana",
+      "area_id": null,
+      "alt": "Usulan ruang dalam dengan sofa hijau, meja kayu dan kursi di tepi jendela.",
+      "sources": [
+        {
+          "src": "images/indoor-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 33618
+        },
+        {
+          "src": "images/indoor-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 150776
+        }
+      ]
+    },
+    {
+      "id": "indoor-malam",
+      "role": "suasana",
+      "area_id": null,
+      "alt": "Pencahayaan hangat pada bilah plafon dan meja ruang dalam.",
+      "sources": [
+        {
+          "src": "images/indoor-malam-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 137172
+        }
+      ]
+    },
+    {
+      "id": "kopi",
+      "role": "suasana",
+      "area_id": null,
+      "alt": "Ilustrasi dua cangkir di meja kayu dengan sofa hijau.",
+      "sources": [
+        {
+          "src": "images/kopi-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 16870
+        },
+        {
+          "src": "images/kopi-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 62222
+        }
+      ]
+    },
+    {
+      "id": "parkir",
+      "role": "suasana",
+      "area_id": null,
+      "alt": "Ilustrasi parkir dengan motor kustom di depan pagar.",
+      "sources": [
+        {
+          "src": "images/parkir-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 141072
+        }
+      ]
+    },
+    {
+      "id": "halaman-malam",
+      "role": "suasana",
+      "area_id": null,
+      "alt": "Suasana malam di jalur halaman dan tepi teras.",
+      "sources": [
+        {
+          "src": "images/halaman-malam-1120.webp",
+          "width": 1120,
+          "height": 840,
+          "bytes": 93520
+        }
+      ]
+    },
+    {
+      "id": "atap",
+      "role": "orientasi",
+      "area_id": null,
+      "alt": "Atap menaungi sisi halaman dan menyisakan bagian tengah terbuka.",
+      "sources": [
+        {
+          "src": "images/atap-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 64116
+        }
+      ]
+    }
+  ]
+}

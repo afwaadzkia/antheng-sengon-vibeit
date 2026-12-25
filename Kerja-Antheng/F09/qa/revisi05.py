@@ -1,0 +1,85 @@
+from pathlib import Path
+p=Path(__file__).resolve().parent.parent/'src'
+def edit(a,b,c):
+ global t
+ i=t.index(a);j=t.index(b,i+len(a));t=t[:i]+c+t[j:]
+def change(a,b):
+ global t
+ assert a in t,a
+ t=t.replace(a,b)
+t=(p/'parameter.json').read_text()
+change('"steps": 2,','"steps": 2,\n  "stair_angle": 31,\n  "stair_width": 1.94,')
+change('"counter_offset": 0','"counter_offset": 1.86')
+(p/'parameter.json').write_text(t)
+t=(p/'build_antheng.py').read_text()
+change('preview-v07','preview-v08')
+change('cx=X+2.04+counter_offset','cx=X-kitchen_span+counter_offset')
+change("   cube('Tiang_depan_", "   if sg==-1 and i==3 and side==0:continue\n   cube('Tiang_depan_")
+change(" cube('Balok_depan_'+str(side),newroof,(mid,y,E+.11),(W,.22,.22)"," cube('Balok_depan_'+str(side),newroof,(mid-kitchen_span/2,y,E+.11),(W+kitchen_span,.22,.22)")
+change("slab('Lantai_galeri',gx,X,cut,back,T,.1+T","slab('Lantai_galeri',gx,X,cut,back,0,.1")
+change("slab('Lantai_dalam',ix,gx,cut,back,T,.1+T","slab('Lantai_dalam',ix,gx,cut,back,0,.1")
+change("group('OutdoorB',gx+1.57,y,T,0","group('OutdoorB',gx+1.57,y,0,0")
+change("  o.location.z-=front_rise\n elif", "  o.location.z-=front_rise+(T if o in (arch,roof1,inside,rinside) else 0)\n elif")
+change("cam('TANGGA',(X-.59,cut+1.24,1.46),(X-1.81,.08,.24),33)", """cam('TANGGA',(X-2.91,cut+1.31,1.05),(X-.5,.37,.34),31)
+cam('ARAH_TURUN',(X+1.98,-2.71,1.65),(X-1.31,1.61,.04),27)
+cam('AKSON_TANGGA',(X+3.2,cut+4.41,6.23),(X-1.5,-.45,.08),32)""")
+change("cam('AKSES_KM',(X+.71,1.12,1.32)","cam('AKSES_KM',(X-.59,1.69,1.32)")
+change("cam('SAMBUNG',(cx+4.9,-.68,1.57),(X-.22,3.85,1.2),28)","cam('SAMBUNG',(cx+6.91,-2.21,1.57),(X-1.41,3.85,.61),28)")
+change("cam('K06',(.14,-1.62,1.27)","cam('K06',(-6.21,-1.62,1.27)")
+change("cam('DAPUR',(-2.8,3.13,9.73),(cx,-3.9,1.22),24)","cam('DAPUR',(-7.82,4.4,8.21),(cx,-3.9,1.22),30)")
+change("cam('ENTRY',(0,-D0-.21,1.55),(-6.2,-6,1.24),24)","cam('ENTRY',(0,-D0-.21,1.55),(-6.2,-6.64,1.24),24)")
+change("cam('SELASAR',(X-2.01,cut+.38,T+1.6-front_rise)","cam('SELASAR',(X-2.01,cut+.38,1.6-front_rise)")
+change("((ix+gx)/2,y,E-.08-front_rise)","((ix+gx)/2,y,E-.08-front_rise-T)")
+change("stagefloor=cube", """for i in range(2):
+ light('Pantul_akses_kasir_'+str(i),'AREA',(-13,2.4+4.7*i,E-.29),(-13,2.4+4.7*i,0),95,3.4,(1,.93,.83))
+stagefloor=cube""")
+(p/'build_antheng.py').write_text(t)
+t=(p/'selasar.py').read_text()
+change("slab('Dapur_lantai',divider,X,-D0,0,0,.1,'grout',kitch)","slab('Lantai_Kasir',divider,X,-D0,0,0,.1,'concrete',front)")
+change("slab('Ruang_tertutup'","slab('Lantai_Dapur'")
+change("cube('Dapur_sisi_kasir',kitch,(X-.09,-D0/2,E/2),(.18,D0-.36,E),'plaster')","")
+change(",(divider+.079,X-2.69),(X-.82,X)","")
+change(",(X-2.69,X-.82)","")
+edit('for i in range(steps):',"cube('Dapur_lis'", """stairs=obj('Turun_kasir_ke_selasar',col='Architecture')
+sa=radians(stair_angle)
+run=V((-sin(sa),cos(sa)));lat=V((cos(sa),sin(sa)))
+head=V((X-.42,.73));lf=head-lat*stair_width/2;rt=head+lat*stair_width/2
+start=lf-run*lf.y/run.y;end=rt-run*rt.y/run.y
+def landing():
+ outline=[tuple(start),tuple(end),tuple(rt),tuple(lf)]
+ g.add([(a,b,z) for z in (-front_rise,0) for a,b in outline],[(3,2,1,0),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)],'concrete')
+part('Bordes_ujung_kasir',stairs,(0,0,0),'Site',landing,bev=.004)
+for i in range(steps):
+ z=-front_rise*i/steps
+ if i:
+  pt=head+run*((i-.5)*tread)
+  cube('Anak_tangga_'+str(i),stairs,(*pt,(z-front_rise)/2),(stair_width,tread,front_rise+z),'tile','Site',.006,sa)
+ pt=head+run*(i*tread-.035)
+ cube('Tepi_undak_'+str(i),stairs,(*pt,z+.001),(stair_width-.025,.028,.002),'grout','Site',.0005,sa)
+cube('Dapur_tutup',kr,(kx,ky,E+.292),(kw,kitchen_depth,.13),'sheet')
+cube('Plafon_kasir',kr,(kx,ky,E+.20),(kw,kitchen_depth,.054),'white')
+""")
+change("for x in (X-.25,gx+.16):","for x in (X-.25,gx+.16):")
+(p/'selasar.py').write_text(t)
+t=(p/'detail.py').read_text()
+change("(0,cx-X-.0585,0)","(0,cx-divider-.1365,0)")
+change("U-.94,1.08","U-1.19,1.85")
+change("L+1.31,1.03","L+1.31,1.03")
+change("(f+1.3,.82,0)","(f+.35,.82,0)")
+(p/'detail.py').write_text(t)
+t=(p/'deliver.py').read_text()
+change("if y>D0+court_width or x<X and y>0:expected=T","if y>D0+court_width and x>=X:expected=T")
+change("if y>D0:expected-=front_rise","if y>D0:expected-=front_rise")
+change("'TOP','TANGGA','PONDASI'","'TOP','TANGGA','ARAH_TURUN','AKSON_TANGGA','PONDASI'")
+change("'DEPAN_ATAS','TOP','TAPAK']","'DEPAN_ATAS','TOP','TAPAK','AKSON_TANGGA']")
+(p/'deliver.py').write_text(t)
+t=(p/'finish.py').read_text()
+change("['TOP','TANGGA','AKSES_KM','PONDASI','ISO']","['TOP','AKSON_TANGGA','ARAH_TURUN','TANGGA','CASHIER','ISO']")
+change("n in ['ISO','TOP'],qa","n in ['ISO','TOP','AKSON_TANGGA'],qa")
+(p/'finish.py').write_text(t)
+t=(p/'verify.py').read_text()
+change("-10.96","-15.79")
+change("('Antre',-8.9","('Antre',-13.9")
+change("('Dapur',-15,5)","('Dapur',-21,5)")
+change("('Tangga',-14.6,11.15)","('Tangga',-13.5,11.86)")
+(p/'verify.py').write_text(t)

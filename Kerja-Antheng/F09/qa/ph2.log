@@ -1,0 +1,24 @@
+grey_plaster_02 ['Diffuse', 'nor_dx', 'nor_gl', 'blend', 'gltf', 'Bump', 'arm', 'AO', 'Displacement', 'Rough', 'spec', 'mtlx']
+metal_plate_02 ['blend', 'AO', 'arm', 'Diffuse', 'Displacement', 'Metal', 'nor_dx', 'nor_gl', 'Rough', 'gltf', 'mtlx']
+concrete_floor_03 ['Diffuse', 'nor_dx', 'nor_gl', 'blend', 'gltf', 'arm', 'AO', 'Displacement', 'Rough', 'mtlx']
+brushed_concrete_03 ['Diffuse', 'nor_dx', 'nor_gl', 'blend', 'gltf', 'arm', 'Rough', 'Displacement', 'AO', 'mtlx']
+concrete_wall_005 ['Diffuse', 'nor_dx', 'nor_gl', 'blend', 'gltf', 'arm', 'Rough', 'AO', 'Displacement', 'mtlx']
+brushed_concrete_04 ['blend', 'AO', 'arm', 'Diffuse', 'Displacement', 'nor_dx', 'nor_gl', 'Rough', 'gltf', 'mtlx']
+nor_gl.jpg 1151266 1151266
+Rough.jpg 914332 914332
+nor_gl.jpg 1114382 1114382
+Diffuse.jpg 1184196 1184196
+nor_gl.jpg 1105067 1105067
+Diffuse.jpg 864087 864087
+Rough.jpg 911772 911772
+Diffuse.jpg 892099 892099
+Diffuse.jpg 772312 772312
+nor_gl.jpg 758971 758971
+nor_gl.jpg 636432 636432
+Rough.jpg 626062 626062
+Diffuse.jpg 625917 625917
+Rough.jpg 544906 544906
+Rough.jpg 530188 530188
+nor_gl.jpg 183264 183264
+Rough.jpg 209767 209767
+Diffuse.jpg 508624 508624

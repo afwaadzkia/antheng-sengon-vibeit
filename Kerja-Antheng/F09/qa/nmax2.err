@@ -1,0 +1,12 @@
+D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\pustaka.py:68: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=D.materials.new('SF_NMAX_'+m);mat.use_nodes=True
+Traceback (most recent call last):
+  File "D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\pustaka.py", line 123, in <module>
+    for t in sys.argv[sys.argv.index('--')+1:]:load(t)
+                                               ~~~~^^^
+  File "D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\pustaka.py", line 83, in load
+    me.uv_layers.active.data[li].uv=(min(.923,max(.112,.49-.451*yy)),min(.887,max(.16,.033+zz*.78)))
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'data'
+
+Error: script failed, file: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\pustaka.py', exiting.

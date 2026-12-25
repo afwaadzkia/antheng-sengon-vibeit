@@ -1,0 +1,60 @@
+00:03.375  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\sketchfab\M3.png'
+00:04.531  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\sketchfab\Ninja.png'
+00:06.578  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\sketchfab\CVO.png'
+M3 Material.002 [0.0, 0.0, 0.0, 1.0] 0.0 1.0
+M3 Material.003 [0.013, 0.013, 0.013, 1.0] 0.0 1.0
+M3 Material.015 [0.0, 0.175, 0.067, 1.0] 0.48609670996665955 0.31542953848838806
+M3 Material.016 [0.0, 0.0, 0.0, 1.0] 0.0 1.0
+M3 Material.017 [0.013, 0.013, 0.013, 1.0] 0.0 0.9100949764251709
+M3 Material.018 [1.0, 0.071, 0.071, 1.0] 0.0 0.8040408492088318
+M3 Material.019 [0.8, 0.8, 0.8, 1.0] 0.0 0.8040408492088318
+M3 Material.020 [0.0, 0.0, 0.0, 1.0] 0.0 0.0
+M3 Material.029 [1.0, 1.0, 1.0, 1.0] 0.0 0.8211145401000977
+Plane.006_Material.029_0 (6.332, -1.529, -0.374)
+Plane.006_Material.016_0 (6.41, -1.529, -0.373)
+Plane.005_Material.029_0 (8.182, -1.529, -0.374)
+Plane.005_Material.016_0 (8.104, -1.529, -0.373)
+Plane.004_Material.029_0 (8.182, 1.33, -0.374)
+Plane.004_Material.016_0 (8.104, 1.33, -0.373)
+Plane.003_Material.029_0 (6.332, 1.33, -0.374)
+Plane.003_Material.016_0 (6.41, 1.33, -0.373)
+Plane.002_Material.020_0 (7.257, 0.368, 0.419)
+Plane.002_Material.019_0 (7.257, -2.049, -0.043)
+Plane.002_Material.018_0 (7.257, 2.073, 0.045)
+Plane.002_Material.017_0 (7.257, 0.226, -0.302)
+Plane.002_Material.016_0 (7.257, -0.133, -0.016)
+Plane.002_Material.015_0 (7.257, -0.063, 0.015)
+Plane.002_Material.003_0 (7.257, -0.507, 0.303)
+Plane.002_Material.002_0 (7.257, -0.43, 0.308)
+DIM M3 <Vector (2.0116, 4.7600, 1.4512)>
+Ninja bem2_color_black [0.156, 0.4, 0.083, 1.0] 0.25 0.5629919767379761
+Ninja bem2_diffuse [0.089, 0.08, 0.08, 1.0] 1.0 0.800000011920929
+Ninja bem2_headlight_halogen [0.0, 0.0, 0.0, 1.0] 0.0 1.0
+Ninja bem2_metallic [0.8, 0.8, 0.8, 1.0] 0.6499999761581421 0.4000000059604645
+Ninja bem2_taillights [0.0, 0.0, 0.0, 1.0] 0.0 1.0
+Ninja bem2_windows [0.0, 0.0, 0.0, 1.0] 0.0 0.05000000074505806
+Object_9 (0.288, 0.158, 0.629)
+Object_47 (0.746, 0.022, 0.289)
+Object_45 (0.755, 0.061, 0.285)
+Object_42 (0.709, 0.101, 0.51)
+Object_40 (0.383, 0.212, 0.928)
+Object_38 (0.503, 0.174, 0.767)
+Object_34 (-0.166, 0.303, 0.071)
+Object_30 (-0.639, 0.041, 0.306)
+Object_28 (-0.639, 0.075, 0.298)
+Object_25 (-0.527, 0.2, 0.371)
+Object_23 (-0.541, 0.064, 0.351)
+Object_20 (0.793, 0.191, 0.763)
+Object_18 (-0.857, 0.225, 0.896)
+Object_15 (0.695, 0.238, 0.95)
+Object_13 (-0.011, 0.204, 0.788)
+Object_11 (0.009, 0.12, 0.553)
+DIM Ninja <Vector (2.0744, 0.8214, 1.1865)>
+CVO material [0.8, 0.8, 0.8, 1.0] 0.0 0.5
+Object_6 (-0.308, 0.004, 0.082)
+Object_5 (-0.614, 0.0, -0.051)
+Object_4 (0.376, 0.005, -0.178)
+DIM CVO <Vector (2.5500, 0.9907, 1.0895)>
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

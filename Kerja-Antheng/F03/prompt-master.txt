@@ -1,0 +1,369 @@
+# Prompt master • Pemodelan lengkap Warkop Antheng Sengon di Blender
+
+Kerjakan perintah ini sebagai satu penugasan produksi 3D, dari pembacaan referensi sampai pemeriksaan berkas akhir. Bertindak sebagai pemodel arsitektur, seniman lingkungan 3D dan penanggung jawab optimasi aset web. Komunikasikan hasil dalam bahasa Indonesia.
+
+**Objek** — Warkop Antheng Sengon, Jl. Mayjend Sungkono No. 59, Jombang.  
+**Tujuan** — pengunjung dapat mengenali ruang, membedakan halaman dan teras, menemukan patokan kasir, serta memilih area pada diorama.  
+**Hasil utama** — satu master Blender yang detail dan dapat diedit, satu turunan ringan untuk Three.js, poster, render pembanding, dan laporan bukti. Selesaikan pemodelan yang bisa dikerjakan sekarang meskipun survei belum lengkap.
+
+## 1. Apa yang dianggap selesai
+
+Buat objek tiga dimensi yang bisa diperiksa dari dekat, dari atas dan dari tinggi mata. Bentuk utama, ketebalan, sambungan, bahan, bayangan kontak dan posisi setiap benda harus masuk akal pada ketiga jarak. Saat kamera mendekat ke meja, bibir permukaan, kerangka, kaki dan hubungan dengan lantai harus terbaca. Saat kamera menjauh, hierarki ruang harus tetap jelas. Jangan memakai bidang foto sebagai pengganti bangunan.
+
+Gunakan dua tingkat detail dari sumber geometri yang sama.
+
+- **Master Blender.** Pertahankan semua detail yang didukung foto, termasuk bagian bawah atap, sambungan logam, tepi furnitur, lubang pada blok, perubahan elevasi, pajangan dan vegetasi. Simpan objek berulang sebagai modul yang bisa direvisi bersama. Anggaran file web tidak membatasi master ini.
+- **Turunan web.** Buat dari salinan master. Pertahankan denah, siluet, jalur, lubang besar, patokan dan bidang pilih. Sederhanakan detail kecil bila perbedaannya tidak terbaca pada kamera penggunaan. Buktikan dengan perbandingan sebelum dan sesudah.
+- **Kejujuran rekonstruksi.** Detail yang tidak terlihat tetap berstatus dugaan. Jika bagian penting terhalang, buat bentuk sementara yang terpisah dan mudah diganti. Jangan mengarang fungsi ruangan, kapasitas, ukuran pasti atau layanan.
+
+Ruang lingkup hanya produksi aset. Gabungkan pekerjaan F03 dan F09 dengan pemeriksaan masukan F08 di tengah. Lakukan seluruh tahap yang tersedia tanpa menunggu perintah baru di tiap tahap. Jangan mengubah kode React, logika reservasi, aset aplikasi lain atau repositori publik. Jangan memublikasikan hasil.
+
+## 2. Persiapan kerja dan perlindungan berkas
+
+1. Cari `Antheng-VibeIT/MULAI.html`. Jika bahan masih berupa `Antheng-Sengon-React-VibeIT.zip`, ekstrak ke folder privat baru. Pertahankan struktur folder. Gunakan folder hasil ekstraksi sebagai akar jalur referensi di bawah.
+2. Baca `AGENTS.md`, `03-Blender/Produksi.md`, `03-Blender/Objek.csv`, `04-Integrasi/scene.simulasi.json`, `04-Integrasi/Diorama.md`, `07-Referensi/Panduan.md` dan `07-Referensi/Indeks-46.csv`. Cari hasil F02, F03, F08 dan F09 dalam ruang kerja tim. Berikan prioritas pada koreksi lapangan yang jelas sumber, tanggal dan lokasinya.
+3. Periksa versi Blender, berkas aktif, perubahan yang belum disimpan, objek yang sudah ada, kamera, mesin render dan lokasi kerja. Gunakan Blender MCP jika tersedia. Alternatifnya jalankan Blender yang terpasang dengan skrip `bpy` di proses terpisah. Periksa kompatibilitas API dengan versi yang benar-benar dipakai.
+4. Kerjakan di file khusus Antheng. Jangan menutup pekerjaan pengguna, membersihkan seluruh scene aktif atau menyimpan di atas master lama. Jika ada hasil sebelumnya, buka salinan revisi terakhir yang layak, catat bagian yang sudah baik dan perbaiki hanya bagian yang memerlukan perubahan. Hindari duplikat saat skrip dijalankan lagi.
+5. Simpan versi bertahap. Untuk operasi yang berisiko merusak topologi, simpan salinan sebelum menerapkan modifier, menggabungkan objek atau mengurangi poligon. Simpan skrip yang benar-benar dipakai jika proses dibangun secara prosedural.
+6. Jika Blender tidak dapat dijalankan, hasilkan `build_antheng.py` yang mencakup bentuk, material, kamera, render dan ekspor, beserta cara menjalankannya pada file baru. Uji sintaks jika bisa. Jelaskan bagian yang belum dieksekusi. Jika gambar tidak dapat dibuka, lanjutkan sketsa dari deskripsi dengan label eksplisit. Jangan membuat berkas .blend atau .glb palsu.
+
+## 3. Pemeriksaan referensi sebelum membuat bentuk
+
+Buka gambar aktual menggunakan kolom jalur dari indeks. Periksa 46 berkas satu per satu bila tersedia. Gunakan lembar kontak untuk mengenali pola, lalu lihat ukuran asli saat membaca profil atau sambungan. Laporkan berkas hilang. Sampul video hanya membuktikan apa yang tampak dalam bingkai itu. Jangan mengaku membaca seluruh video dari sampulnya.
+
+Buat `referensi.csv` dengan satu baris per ID berisi status terbuka, arah pandang relatif, elemen yang terlihat, elemen tertutup, patokan yang cocok, konflik dan keputusan. Jika beberapa gambar menunjukkan elemen yang sama, cocokkan minimal dua ciri seperti susunan kolom dan garis lantai sebelum menghubungkan ruang. Dua unggahan berbeda belum tentu dua sudut independen.
+
+Urutan kekuatan bukti adalah ukuran yang dicatat di lokasi, foto tim terkini, beberapa sudut visual yang saling mendukung, satu gambar parsial, lalu asumsi kerja. Jangan gunakan citra Google Maps 3D, Earth atau Street View untuk menentukan geometri. Jangan membawa unsur gerai lain ke model Sengon.
+
+### 3.1 Tampak jalan, parkiran dan halaman
+
+| ID | Yang harus dibaca | Cara menggunakannya |
+| --- | --- | --- |
+| TT-D01 | Garis atap malam, posisi motor terhadap pagar, deretan pohon dan cahaya memanjang | Tentukan urutan bidang dari jalan ke bangunan. Kedua ujung atap belum tampak utuh. |
+| TT-D02 | Potongan huruf menyala di depan motor, tepi batu, pagar dan kolom di belakang | Tentukan kedalaman relatif papan dan pagar. Abaikan pantulan tulisan terbalik. |
+| TT-D03 | Paving parkir, saluran di tepi jalan, pohon besar, dinding batas dan atap segitiga di kanan | Cek arah jalur dan tepian. Pisahkan massa tetangga yang kepemilikannya belum jelas. |
+| TT-H01 | Paving kotak di depan kamera, batas kerikil, baris meja, lorong dan pagar jauh | Jadikan pembanding utama untuk sumbu pandang halaman serta susunan baris. |
+| TT-H02 | Sudut halaman, dua arah atap, kolom, meja rendah dan kursi berbilah | Tentukan modul meja-kursi dan hubungan dua sisi teras. |
+| TT-H03 | Lorong di antara barisan kursi dan tulisan di atas pagar | Periksa kedalaman dan jarak antarkelompok. Jangan samakan tulisan ini dengan papan jalan. |
+| TT-H04 | Pohon yang dipangkas, bayangan atap, meja dan jalur tepi | Cek ruang kosong dekat pohon dan pertemuan paving dengan kerikil. |
+| TT-H05 | Pohon ramping, bangku di tepi, perbedaan warna permukaan malam hari | Pisahkan bahan dari efek lampu. |
+| TT-H06 | Siluet pohon bercabang, bidang meja dan cahaya di ujung halaman | Cek siluet malam dan patokan orientasi. |
+| TT-H07 | Sudut dekat meja hitam, batang kaki, bilah kursi, ukuran butir relatif | Tentukan bentuk kaki dan tekstur, tanpa menyalin properti pribadi di meja. |
+
+### 3.2 Dua jenis teras
+
+| ID | Elemen | Keputusan pemodelan |
+| --- | --- | --- |
+| TT-T01 | Plafon putih lebar, lantai abu, kolom di tepi, meja bangku berbentuk panel | Tentukan batas naungan, ritme kolom dan bagian bawah meja. |
+| TT-T02 | Kursi berwarna kayu dengan sudut lembut, kaki berupa panel dan kelompok duduk yang saling berhadapan | Baca kurva profil samping, ruang kosong di bawah dudukan dan arah lorong. |
+| TT-T03 | Atap gelap berusuk, rangka terang, deretan jendela mendatar, kursi logam pucat dan kursi kayu | Bedakan kedua sisi jalur. Baca lubang pegangan, profil tepi panel dan bentuk meja dari objek paling dekat. |
+| TT-T04 | Titik lampu malam tersusun, sisi meja dan baris bangku | Periksa arah deret lampu dan furnitur. Jangan jadikan kursi anak sementara sebagai inventaris tetap. |
+| TT-T05 | Tepi meja depan, penyekat vertikal dan pandangan panjang ke sisi berpanel | Cek ruang lutut dan arah garis pandang dari posisi duduk. |
+| TT-T06 | Kisi logam, rusuk atap, kipas, lampu berbentuk silinder dan sisi kolom terbuka | Modelkan perangkat yang benar-benar tampak, lengkap dengan kedudukan pemasangannya. |
+
+### 3.3 Konter, antrean dan detail kecil
+
+| ID | Elemen | Hal yang perlu dibangun |
+| --- | --- | --- |
+| TT-K01 | Konter tampak lebar, meja atau bangku panjang di depan, pola plafon, tulisan dinding dan bukaan samping | Tentukan garis horizontal dominan. Pisahkan bidang yang dekat kamera dari muka konter. |
+| TT-K02 | Panel kayu berbingkai terang, huruf timbul, tiang logam bulat dan sabuk gelap | Tentukan pembagian panel, posisi dasar tiang dan kedalaman huruf bila berizin. |
+| TT-K03 | Konter dilihat menyudut, rangka antrean, terminal kecil dan kipas | Baca urutan objek dari depan ke belakang. |
+| TT-K04 | Kisi pencahayaan putih, bidang metalik, baris botol dan cahaya hangat di bawah meja | Pisahkan bagian yang memancarkan cahaya dari permukaan yang memantulkannya. |
+| TT-K05 | Sambungan panel, susunan wadah, dispenser pompa dan bidang kerja | Modelkan lapisan kayu serta pengulangan bentuk kecil yang terlihat dari jarak sedang. |
+| TT-K06 | Pandangan dari kursi, tepi konter, kolom beton, sisi terbuka dan bangunan seberang | Periksa arah pandang keluar. Jangan menyimpulkan fungsi bangunan di seberang. |
+| TT-B01 | Papan kuning persegi panjang berkaki dua, pagar berlubang, bangku logam dan tepian putih | Bentuk ketebalan papan, dudukan, lubang pagar serta hubungan dengan kerikil. |
+| TT-B02 | Papan dinding kuning, bidang gelap di kanan, lampu sorot, perubahan level | Cek jarak ke dinding dan anak tangga. Hindari menebak apakah bidang gelap merupakan kaca, cermin atau bukaan. |
+| TT-B03 | Cermin cembung pada kolom, bingkai, pelindung atas dan rangka di belakang | Gunakan hanya untuk bentuk serta pemasangan. Jangan mengukur denah dari pantulan. |
+| TT-B04 | Baki kayu berisi roti dalam kemasan serta kotak bertutup | Baca bibir baki, takikan pegangan dan bahan meja. |
+| TT-B05 | Tampak serong baki, sisi dalam, pegangan memanjang, tutup dan kemasan | Cek kedalaman baki, tumpukan dan jarak antarbenda. Hindari membuat seluruh meja menjadi satu etalase kaca besar. |
+
+### 3.4 Pemeriksaan silang Instagram
+
+**Perhatian khusus.** Pada paket ini sebagian keterangan indeks merujuk pada momen lain dalam video. Sampul IG-R01 yang tersimpan memperlihatkan halaman, pagar dan tulisan. Sampul IG-R02 memperlihatkan konter dan antrean. Untuk geometri, utamakan isi gambar yang benar-benar terbuka. Jika rekaman tersedia kemudian, catat waktu pengamatan secara terpisah.
+
+| ID | Gunakan untuk | Batas interpretasi |
+| --- | --- | --- |
+| IG-R01 | Pohon tipis, kursi hitam, bidang pagar terang dan tulisan di sisi halaman | Teks alamat di layar bukan papan fisik. |
+| IG-R02 | Konter pada malam hari, pembagian panel dan langit-langit bercahaya | Hindari menempatkan rak atau AC hanya karena tercantum di indeks video. |
+| IG-R03 | Lorong teras beratap baja, deret kursi warna terang dan kayu, lampu sorot dan kipas | Cocokkan dengan TT-T03 dan TT-T06. |
+| IG-R04 | Lebar plafon putih, bukaan tepi dan hubungan kolom dengan deretan kursi | Jangan menggunakan jumlah pengunjung untuk menebak kapasitas. |
+| IG-R05 | Pertemuan atap dan selasar, tepi halaman saat hujan, posisi bangku bulat | Bedakan efek basah dari sifat bahan saat kering. |
+| IG-R06 | Hubungan paving, bangku beralas bundar, kursi logam dan teras seberang | Gunakan sebagai cek pandangan malam. |
+| IG-R07 | Muka balok, kolom, sorot dekat kolom, jalur paving, cermin dan bidang rak terang | Cocokkan dengan TT-B03 sebelum menempatkan aksesorinya. |
+| IG-R08 | Jalur paving saat hujan dan pohon pangkas | Lokasi perlu dicocokkan. Jangan menjadikannya bukti tunggal. |
+| IG-R09 | Pohon besar, deret motor, batas pagar dan atap terang | Lokasi perlu dicocokkan. Prioritaskan TT-D01 hingga TT-D03 untuk sisi depan. |
+
+### 3.5 Foto konstruksi
+
+Gunakan kesepuluh berkas ini sebagai riwayat bentuk. Bila berbeda, kondisi akhir yang terkonfirmasi harus mengalahkan arsip.
+
+| ID | Petunjuk struktur | Yang perlu dihindari |
+| --- | --- | --- |
+| IG-P01 | Arah bentang atap, pagar berlubang dan batas rendah | Menganggap susunan blok lama masih sama |
+| IG-P02 | Pertemuan dua atap, deret kolom dan perbedaan level | Menyalin jumlah anak tangga tanpa pembanding akhir |
+| IG-P03 | Arah batas lahan dan massa tetangga | Menganggap tembok tetangga bagian dari gerai |
+| IG-P04 | Proporsi koridor dan kedalaman bukaan | Mengumumkan fungsi toilet atau musala dari teks saja |
+| IG-P05 | Plafon rata dan lebar bukaan | Menambahkan ruang privat yang belum dibuktikan |
+| IG-P06 | Arah lahan kosong dan pembatas | Mengisi area dengan meja biliar berdasarkan label historis |
+| IG-P07 | Garis sisi bangunan dan sumbu tiang | Menyimpulkan ruang permainan sudah beroperasi |
+| IG-P08 | Hubungan pohon, tepi parkir dan garis kolom | Memastikan posisi akses sekarang tanpa foto baru |
+| IG-P09 | Hubungan tepi atap dengan halaman dan pohon muda | Mengunci ukuran vegetasi pada periode konstruksi |
+| IG-P10 | Rangka utama, batang penghubung dan pertemuan atap | Menyalin perancah, pekerja atau peralatan sementara |
+
+## 4. Sistem ukuran, file dan susunan objek
+
+### 4.1 Kalibrasi
+
+Gunakan meter dengan +Z ke atas. Titik nol di tengah ambang masuk sementara pada tinggi lantai acuan. +Y menunjuk ke dalam sebagai konvensi kerja. Catat apakah arah tersebut sudah dikonfirmasi. Simpan sumbu kamera dan penunjuk arah di koleksi pembantu yang tidak diekspor.
+
+1. Petakan garis yang sama pada setidaknya dua sudut. Gunakan sumbu kolom, ujung konter, tepi paving dan titik sudut atap. Bedakan perspektif tinggi mata dengan kamera ortografis produk.
+2. Tetapkan satu modul pengulangan, misalnya jarak dua sumbu kolom pada bentang yang sama. Jika ada hasil pengukuran, gunakan kedua titik yang benar-benar diukur. Jika belum ada, gunakan satuan kerja relatif dan beri label dugaan pada semua panjang turunannya.
+3. Gunakan ukuran kedua pada arah berbeda sebagai pemeriksaan silang. Jangan menerapkan rasio piksel dari latar depan ke objek di kejauhan. Jangan membaca tinggi dari pantulan cermin cembung, efek lensa atau foto yang dipotong.
+4. Pada setiap foto acuan utama, tandai sedikitnya tiga patokan yang terlihat. Cocokkan posisi kamera dan panjang fokus sebelum mengubah ukuran bangunan. Jika garis vertikal sudah sejajar tetapi ujung atap masih meleset, periksa kedalaman atau lokasi kolom. Jangan meregangkan seluruh model untuk memperbaiki satu foto.
+5. Bila bukti berlawanan, simpan dua alternatif pada koleksi privat, sebutkan perbedaannya, pilih versi dengan dukungan terbanyak dan ekspor hanya satu versi. Daftar pertanyaan lapangan harus menyebut bukti spesifik yang akan membedakannya.
+
+### 4.2 Parameter yang dapat diubah
+
+Buat induk pengaturan `CTRL_SITE` atau konfigurasi skrip yang menghasilkan perubahan nyata pada geometri. Gunakan nama berikut atau padanan yang terdokumentasi.
+
+| Kelompok | Parameter | Hal yang harus ikut berubah |
+| --- | --- | --- |
+| Tapak | `court_width`, `court_depth`, `entry_width`, `entry_offset` | Batas tapak, posisi akses, jalur dan target pilihan |
+| Lantai | `paver_pitch`, `gravel_inset`, `walkway_width`, `terrace_level` | Pola sambungan, tepi dan perbedaan tinggi |
+| Struktur | `bay_spacing`, `column_size`, `eave_height`, `roof_pitch`, `overhang` | Kolom, balok, tepi atap dan penempatan lampu |
+| Furnitur | `seat_width`, `seat_height`, `table_height`, `row_pitch`, `aisle_gap` | Jarak modul dan ruang kosong antarfurnitur |
+| Kasir | `counter_length`, `counter_depth`, `counter_height`, `counter_offset` | Panel, permukaan atas, etalase dan batas antrean |
+| Tampak depan | `fence_pitch`, `sign_offset`, `parking_depth` | Pagar, papan dan jarak ke tepi jalan |
+
+Simpan `asumsi-geometri.csv` dengan kolom parameter, nilai, satuan, status, ID bukti, titik awal, titik akhir, alasan, komponen terdampak dan cara memeriksa ulang. Bila menggunakan generator, pisahkan masukan dari nilai turunan. Uji perubahan satu bentang di salinan, periksa pengaruhnya, lalu pulihkan nilai semula. Hindari objek yang melayang setelah revisi.
+
+### 4.3 Struktur scene
+
+| Koleksi | Isi | Ketentuan |
+| --- | --- | --- |
+| `Site` | Alas, saluran, tepian, jalur, paving dan kerikil | Pisahkan tapak permanen dari alas pajangan. |
+| `Architecture` | Kolom, dinding, bukaan, atap, plafon dan struktur | Sediakan grup per sayap. Pertahankan kolom saat atap dibuka. |
+| `Furniture` | Prototipe serta salinan kursi, meja, bangku dan konter | Gunakan nama jenis, lokasi dan urutan yang stabil. |
+| `Fixtures` | Lampu, kipas, papan, etalase, cermin dan penanda antrean | Hubungkan ke objek induk yang tepat agar perangkat tidak menggantung saat atap dibuka. |
+| `Plants` | Batang, percabangan, tajuk dan pangkal | Bedakan vegetasi halaman dari pepohonan jalan. |
+| `Guide` dan `Pick` | Grup area, patokan dan bidang interaksi | Hanya node kontrak yang boleh menghubungkan area ke aplikasi. |
+| `Camera` dan `Lighting` | Kamera produk, kamera pencocokan, lampu render | Hanya untuk master dan poster kecuali dibutuhkan eksplisit. |
+| `Ref_Private` dan `QA` | Foto acuan tertaut, alat ukur, anotasi, alternatif dan pembanding | Jangan sertakan dalam render publik, GLB atau tekstur terkemas. |
+
+Utamakan nama objek deskriptif seperti `Chair_Outdoor_Slat_01`. Beri origin di telapak kaki untuk furnitur, pangkal untuk tanaman dan titik penghubung untuk perangkat. Pisahkan objek statis dari bagian yang bergerak. Koleksi membantu pengelolaan, sedangkan hubungan parent menentukan hierarki ekspor.
+
+## 5. Pemodelan detail per bagian
+
+Mulai dengan volume polos. Render versi tanpa tekstur, cocokkan dengan foto, lalu bangun detail di bawah. Periksa apakah bagian tertutup tetap masuk akal saat atap disembunyikan atau kamera diputar.
+
+### 5.1 Tapak, jalan dan parkir
+
+- Buat potongan tapak yang bersih dengan sisi vertikal dan bevel halus. Bedakan sisi potongan diorama dari tembok sungguhan. Rapikan pertemuan permukaan dan hindari lembaran datar tanpa ketebalan di tepi.
+- Pada bagian depan yang tampak, bentuk bibir jalan, perubahan tinggi, tepi saluran dan lapisan batu. Gunakan kontur sederhana untuk batu besar yang memengaruhi siluet. Buat variasi kecil lewat material. Pertahankan bukaan saluran jika terlihat.
+- Buat bidang paving parkiran dengan grid yang dipotong batas aktual. Modelkan transisi di mulut akses. Beri arah nat sesuai perspektif foto. Sisakan ruang kosong agar jalur masuk tetap terlihat.
+- Bila motor diperlukan untuk memahami skala, gunakan objek ilustratif terpisah yang dapat dimatikan. Modelkan roda, pelek, jok, bodi sederhana, setang, dua spion dan penyangga. Gunakan beberapa pose parkir yang wajar tanpa merek atau pelat. Jangan menyalin kerumunan atau mengubah jumlah ilustratif menjadi kapasitas.
+- Pohon besar sisi jalan, pagar, batas saluran, papan nama dan bangunan belakang harus memiliki kedalaman masing-masing. Pisahkan atap pelana atau bangunan di sekitar parkir yang belum terbukti bagian dari Antheng.
+
+### 5.2 Pagar, fasad dan akses
+
+- Buat modul bilah dengan ketebalan, jarak negatif, rangka penahan dan tiang batas. Gunakan pengulangan terkontrol, lalu sesuaikan modul ujung. Jangan membuat satu dinding polos selama celah pagar masih terlihat pada tampilan dekat.
+- Bedakan bagian terang yang menyala dari permukaan berwarna terang yang terkena lampu. Papan depan, tulisan di ujung halaman dan papan kuning di bagian dalam merupakan objek terpisah. Buat alas, penyangga atau jarak ke bidang belakang bila ada bukti.
+- Bila tulisan depan terpotong, buat dudukan dan proporsi sementara. Jangan merekonstruksi bentuk huruf asli dari pantulan. Gunakan tipografi berizin untuk penamaan jika disetujui. Pertahankan opsi tanpa logo.
+- Prioritaskan bentuk bukaan, tinggi relatif pagar dan hubungan jalan ke halaman. Jangan menambah gerbang monumental, pintu ganda, tangga atau ramp hanya untuk mempercantik tampilan. Simpan komponen akses yang belum terkonfirmasi di grup revisi tersendiri.
+
+### 5.3 Halaman, material lantai dan pohon
+
+- Bentuk paving dari modul persegi berdasarkan TT-H01. Atur garis nat, bevel kecil, perbedaan kekasaran dan variasi rona terbatas. Gunakan geometri pada tepi terpotong dan sudut dekat. Paving berulang yang jauh dapat memakai tekstur buatan sendiri.
+- Bentuk hamparan kerikil terpisah. Jaga agar tepi dan kedalamannya relatif terhadap paving tidak menyebabkan tumpang tindih. Gunakan variasi butiran lewat tekstur dan normal. Tambahkan sedikit butir tiga dimensi hanya di tepi yang terlihat dekat. Jangan menyebar batu mesh ke seluruh tapak.
+- Sisakan lorong memanjang antarkelompok kursi dan jalur melintang. Bandingkan arah baris di TT-H01 dengan pandangan serong TT-H02. Perlakukan furnitur lepas sebagai susunan contoh yang bisa dipindah.
+- Gunakan setidaknya dua profil vegetasi bila didukung gambar, yaitu pohon bertajuk ramping dan batang pangkas bercabang. Bentuk batang mengecil ke atas, cabang memiliki asal yang jelas, daun berkumpul dalam rumpun berukuran berbeda. Tambahkan batas lubang tanam atau pangkal hanya jika tampak. Hindari pohon kembar dengan rotasi seragam.
+- Cek dari kamera produk bahwa tajuk tidak menutup kasir atau batas dua area. Atur sudut kamera atau sederhanakan kepadatan daun lebih dahulu sebelum memindahkan pohon yang posisinya terverifikasi.
+
+### 5.4 Kolom, balok, dinding dan atap
+
+- Buat satu modul bentang yang mencakup sumbu kolom, penampang, muka balok dan garis tepi. Cocokkan titik pertemuan dengan lantai. Tambahkan bevel tipis pada sudut beton yang menangkap cahaya. Buat bagian kaki atau kepala berbeda hanya jika terlihat.
+- Bentuk dinding dengan ketebalan. Potong bukaan nyata dan tambahkan sisi dalam, ambang, kusen serta pembagi. Pada jendela memanjang, ikuti urutan bidang transparan, buram atau reflektif yang terbaca. Jangan memperlihatkan ruangan rekaan melalui kaca.
+- **Teras plafon putih.** Bentuk bidang bawah kontinu, ketebalan bibir, pertemuan dengan balok, dan modul lampu tanam yang memiliki cincin, ceruk serta bidang diffuser. Sesuaikan posisi deret lampu dengan perspektif TT-T04.
+- **Teras rangka terbuka.** Bentuk lapisan lembaran gelap berusuk, rangka utama, batang melintang yang lebih kecil, bibir profil serta ujung sambungan. Buat rusuk aktual di tepian dekat. Gunakan pola material pada sisi jauh. Jangan menerapkan plafon putih ke sisi ini.
+- **Perangkat atas.** Buat dudukan, batang gantung, hub, baling-baling tipis dengan sudut konsisten dan ruang bebas putar untuk kipas yang terbaca. Buat rumah lampu silinder, braket, mulut reflektor dan lensa untuk sorot di rangka. Hubungkan ke balok, bukan ke udara.
+- **Bukaan atap.** Pisahkan penutup, plafon dan perangkat yang memang menempel padanya dari struktur penyangga tetap. Buat satu kontrol untuk keadaan tertutup, terangkat, dan tersembunyi. Jangan merusak orientasi awal. Uji dari bawah agar tidak ada lampu, kipas atau perangkat yang melayang.
+
+### 5.5 Seluruh keluarga furnitur
+
+Bangun satu contoh lengkap dari tiap jenis di bawah. Periksa profil depan, samping dan tiga perempat sebelum menyebarkannya. Bila ada ciri yang tidak tampak, gunakan konstruksi paling sederhana yang dapat direvisi. Baut tersembunyi dan detail fiktif tidak perlu ditambahkan.
+
+| Objek | Detail master Blender | Pemeriksaan |
+| --- | --- | --- |
+| Kursi luar hitam | Bentuk rangka pipa dengan lekukan kontinu di sudut, bilah vertikal terpisah pada punggung, bilah duduk, kaki melengkung menyentuh lantai dan lengan bila terlihat. | Celah bilah harus tembus. Cek siluet samping pada TT-H02 serta TT-H07. |
+| Meja hitam luar | Permukaan gelap tipis tetapi memiliki ketebalan, radius sudut kecil, rangka bawah, kaki pipa dan silang penopang bila terlihat. | Jangan menyeragamkan tipe berkaki lurus dan melengkung. Cocokkan TT-H01 dengan TT-H07. |
+| Kursi panel kayu | Bentuk kontur samping sebagai panel tebal yang membentuk kaki, potongan lengkung di bawah, dudukan, punggung membulat di sudut dan takikan pegangan jika terlihat. Buat warna lapisan tepi sedikit lebih terang. | Cocokkan TT-T02 dan TT-T03. Pertahankan celah negatif di bawah lengan dan dudukan. |
+| Meja rendah teras | Buat bagian atas gelap dengan tepi tipis, sisi panel kayu, penyangga silang atau panel tengah sesuai foto. | Periksa ruang antara lutut, kaki meja dan kursi berhadapan. |
+| Bangku panjang | Buat papan atas, panel penyangga ujung, pembagi vertikal berulang dan rongga di bawah. Bedakan bangku dari meja panjang berdasarkan tinggi relatif dan arah duduk. | Cek TT-T01, TT-T04 dan TT-T05 dari sisi panjang. |
+| Kursi logam pucat | Bentuk kaki ramping, rangka sandaran, permukaan duduk dan ruang terbuka pada punggung sesuai IG-R03. | Baris kursi sejalan dengan bidang jendela, tidak menutupi lorong. |
+| Meja tepi jendela | Gunakan permukaan memanjang atau modul meja terpisah sesuai bukti. Tambahkan ketebalan dan rangka penopang. | Bandingkan batas modul dengan pembagi jendela. |
+| Bangku bundar logam | Buat cakram dudukan, bibir bawah, kaki pipa dan pengaku bila terbaca. | Pastikan bentuk dudukan tidak tampak sebagai bola. Periksa IG-R06 dan TT-B01. |
+| Blok berlubang di tepi | Bentuk susunan muka blok, perforasi tembus pada sisi dekat dan lapisan dudukan di atasnya bila terlihat. | Cocokkan kedalaman dan rongga dari TT-B01. Jangan menamai semua pembatas sebagai tempat duduk. |
+
+Atur susunan berdasarkan modul hasil pengamatan. Pertahankan variasi kecil rotasi dan jarak yang diperlihatkan foto. Jika memakai variasi acak, gunakan nilai awal tetap agar hasil dapat diulang. Uji benturan kaki dan permukaan furnitur serta jarak ke kolom. Sisakan ruang untuk berjalan menuju setiap kelompok. Hilangkan objek yang memotong jalur akibat duplikasi otomatis.
+
+### 5.6 Konter dan area antre
+
+1. **Bentuk utama.** Susun volume alas, sisi pendek, muka konter yang terbagi panel, bidang kerja tipis yang sedikit menjorok, tepian, dan sambungan sudut. Ikuti pembagian panel yang terlihat dari TT-K01 dan TT-K02. Sisi yang tidak terekam cukup ditutup dengan bahan senada.
+2. **Panel kayu.** Bedakan bingkai dan isi panel melalui perbedaan kedalaman, lebar lis serta orientasi serat. Tambahkan garis bayangan di bawah muka meja. Jangan melukis seluruh panel sebagai satu gambar datar.
+3. **Bidang belakang.** Buat pembagian lembaran abu metalik, garis sambungan dan dudukan huruf timbul. Jika penggunaan merek telah diizinkan, buat bentuk huruf sesuai sumber yang tersedia dengan ketebalan dan jarak dari dinding. Jika belum, gunakan pelat netral yang mudah diganti. Jangan menyalin pantulan tulisan pada plafon sebagai tulisan kedua.
+4. **Pencahayaan.** Bentuk rangka kotak tipis dan panel diffuser putih di atas konter. Terangkan bagian yang menyala secara terpisah dari material rangka. Buat versi lampu tepi bawah meja bila didukung TT-K04. Pertahankan detail panel kayu saat lampu menyala.
+5. **Antrean.** Modelkan tiang silindris mengilap, tutup, alas bundar bertingkat, konektor dan sabuk gelap yang sedikit melendut. Gunakan sudut TT-K02 dan TT-K03 untuk menyusun jalur. Sisakan bukaan layanan. Semua alas harus benar-benar menapak.
+6. **Peralatan.** Modelkan terminal sebagai badan, layar gelap dan dudukan. Jika terlihat, tambahkan kipas meja dengan alas, badan motor, pelindung dan bilah sederhana. Buat dispenser pompa, wadah bertumpuk, botol atau gelas seperlunya. Pisahkan tutup, leher dan badan benda yang terbaca pada kamera dekat. Hindari teks pembayaran, data transaksi dan merek pihak ketiga.
+7. **Pajangan roti.** Buat baki beralas, bibir kayu, lubang pegangan membulat dan sisi dalam. Buat beberapa bentuk roti ilustratif dengan variasi warna panggang serta kemasan tipis pada master. Gunakan tutup transparan hanya pada wadah yang memperlihatkannya. Jangan menganggapnya bukti menu atau stok sekarang.
+8. **Hubungan ruang.** Cek konter melalui kamera TT-K06. Letakkan kolom dan bukaan sebagai pembanding. Jalur masuk dan jalur antre jangan saling mengunci hanya karena susunan foto diambil dari sudut berbeda.
+
+### 5.7 Ruang dalam, penanda dan detail identitas
+
+- Jika ada foto terverifikasi yang cukup, susun batas ruang dalam, kusen, bukaan, pertemuan plafon dengan dinding, rak dan material bidang belakang. IG-R07 memberi petunjuk bidang rak yang diterangi. Modelkan jarak antarambalan, panel samping dan sumber cahaya yang memang terlihat. Gunakan siluet benda netral untuk isi rak yang terlalu kecil untuk dikenali.
+- Untuk batas ruang yang tidak terlihat, gunakan bidang penutup netral terpisah. Tidak perlu membuat denah dapur, ruang privat atau jalur fasilitas tambahan berdasarkan keterangan media sosial saja.
+- Untuk TT-B01 buat kotak papan kuning bertepi tipis dan dua penopang. Untuk TT-B02 buat panel menempel atau berjarak sedikit dari dinding sesuai bayangan, dengan sorot di atas dan efek cahaya terbatas di belakang. Bedakan kedua objek ini dari tulisan pagar halaman dan papan dekat jalan.
+- Buat cermin cembung TT-B03 dari permukaan bulat melengkung dangkal, cincin luar, pelindung di atas dan braket belakang yang bertumpu pada kolom. Gunakan kilau yang mengikuti sudut pandang. Jangan menempelkan foto orang atau latar pada permukaan cermin.
+- Tambahkan detail kecil hanya pada lokasi yang terbukti. Semua elemen harus memiliki titik tumpu. Jangan memakai kabel, baut atau papan acak untuk menutupi area yang belum diketahui.
+
+## 6. Topologi, UV dan bahan
+
+**Geometri.** Gunakan volume tertutup untuk benda padat, permukaan tipis dengan ketebalan yang terlihat di tepi, dan cukup segmen pada lengkung agar tidak tampak bersudut di kamera dekat. Pertahankan garis lurus pada komponen bangunan. Pakai sudut tajam dan normal halus sesuai bentuk. Periksa normal terbalik, skala negatif setelah pencerminan, muka ganda, titik lepas, bidang bertumpuk, lubang yang tak disengaja dan distorsi saat triangulasi. Pertahankan perforasi yang memang bagian desain.
+
+**Detail permukaan.** Arahkan serat kayu sepanjang papan. Letakkan jahitan UV di sisi yang tidak dominan. Periksa regangan dengan pola kotak sementara, lalu lepas pola tersebut. Gunakan kepadatan tekstur yang konsisten untuk benda sejenis. Beri batas aman antarbagian atlas. Simpan UV terpisah bila diperlukan untuk hasil baking. Gunakan tekstur orisinal, prosedural atau berlisensi dan simpan sumbernya.
+
+**Nilai awal untuk uji artistik.** Rentang berikut hanya titik awal material pada skala 0–1. Bandingkan pada cahaya netral dan sesuaikan. Jangan mengklaimnya sebagai ukuran fisik material gerai.
+
+| Bahan | Metallic | Roughness awal | Detail yang perlu terlihat |
+| --- | --- | --- | --- |
+| Beton dan plester | 0 | 0,65–0,90 | Perbedaan halus pada pori, tepi kolom dan sambungan. Hindari noda hitam besar. |
+| Paving | 0 | 0,70–0,90 | Nat sedikit lebih gelap, perbedaan warna antarmodul terkendali. |
+| Kerikil | 0 | 0,75–0,95 | Butir terbaca dekat kamera, tidak menjadi pola bergaris dari jauh. |
+| Besi dicat gelap | 0 pada cat utuh | 0,35–0,60 | Sorotan memanjang mengikuti lengkungan pipa dan celah kursi. |
+| Baja tanpa cat atau krom | 1 pada logam terbuka | 0,15–0,45 | Pantulan terkontrol pada tiang antrean dan rangka. |
+| Kayu berlapis | 0 | 0,35–0,60 | Arah serat, ketebalan lapisan sisi dan highlight lembut. |
+| Kaca dan cermin | Sesuai teknik bahan | 0,03–0,20 | Kaca memiliki transparansi dan tepi. Cermin mempunyai pantulan. Sediakan bahan cadangan web yang ringan. |
+| Papan kuning bercat | 0 | 0,30–0,55 | Tetap kuning saat terang. Pisahkan versi memancarkan cahaya. |
+| Daun dan kulit kayu | 0 | 0,55–0,90 | Bedakan tajuk dan batang melalui bentuk serta variasi rona. |
+
+Gunakan bahan berbasis Principled BSDF yang sederhana untuk jalur ekspor. Panggang efek prosedural yang diperlukan ke tekstur milik tim dan periksa hasil impor. Perlakukan peta warna sebagai warna dan peta angka seperti normal, roughness dan metallic sebagai data. Jangan memanggang sorotan kamera, bayangan isi ruang dari atap yang bisa diangkat, warna status atau logo yang belum diizinkan ke lantai. Hindari ketergantungan pada efek khusus Blender untuk keterbacaan objek di web.
+
+## 7. Kamera, pencahayaan dan pemeriksaan visual
+
+### 7.1 Kamera tetap yang harus disiapkan
+
+| Nama | Tujuan | Framing yang diperiksa |
+| --- | --- | --- |
+| `CAM_ISO` | Poster interaktif 4:3 | Ortografis, azimut awal 45° dan elevasi sekitar 35° di atas bidang tanah. Sisakan margin sekitar 8% di tepi bingkai. Dua area dan kasir terlihat. |
+| `CAM_TOP` | Audit denah | Tegak lurus ke bawah. Perlihatkan jalur, batas area, perabot dan posisi bidang pilih pada salinan QA. |
+| `CAM_FRONT` | Fasad | Perspektif lurus dari seberang jalan. Tampilkan tepi kiri-kanan, pagar dan akses. Tandai sebagai ilustrasi selama belum ada foto utuh. |
+| `CAM_ENTRY` | Orientasi tamu | Dari ambang masuk menghadap ke dalam. Tinggi mata awal 1,55 m hanya sebagai setelan kamera. |
+| `CAM_COURT` | TT-H01 dan TT-H03 | Jaga perbandingan paving, kerikil, lorong dan pagar di ujung. |
+| `CAM_WHITE` | TT-T01 dan TT-T02 | Lihat plafon putih, kelompok duduk dan barisan kolom. |
+| `CAM_STEEL` | TT-T03 dan TT-T06 | Lihat rangka, kipas, jendela panjang, dua tipe kursi dan lorong. |
+| `CAM_CASHIER` | TT-K01 dan TT-K02 | Hadap muka panel dan kisi cahaya. Sisakan antrean di depan. |
+| `CAM_DETAIL` | Detail dekat | Ambil pandangan bergantian pada kaki kursi, tepi meja, sambungan atap, etalase, papan dan cermin. |
+
+Gunakan kamera perspektif untuk membandingkan foto perspektif. Sesuaikan panjang fokus serta posisi berdasarkan titik hilang dan sudut. Hindari sudut ekstrem sekadar untuk memasukkan semua ruang dalam satu render. Simpan transformasi kamera yang sudah cocok agar perbandingan antarrevisi selalu memakai titik yang sama.
+
+### 7.2 Tiga keadaan pencahayaan
+
+1. **Cek bentuk.** Gunakan material abu netral dan cahaya luas untuk memeriksa garis utama, benturan dan jarak kosong. Matikan efek dekoratif.
+2. **Siang untuk poster.** Beri cahaya utama lembut dari samping dan sedikit atas, isian langit netral, latar krem polos dan bayangan kontak. Jaga plafon putih tidak kehilangan detail. Bedakan kursi gelap dari kerikil. Hindari efek kabur yang menghilangkan sebagian denah.
+3. **Malam untuk pembanding.** Gunakan kisi konter, titik plafon, lampu sorot dan papan bercahaya yang didukung foto. Pertahankan detail di panel dan bawah teras. Jangan memutihkan papan nama sepenuhnya atau menambah neon tanpa sumber.
+
+Tampilkan atap terbuka dan tertutup dengan framing, exposure serta posisi kamera yang sama. Periksa gambar pada ukuran asli, lebar 390 piksel dan lebar 320 piksel. Bila fokus ruang hilang pada ukuran kecil, perbaiki pencahayaan, arah kamera dan hierarki warna. Pertahankan posisi elemen yang sudah terukur.
+
+## 8. Interaksi yang harus dipersiapkan dalam model
+
+Buat node nyata dengan nama unik. Pertahankan huruf besar, garis bawah dan tanda hubung seperti manifest. Jangan memakai nama koleksi sebagai satu-satunya bukti bahwa node ada setelah ekspor.
+
+| Fungsi simulasi | ID | Grup visual | Bidang pilih |
+| --- | --- | --- | --- |
+| Kursi halaman | `area-a` | `AREA_A` | `HIT_A` |
+| Kursi teras | `area-b` | `AREA_B` | `HIT_B` |
+| Seluruh elemen atap yang dapat dilepas | — | `ROOF_MAIN` | Tidak ada |
+| Patokan kasir | — | `LANDMARK_CASHIER` | Tidak ada |
+
+1. Gunakan objek induk bernama untuk tiap grup visual. Masukkan hanya benda yang layak disorot bersama. Pisahkan lantai bersama, pohon batas dan penanda dari grup yang tidak relevan. Bila dua kursi berbagi material tetapi berbeda area, uji bahwa sorotan sementara tidak mengubah area lain.
+2. Buat `HIT_A` dan `HIT_B` sebagai dua objek mesh sederhana yang mengikuti batas duduk. Satu mesh boleh terdiri dari beberapa bagian terputus. Potong ruang kasir, jalur bersama dan cekungan batas. Hindari dua kotak besar yang saling tumpang tindih. Normal menghadap ke atas. Pertahankan bidang ini ketika atap dilepas.
+3. Untuk audit, tampilkan kedua mesh dengan dua warna diagnostik pada salinan QA dari atas. Uji satu titik tengah dan empat titik sedikit di dalam tepi setiap area, lalu uji titik di kasir, akses dan luar tapak. Tulis ID yang seharusnya terpilih dan hasil yang benar-benar teramati. Hitungan kursi tidak digunakan sebagai status.
+4. Jangan membuat bidang pilih terlihat di render publik. Sertakan keduanya ketika ekspor. Dokumentasikan bahwa pengembang Three.js harus memisahkan keduanya dari lapisan kamera visual dan mengaktifkannya pada raycaster. Jangan mengandalkan pengaturan visibilitas Blender sebagai satu-satunya mekanisme di browser.
+5. Untuk `ROOF_MAIN` gunakan origin yang memungkinkan penutup bergerak ke atas tanpa rotasi tak disengaja. Simpan keadaan tertutup sebagai titik referensi transformasi dan catat cara menampilkan keadaan awal terbuka di web. Bila beberapa penutup harus bergerak bersama, letakkan di bawah induk yang sama. Jaga struktur penyangga tetap berdiri.
+6. Untuk `LANDMARK_CASHIER` tandai posisi konter yang mudah ditemukan. Pastikan tidak ada mesh HIT milik kasir dan tidak ada bagian kasir yang ikut berpindah saat atap disembunyikan.
+7. Gunakan `04-Integrasi/scene.simulasi.json` sebagai pola untuk `F09/scene.json`. Pertahankan nilai `"mode": "demo"`, `"illustrative": true` dan `"bookable": false` untuk kasir. Gunakan `models/antheng-v01.glb` dan `models/antheng-v01.webp` sebagai jalur relatif terhadap manifest pada revisi pertama. Sesuaikan kedua nama bila versi meningkat.
+8. Bila hasil survei menunjukkan lebih banyak area, bangun bentuk fisiknya secara terpisah pada master beserta label bukti. Jangan menambah ID aplikasi atau mengubah kategori operasional tanpa kesepakatan tim. Catat selisih di laporan F10. Warna merah, kuning, hijau, status penuh dan timer tetap di aplikasi.
+
+## 9. Optimasi salinan dan ekspor GLB
+
+Buat salinan khusus distribusi. Ekspor glTF 2.0 biner yang dapat dibuka secara mandiri. Sertakan tekstur yang digunakan dan semua node semantik. Hindari nama objek berbeda hanya karena Blender menambah akhiran .001.
+
+| Kelas | Pertahankan pada web | Boleh disederhanakan lebih dahulu |
+| --- | --- | --- |
+| Arsitektur | Siluet atap, kolom, ketinggian lantai, bukaan dan akses | Baut, sambungan tersembunyi, rusuk jauh dan bagian yang tak pernah terlihat |
+| Kursi dan meja | Celah utama punggung kursi, kaki, potongan panel dan jarak baris | Segmen lengkung, detail las dan bevel internal |
+| Kasir | Ritme panel, batas konter, antrean, kisi dan patokan | Isi kemasan, tutup botol kecil dan detail terminal |
+| Vegetasi | Siluet dua tipe pohon, titik pangkal dan percabangan utama | Jumlah daun individu dan percabangan tersier |
+| Permukaan | Batas paving, kerikil, perubahan elevasi dan garis tepi | Butiran batu, pori dan variasi permukaan mikro |
+| Interaksi | Keenam node, fungsi atap dan pemisahan bidang pilih | Tidak boleh terhapus, berganti nama atau dilebur saat penggabungan |
+
+- **Tahap pertama.** Periksa geometri duplikat, material yang identik, gambar tidak dipakai, objek uji dan data referensi. Gunakan ulang geometri dan bahan bila aman. Pastikan geometri berbeda yang kebetulan berwarna sama tidak digabung melewati batas AREA atau ROOF.
+- **Tahap kedua.** Mulai dengan tekstur 512–1024 px pada versi web. Kecilkan tekstur yang tidak berpengaruh pada jarak penggunaan. Jika tekstur transparan mahal atau urutan lapisannya bermasalah, ganti dengan bahan sederhana yang mempertahankan tampilan.
+- **Tahap ketiga.** Bandingkan render master dan hasil ekspor dari sudut setara. Jika versi ringan kehilangan pagar berlubang, kaki kursi, bidang kasir atau akses, pulihkan detail yang mengubah pembacaan ruang. Jangan mengurangi poligon secara global tanpa mengecek objek kecil.
+- **Tahap keempat.** Catat ukuran aktual dalam byte dan MB desimal. Target GLB ≤3 MB, batas internal 5 MB. Bila berkas antara 3 dan 5 MB, jelaskan pertimbangannya. Jika masih melebihi 5 MB, simpan sebagai kandidat privat, laporkan kendala dan rekomendasikan poster sementara. Jangan menjadikan pengurangan berat alasan menghapus bagian dari master.
+- **Kompatibilitas.** Hindari format kompresi yang menuntut decoder tambahan kecuali dukungannya telah diverifikasi pada penampil tujuan. Konversi orientasi cukup sekali saat ekspor. Cek posisi lantai dan arah atas setelah impor. Uji apakah poster dan model membuka tanpa ketergantungan pada jalur lokal komputer pembuat.
+
+## 10. Pengujian wajib dan siklus koreksi
+
+Jalankan setiap pengujian yang alatnya tersedia. Catat status **lulus**, **gagal**, atau **belum diuji**, nama revisi, metode, hasil aktual dan jalur bukti. Perbaiki kegagalan yang berada dalam lingkup ini lalu ulangi pengujian terkait. Simpan catatan perbedaan sebelum dan sesudah perbaikan. Jangan menandai hasil lulus hanya karena proses ekspor selesai.
+
+| ID | Uji | Kriteria lulus |
+| --- | --- | --- |
+| Q01 | Cakupan referensi | Setiap ID punya baris. Berkas hilang, sumber lama, lokasi meragukan dan konflik dicatat secara eksplisit. |
+| Q02 | Perbandingan sudut | Kamera halaman, dua jenis teras dan kasir masing-masing punya pembanding dengan sedikitnya tiga patokan teridentifikasi. |
+| Q03 | Skala dan revisi | Nilai terukur dapat ditelusuri. Mengubah modul pada salinan tidak memutus rangka atau menggeser objek keluar dari tapak. |
+| Q04 | Siluet dan batas tapak | Fasad, akses, batas area dan elemen tetangga dipisahkan sesuai tingkat kepastian. |
+| Q05 | Kontak fisik | Kaki furnitur, alas antrean, kolom, batang pohon dan papan bertumpu. Tidak ada benda melayang atau menembus lantai. |
+| Q06 | Lintasan | Pandangan dari masuk ke area dan kasir masuk akal. Jalur yang masih dugaan disebutkan. |
+| Q07 | Furnitur | Terlihat perbedaan kursi hitam berbilah, kursi panel, bangku, kursi logam terang dan meja yang sesuai bukti. |
+| Q08 | Dua atap | Plafon putih dan baja terbuka berbeda. Saat diangkat atau disembunyikan, penyangga tetap ada dan tidak ada kipas tertinggal di udara. |
+| Q09 | Topologi | Cek mesh dekat dan dari sisi bawah. Tidak ada bidang ganda berkedip, lubang tak disengaja, normal terbalik atau permukaan rusak. |
+| Q10 | Material | Bahan terbaca saat siang dan malam. Tidak ada tekstur hilang, UV meregang mencolok atau bayangan atap permanen ketika atap dibuka. |
+| Q11 | Node GLB | Keenam nama kontrak muncul tepat sekali di file hasil ekspor. Kedua HIT memiliki mesh valid. |
+| Q12 | Pemilihan | Titik yang diuji di A dan B mengarah ke ID yang benar, kasir dan ruang luar tidak terpilih. Bedakan pemeriksaan Blender dari uji browser. |
+| Q13 | Berkas sumber | Buka ulang salinan .blend dalam proses bersih. Semua bahan utama ditemukan dan pengaturan kamera dapat digunakan kembali. |
+| Q14 | GLB mandiri | Impor hasil ekspor ke scene kosong terpisah. Periksa rotasi, skala, material, hubungan induk dan keterbacaan tanpa file referensi. |
+| Q15 | Manifest | JSON valid. Jalur relatif, nama node, ID dan penanda ilustrasi konsisten. Model dan poster yang dirujuk benar-benar ada. |
+| Q16 | Anggaran web | Ukuran GLB dilaporkan beserta jumlah segitiga, mesh, material dan dimensi tekstur terbesar. Bedakan hitungan geometri unik dan seluruh salinan jika tersedia. |
+| Q17 | Poster dan ponsel | WebP 1600 × 1200 dapat dibuka. Pada pratinjau 320 dan 390 piksel, jalur, kasir dan dua jenis ruang masih dapat dibedakan. |
+| Q18 | Privasi dan distribusi | Tidak ada foto acuan, wajah, pelat, kode transaksi, identitas atau data privat di GLB, poster maupun metadata publik. |
+| Q19 | Integrasi jika tersedia | Penampil uji yang sudah ada memuat aset, atap dapat dibuka dan kedua area dapat dipilih tanpa memilih kasir. Bila belum tersedia, tulis langkah uji untuk F10. |
+
+## 11. Keluaran dan laporan
+
+Simpan file di ruang privat `Kerja-Antheng/`. Gunakan nomor revisi baru jika nama sudah ada. Buat keluaran sesuai hasil nyata. F03 dan F09 adalah titik simpan dalam satu pekerjaan.
+
+| Jalur relatif | Keluaran |
+| --- | --- |
+| `F03/referensi.csv` | Pemeriksaan per ID dan konflik antarsudut. |
+| `F03/asumsi-geometri.csv` | Nilai acuan, parameter dan kebutuhan survei. |
+| `F03/antheng-blockout-v01.blend` | Bentuk dasar yang dapat dikoreksi. |
+| `F03/preview/` | Render polos isometrik, atas, ambang masuk dan depan. |
+| `F09/antheng-final-v01.blend` | Master detail, kamera, perangkat, material dan kontrol atap. Kata final pada nama file menunjukkan revisi produksi, bukan validasi lapangan. |
+| `F09/antheng-web-v01.blend` | Salinan yang dioptimalkan dan dapat diekspor ulang. |
+| `F09/models/antheng-v01.glb` | Model biner untuk penampil. |
+| `F09/models/antheng-v01.webp` | Poster isometrik 4:3, 1600 × 1200, atap terbuka. |
+| `F09/scene.json` | Pemetaan visual yang sesuai kontrak. |
+| `F09/preview/` | PNG atap terbuka dan tertutup, denah atas, depan, masuk, halaman, teras putih, teras baja, kasir dan satu sudut malam. Tambahkan detail dekat furnitur, sambungan atap, baki dan cermin. |
+| `F09/qa/` | Hasil impor ulang, visual bidang pilih, perbandingan master dan web, serta hasil Q01–Q19. |
+| `F09/laporan-ekspor.md` | Ukuran, metrik, sumber, perubahan, lisensi, hasil, kegagalan dan pekerjaan tersisa untuk F10. |
+| `F03/hasil.md` dan `F09/hasil.md` | Ringkasan tiap tahap sesuai `09-Catatan/Serah-terima.md`. Jika skrip dipakai, catat juga jalur dan cara menjalankannya. |
+
+### Jika foto lapangan tanggal 28 Desember atau sesudahnya tersedia
+
+Bandingkan tampak depan lurus, dua arah dari ambang, lebar antarkolom dan sudut konter dengan revisi terakhir. Simpan revisi baru, perbarui parameter, koreksi grup yang berubah, lalu render ulang dengan kamera tetap. Periksa posisi bidang pilih dan muat ulang GLB. Jangan mengubah seluruh tata letak karena satu foto baru jika perbedaan dapat dijelaskan oleh perspektif.
+
+### Respons akhir kepada tim
+
+Tampilkan pratinjau isometrik hasil render yang benar-benar dibuat terlebih dahulu. Berikan tautan master, model web, poster dan laporan. Ringkas ukuran aktual, uji yang berhasil, yang gagal dan yang belum dijalankan. Soroti tiga ketidakpastian yang paling memengaruhi geometri. Simpan seluruh sisanya di laporan. Jika belum ada foto frontal utuh, prioritaskan gambar siang dari posisi aman yang menampilkan dua ujung atap, akses, pagar dan parkir sekaligus.
+
+**Mulai sekarang dengan membuka folder referensi dan memeriksa Blender. Kerjakan model sampai tahap verifikasi yang memungkinkan.**

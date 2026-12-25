@@ -1,0 +1,20 @@
+# Byte berkas dijaga persis. SHA256SUMS.txt dan periksa-aset.mjs memeriksa checksum.
+* -text
+
+# Berkas besar disimpan lewat Git LFS.
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.glb filter=lfs diff=lfs merge=lfs -text
+*.bin filter=lfs diff=lfs merge=lfs -text
+*.hdr filter=lfs diff=lfs merge=lfs -text
+*.npz filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.pdf filter=lfs diff=lfs merge=lfs -text
+*.png filter=lfs diff=lfs merge=lfs -text
+*.jpg filter=lfs diff=lfs merge=lfs -text
+*.jpeg filter=lfs diff=lfs merge=lfs -text
+*.webp filter=lfs diff=lfs merge=lfs -text
+
+# Aset aplikasi kecil dan tetap di git biasa, supaya folder ini mudah dipisah menjadi repo publik.
+Kerja-Antheng/developing/antheng-web/**/*.glb -filter -diff -merge -text
+Kerja-Antheng/developing/antheng-web/**/*.webp -filter -diff -merge -text
+Kerja-Antheng/developing/antheng-web/**/*.woff -filter -diff -merge -text

@@ -1,0 +1,2 @@
+D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\verify.py:141: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=D.materials.new(k);m.use_nodes=True

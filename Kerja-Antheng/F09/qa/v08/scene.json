@@ -1,0 +1,27 @@
+{
+  "mode": "demo",
+  "version": 8,
+  "illustrative": true,
+  "model": "models/antheng-v08.glb",
+  "poster": "models/antheng-v08.webp",
+  "roof_node": "ROOF_MAIN",
+  "areas": [
+    {
+      "area_id": "area-a",
+      "group_node": "AREA_A",
+      "hit_node": "HIT_A"
+    },
+    {
+      "area_id": "area-b",
+      "group_node": "AREA_B",
+      "hit_node": "HIT_B"
+    }
+  ],
+  "landmarks": [
+    {
+      "label": "Kasir",
+      "node": "LANDMARK_CASHIER",
+      "bookable": false
+    }
+  ]
+}

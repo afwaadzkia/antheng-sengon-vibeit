@@ -1,0 +1,102 @@
+{
+  "images/atap-1280.webp": {
+    "bytes": 64116,
+    "sha256": "25b58d1cd83919992c5f35c26f1d563a1502c727639bb101f561e19d2872f54b"
+  },
+  "images/halaman-1000.webp": {
+    "bytes": 123696,
+    "sha256": "dcd9a868922d01abcfed14d922e6812ca990fcdc0ca59a38bdb1edae8373716f"
+  },
+  "images/halaman-480.webp": {
+    "bytes": 36034,
+    "sha256": "41ff77cd9e4a32f29f088be4baf4f2e5e797d711d7187980c021cab75cedb440"
+  },
+  "images/halaman-detail-1000.webp": {
+    "bytes": 135592,
+    "sha256": "a3dbc2a19ec4e9bae0239af9c8f75e3beb5c6feedfa263cec69f0dcb1270e136"
+  },
+  "images/halaman-malam-1120.webp": {
+    "bytes": 93520,
+    "sha256": "fcd30ef4de4fa0a57a2058db0421ca8d18ba4d1d2005680e4f209d92c4a64e3e"
+  },
+  "images/indoor-1280.webp": {
+    "bytes": 150776,
+    "sha256": "3139d455d3e79b2c0029a4f6dc839c0a0ee957525984c267c64090690c0d9a55"
+  },
+  "images/indoor-480.webp": {
+    "bytes": 33618,
+    "sha256": "6a379891c9fb058273819c9b571d304e6880c7d59bc3338f3cdbafec782fb0cf"
+  },
+  "images/indoor-malam-1280.webp": {
+    "bytes": 137172,
+    "sha256": "b21cfc6eeb24cb8c73588da543f5f05b6287e414d016d2a6c42c64be1a2e3f2c"
+  },
+  "images/kasir-1000.webp": {
+    "bytes": 52628,
+    "sha256": "db57b006a281d1d6e0b2d9c227e533d0e16d6d14d121f68714c6c92b56d4ace0"
+  },
+  "images/kopi-1200.webp": {
+    "bytes": 62222,
+    "sha256": "7353943a35bf5e8761708b7b77a89cc15efb5a66d272ac5d6972bb7721d64285"
+  },
+  "images/kopi-480.webp": {
+    "bytes": 16870,
+    "sha256": "eee1a2b2ee5d812ece040b28a357925663a0a2d931309aeec3b0d453a89453d6"
+  },
+  "images/masuk-1000.webp": {
+    "bytes": 51020,
+    "sha256": "95fe11ad5a43a8c28fc4f8d0f4437dfd5e5a4778c6d091b9461619a9959f3084"
+  },
+  "images/parkir-1280.webp": {
+    "bytes": 141072,
+    "sha256": "0454a46c86bf35bb321ef0b9a559d8b7f71d127f6d70f5546ad015b0f2757bad"
+  },
+  "images/pintu-1000.webp": {
+    "bytes": 79040,
+    "sha256": "49dc0d37643ec06514499e1c4bc43044f72bed58ac39f271817e9431bb202b47"
+  },
+  "images/pintu-480.webp": {
+    "bytes": 27604,
+    "sha256": "63efb7fb2e2ee335125b78c291d70e4d11f84cc683a592f7f5174ad3f312ac81"
+  },
+  "images/selasar-1200.webp": {
+    "bytes": 107650,
+    "sha256": "598b9d344ce7cc8d287f76c1be110c43c34abe84a4d6f088a7e69b4bb678b843"
+  },
+  "images/tangga-1280.webp": {
+    "bytes": 163048,
+    "sha256": "b468e1eee2ccc9abf9ae14a590ab561bde7564621dbd6278a95a0d44d0ffd038"
+  },
+  "images/teras-1000.webp": {
+    "bytes": 56576,
+    "sha256": "d09a6708c68545f86258f5aaffa824c41f16779640288ba1eb6d7b8508640976"
+  },
+  "images/teras-480.webp": {
+    "bytes": 19148,
+    "sha256": "1819d4ae08d7404d93bfefa55e4a03172cf4604b1fd848948234a200d3eb98c2"
+  },
+  "images/teras-belakang-1000.webp": {
+    "bytes": 80542,
+    "sha256": "96bcf7ea6819a3df574e9ceea7c6a6adee87497fa0cdd58ca3e0ef3d904dd73f"
+  },
+  "katalog.json": {
+    "bytes": 7140,
+    "sha256": "3bc9288d15ad7d29c2caa31119993a46169825c95cf92a0ddab1c5f03e136edc"
+  },
+  "models/antheng-v10.webp": {
+    "bytes": 237962,
+    "sha256": "0a41110c058f7ed54e2dbf8247734660a03f10d1705a96a7e59000e2941a49e5"
+  },
+  "models/antheng-v10b.glb": {
+    "bytes": 2676140,
+    "sha256": "708a405b8ac77175aca4d4486c03e8ba947b60acb7e9d5b00e7b80c4e31ce62c"
+  },
+  "scene.json": {
+    "bytes": 519,
+    "sha256": "58bad1b59a649c1f75bf541162ec7b7cc38fe3921fc15b52d1332e597190f0a5"
+  },
+  "sketchfab/kredit.md": {
+    "bytes": 4760,
+    "sha256": "cf36a02a2322597c6c0d51dc141bcc84a3f8450601586b77010847a5cc6d38a4"
+  }
+}

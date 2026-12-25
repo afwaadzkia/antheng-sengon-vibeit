@@ -1,0 +1,2 @@
+D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\pustaka.py:68: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=D.materials.new('SF_NMAX_'+m);mat.use_nodes=True

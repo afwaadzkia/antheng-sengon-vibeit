@@ -1,0 +1,48 @@
+TUMPUAN NMAX [ 7.1167946e-05 -7.3855555e-01  1.8418787e-07] [7.1287155e-05 6.3230979e-01 0.0000000e+00]
+MATERIAL material_3_4 [] [1.0, 1.0, 1.0, 1.0]
+MATERIAL material_35 [] [0.4117650091648102, 0.4392159879207611, 0.4392159879207611, 1.0]
+MATERIAL material_40 [] [1.0, 1.0, 1.0, 1.0]
+MATERIAL material_3 [] [1.0, 1.0, 1.0, 1.0]
+MATERIAL WhiteSmoke [] [1.0, 1.0, 1.0, 1.0]
+MATERIAL material.001 [] [0.6431369781494141, 0.6980389952659607, 0.7333329916000366, 1.0]
+MATERIAL Rosso_Corsa [] [0.784313976764679, 0.8196079730987549, 0.8549020290374756, 1.0]
+MATERIAL inox_copy1_0 ['inox_copy1_0_baseColor.jpeg', 'inox_copy1_0_baseColor.jpeg'] [1.0, 1.0, 1.0, 1.0]
+MATERIAL material_18 [] [1.0, 1.0, 1.0, 1.0]
+MATERIAL material_7 [] [1.0, 1.0, 1.0, 1.0]
+MATERIAL Metal_Aluminum_Anodized ['Metal_Aluminum_Anodized_baseColor.jpeg', 'Metal_Aluminum_Anodized_baseColor.jpeg'] [1.0, 1.0, 1.0, 1.0]
+MATERIAL material_8 [] [1.0, 1.0, 1.0, 1.0]
+MATERIAL YAMAHA_MIO_SPORTY_CW ['YAMAHA_MIO_SPORTY_CW_baseColor.jpeg', 'YAMAHA_MIO_SPORTY_CW_baseColor.jpeg'] [1.0, 1.0, 1.0, 1.0]
+MATERIAL material_9 [] [1.0, 1.0, 1.0, 1.0]
+MATERIAL material_39 [] [1.0, 1.0, 1.0, 1.0]
+MATERIAL Color_A01 [] [1.0, 1.0, 1.0, 1.0]
+MATERIAL material_5 [] [1.0, 1.0, 1.0, 1.0]
+MATERIAL material_52 [] [1.0, 1.0, 1.0, 1.0]
+MATERIAL motor_yamaha_nmax_2 ['motor_yamaha_nmax_2_emissive.jpeg'] [1.0, 1.0, 1.0, 1.0]
+MATERIAL ko_copy_1 ['ko_copy_1_baseColor.jpeg', 'ko_copy_1_baseColor.jpeg'] [1.0, 1.0, 1.0, 1.0]
+MATERIAL LightGray_1 [] [1.0, 1.0, 1.0, 1.0]
+MATERIAL DarkGray [] [1.0, 1.0, 1.0, 1.0]
+MATERIAL material_1 [] [1.0, 1.0, 1.0, 1.0]
+MATERIAL motor_yamaha_nmax ['motor_yamaha_nmax_emissive.jpeg'] [1.0, 1.0, 1.0, 1.0]
+MATERIAL ko_copy ['ko_copy_baseColor.jpeg', 'ko_copy_baseColor.jpeg'] [1.0, 1.0, 1.0, 1.0]
+MATERIAL material_4 [] [1.0, 1.0, 1.0, 1.0]
+MATERIAL inox_copy1 ['inox_copy1_baseColor.jpeg', 'inox_copy1_baseColor.jpeg'] [1.0, 1.0, 1.0, 1.0]
+TUMPUAN NMAX [ 7.1167946e-05 -7.3855555e-01  1.8418787e-07] [7.1287155e-05 6.3230979e-01 0.0000000e+00]
+NMAX 84660 2579
+TUMPUAN R1 [-0.01507499 -0.7000831   0.00156521] [0.00152344 0.7328261  0.        ]
+TUMPUAN R1 [-0.00177684 -0.74570405  0.01941437] [-0.05246115  0.7461036   0.0745391 ]
+R1 92768 2180
+TUMPUAN M3 [-9.1734219e-01 -1.5369027e+00  8.9406967e-07] [0.9173422 1.3217872 0.       ]
+TUMPUAN M3 [-9.1743231e-01 -1.5804083e+00 -7.8577886e-04] [ 9.1743225e-01  1.2782820e+00 -7.8668271e-04]
+M3 6618 2902
+TUMPUAN Ninja [-0.6453451  -0.16237062  0.00679374] [ 0.75262505 -0.18653849  0.        ]
+TUMPUAN Ninja [-0.5866982  -0.14669527  0.00137492] [ 0.6814094  -0.11589761  0.01016503]
+Ninja 8951 1949
+TUMPUAN CVO [-9.557917e-01  7.022568e-04  3.527999e-04] [ 0.7010824  -0.00794099  0.        ]
+TUMPUAN CVO [-0.92092466 -0.01470095 -0.00186202] [0.65494007 0.08002276 0.01170546]
+CVO 242092 3700
+TUMPUAN PCX2 [-0.59505373 -0.00060729  0.        ] [ 0.7115293  -0.00326695  0.00258884]
+TUMPUAN PCX2 [-0.63670295 -0.07275885  0.01050552] [ 0.7556977   0.00220273 -0.02390666]
+PCX2 463851 9556
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

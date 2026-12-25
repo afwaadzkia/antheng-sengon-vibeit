@@ -1,0 +1,30 @@
+00:00.015  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.2\5.2\datafiles\colormanagement\config.ocio
+D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\build_antheng.py:40: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  s.world.use_nodes=True
+00:01.734  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\build_antheng.py:82: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=D.materials.new(n);mats[n]=m;m.use_nodes=True
+Info: Saved as "antheng-blockout-v03.blend"
+RENDER ISO
+00:04.218  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v03\ISO.png'
+RENDER TOP
+00:06.140  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v03\TOP.png'
+RENDER DEPAN_ATAS
+00:07.890  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v03\DEPAN_ATAS.png'
+RENDER ENTRY
+00:10.078  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v03\ENTRY.png'
+RENDER FRONT
+00:11.953  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v03\FRONT.png'
+RENDER COURT
+00:14.000  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v03\COURT.png'
+RENDER CORNER
+00:16.187  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v03\CORNER.png'
+RENDER STEEL
+00:18.265  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v03\STEEL.png'
+RENDER CASHIER
+00:20.625  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v03\CASHIER.png'
+RENDER WHITE
+00:23.671  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v03\WHITE.png'
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

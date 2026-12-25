@@ -1,0 +1,40 @@
+{
+  "versi": "159.0.8154.113",
+  "pemilik": "Codex",
+  "waktu": "2026-12-25T16:01:06.515Z",
+  "berkas": "developing/MULAI.html",
+  "uji": [
+    {
+      "lebar": 320,
+      "overflow": false,
+      "tumpuk": false,
+      "gambar": 16,
+      "tautan": 23,
+      "salin": "seleksi manual saat ditolak"
+    },
+    {
+      "lebar": 390,
+      "overflow": false,
+      "tumpuk": false,
+      "gambar": 16,
+      "tautan": 23,
+      "salin": "isi cocok pada clipboard tiruan"
+    },
+    {
+      "lebar": 768,
+      "overflow": false,
+      "tumpuk": false,
+      "gambar": 16,
+      "tautan": 23,
+      "salin": "isi cocok pada clipboard tiruan"
+    },
+    {
+      "lebar": 1440,
+      "overflow": false,
+      "tumpuk": false,
+      "gambar": 16,
+      "tautan": 23,
+      "salin": "isi cocok pada clipboard tiruan"
+    }
+  ]
+}

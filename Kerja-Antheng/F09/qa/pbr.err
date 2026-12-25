@@ -1,0 +1,2 @@
+D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\pustaka.py:27: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=D.materials.new('Neutral_Panel');mat.use_nodes=True

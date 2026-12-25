@@ -1,0 +1,18 @@
+00:02.015  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+RENDER test06_ISO
+00:07.437  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\test06_ISO.png'
+RENDER test06_DAPUR
+00:10.844  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\test06_DAPUR.png'
+RENDER test06_TANGGA
+00:13.812  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\test06_TANGGA.png'
+RENDER test06_PONDASI
+00:17.484  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\test06_PONDASI.png'
+RENDER test06_AKSON_TANGGA
+00:20.922  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\test06_AKSON_TANGGA.png'
+RENDER test06_ATAP
+00:25.109  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\test06_ATAP.png'
+RENDER test06_ARAH_TURUN
+00:29.578  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\test06_ARAH_TURUN.png'
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

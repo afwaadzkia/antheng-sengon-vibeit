@@ -1,0 +1,374 @@
+"""Produksi privat Antheng. Jalankan hanya lewat Blender --background --factory-startup."""
+import bpy,sys,math,random,json,csv,os
+from math import sin,cos,pi,radians,sqrt,atan2,ceil
+from mathutils import Vector as V,Matrix as M
+from mathutils.geometry import tessellate_polygon
+from pathlib import Path
+assert bpy.app.background and not bpy.data.filepath and not bpy.data.is_dirty
+src=Path(__file__).resolve().parent
+root=src.parents[1]
+args=sys.argv[sys.argv.index('--')+1:]
+mode=args[0]
+block=mode in ('block','test')
+stage=root/('F03' if block else 'F09')
+out=stage/("preview-v05" if block else "preview")
+qa=root/'F09'/'qa'
+ver=args[1] if len(args)>1 else 'v02'
+if not block:
+ out=out/ver
+ out.mkdir(exist_ok=True)
+master=stage/('antheng-'+('blockout' if block else 'final')+'-'+ver+'.blend')
+webfile=stage/f'antheng-web-{ver}.blend'
+glb=stage/'models'/f'antheng-{ver}.glb'
+if mode!='test':
+ assert not master.exists() and (block or not webfile.exists() and not glb.exists()),'Gunakan versi baru'
+bpy.ops.wm.read_factory_settings(use_empty=True)
+D=bpy.data
+s=bpy.context.scene
+s.name='Antheng · Studi Sengon '+ver
+s.unit_settings.system='METRIC'
+s.render.engine='CYCLES'
+s.cycles.max_bounces=6
+s.cycles.use_denoising=True
+s.cycles.use_adaptive_sampling=True
+s.cycles.adaptive_threshold=.045
+s.cycles.sample_clamp_indirect=4
+s.render.image_settings.color_mode='RGB'
+s.render.resolution_percentage=100
+s.render.use_persistent_data=True
+s.render.use_stamp=False
+s.view_settings.view_transform='AgX'
+s.view_settings.look='AgX - Medium High Contrast'
+s.world=D.worlds.new('Langit')
+s.world.use_nodes=True
+bg=next(n for n in s.world.node_tree.nodes if n.type=='BACKGROUND')
+bg.inputs[0].default_value=(.87,.92,1,1)
+bg.inputs[1].default_value=.55
+def gpu():
+ c=bpy.context.preferences.addons['cycles'].preferences
+ c.compute_device_type='OPTIX'
+ c.get_devices()
+ for d in c.devices:d.use=d.type=='OPTIX'
+ if any(d.use for d in c.devices):s.cycles.device='GPU'
+gpu()
+C={}
+for name in 'Site Architecture Furniture Fixtures Plants Guide Pick Camera Lighting Ref_Private QA'.split():
+ c=D.collections.new(name);s.collection.children.link(c);C[name]=c
+for name in ['Ref_Private','QA']:C[name].hide_render=True;C[name].hide_viewport=True
+def obj(n,data=None,p=None,xyz=(0,0,0),col='Guide',rz=0):
+ o=D.objects.new(n,data); C[col].objects.link(o)
+ o.parent=p;o.location=xyz;o.rotation_euler.z=rz
+ if data is None:o.empty_display_size=.25
+ return o
+A=obj('AREA_A');B=obj('AREA_B');R=obj('ROOF_MAIN');K=obj('LANDMARK_CASHIER')
+ctrl=obj('CTRL_SITE',col='QA')
+P=json.loads((src/'parameter.json').read_text(encoding='utf-8-sig'))
+if mode=='test':P['bay_spacing']+=.15
+globals().update(P)
+for k,v in P.items():ctrl[k]=v
+ctrl['metode']='Dugaan dalam meter. Ubah parameter.json dan bangun revisi baru.'
+L=-court_width/2-entry_offset;U=L+court_width
+H=court_depth+walkway_width*2;X=-H/2-entry_offset;Y=X+H;back=court_width+6;gx=X-walk_depth;ix=gx-room_depth
+T=terrace_level; E=eave_height+T; W=Y-X;mid=(X+Y)/2
+D0=front_depth
+cut=kitchen_depth-D0
+cx=X+2.04+counter_offset;cy=-5.19
+K.location=(cx,cy,0);K.rotation_euler.z=pi/2
+G=-gravel_inset
+f=entry_width/2;J=walkway_width;F=-parking_depth-D0
+# Orientasi lokal halaman melalui rotasi -90 derajat. Ruang utama tetap pada ambang asli.
+def court(x,y):
+ return (X+y,U-x)
+arch=obj('Putih',col='Architecture');steel=obj('Baja',col='Architecture')
+roof1=obj('Plafon',p=R,col='Architecture');roof2=obj('Rangka',p=R,col='Architecture')
+access=obj('Ambang_sementara',col='Site')
+mats={}
+def color(x):return tuple((int(x[i:i+2],16)/255)**2.2 for i in (0,2,4))+(1,)
+def mat(n,h,rough=.62,metal=0,emit=0):
+ m=D.materials.new(n);mats[n]=m;m.use_nodes=True
+ b=next(q for q in m.node_tree.nodes if q.type=='BSDF_PRINCIPLED')
+ b.inputs['Base Color'].default_value=m.diffuse_color=color(h)
+ b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal
+ if emit:b.inputs['Emission Color'].default_value=color(h);b.inputs['Emission Strength'].default_value=emit
+ return m
+for name,h in dict(clay='cccac6',base='AD8A71',foundation='89776a',tile='c4bcad',tile2='bdb7a9',tile3='cbc4b9',concrete='b8b2a7',plaster='e4ded3',white='f4f1e7',pebble='908579',grout='756e63',bark='61432c',twig='886547',leaf='558246',lightleaf='9fb84d',shadowleaf='305949',ochre='efab14',sand='dab484',walnut='87402b',toast='c87532',cream='f3cd8b',void='343333',neutral='f9f1df').items():mat(name,h,.81)
+for n,h,r,m in [('wood','a35a3f',.43,0),('edge','efbc80',.48,0),('ink','232932',.4,0),('slate','353d44',.43,0),('sheet','424a50',.44,.52),('alloy','b6c1c6',.33,.67),('chrome','d8dcdd',.2,1),('mirror','e0edfa',.06,1),('frost','97a8a9',.24,.4),('glass','597677',.13,.38),('amber','80452a',.21,.1)]:mat(n,h,r,m)
+mat('warm','ffca74',.3,0,2);mat('diffuser','fff2da',.31,0,1.5)
+web=False;cache={};proxies={};items=[];rects={'A':[],'B':[]}
+class Mesh:
+ def __init__(self):self.v=[];self.f=[];self.ms=[];self.sm=[]
+ def add(self,v,faces,m,smooth=False):
+  a=len(self.v); self.v.extend(tuple(u) for u in v)
+  for face in faces:
+   self.f.append(tuple(a+i for i in face));self.ms.append(m);self.sm.append(smooth)
+ def bake(self,n):
+  if n in ('Motor','Lite_Motor','Stool','Lite_Stool','Chair_Metal','Lite_Chair_Metal') or 'Botani_' in n:
+   if 'Motor' in n:
+    zmin=min(pt[2] for pt in self.v);self.v=[(x,y,z-zmin) for x,y,z in self.v]
+   else:self.v=[(x,y,max(z,0)) for x,y,z in self.v]
+  me=D.meshes.new(n);me.from_pydata(self.v,[],self.f);me.update()
+  ml=list(dict.fromkeys(self.ms))
+  for k in ml:me.materials.append(mats[k])
+  for poly,m,sm in zip(me.polygons,self.ms,self.sm):
+   poly.material_index=ml.index(m);poly.use_smooth=sm
+  if not block and any(m in ('pebble','wood','concrete') for m in ml):
+   uv=me.uv_layers.new()
+   for q,m in zip(me.polygons,self.ms):
+    if m not in ('pebble','wood','concrete'):continue
+    axis=max(range(3),key=lambda i:abs(q.normal[i]))
+    a,b=[i for i in range(3) if i!=axis]
+    for l in q.loop_indices:
+     pt=me.vertices[me.loops[l].vertex_index].co
+     uv.data[l].uv=(pt[a]/1.25,pt[b]/1.25)
+  return me
+def part(n,p,xyz,col,fn,rz=0,key=None,bev=0,lod=False):
+ global g,web
+ key=key or n
+ if key not in cache:
+  g=Mesh();fn();me=g.bake(key);cache[key]=me
+  if lod and not block:
+   web=True;g=Mesh();fn();proxies[me]=g.bake('Lite_'+key) if g.v else None;web=False
+ o=obj(n,cache[key],p,xyz,col,rz)
+ if bev:
+  mod=o.modifiers.new('Bibir','BEVEL');mod.width=bev;mod.segments=2;mod.harden_normals=True
+ return o
+def box(c,d,m,rot=None):
+ x,y,z=[i/2 for i in d]; assert min(x,y,z)>0,(c,d)
+ v=[(a*x,b*y,t*z) for t in (-1,1) for a,b in [(-1,-1),(1,-1),(1,1),(-1,1)]]
+ g.add([V(c)+(rot@V(u) if rot else V(u)) for u in v],[(3,2,1,0),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)],m)
+def cube(n,p,c,d,m,col='Architecture',bev=.006,rz=0):
+ return part(n,p,c,col,lambda:box((0,0,0),d,m),rz,str((d,m)),bev)
+def pipe(path,r,m,N=12,rs=None):
+ pts=list(map(V,path)); N=min(N,6) if web else N
+ vs=[];fs=[]
+ for j,u in enumerate(pts):
+  t=(pts[min(j+1,len(pts)-1)]-pts[max(j-1,0)]).normalized()
+  a=t.orthogonal().normalized() if j==0 else (a-t*a.dot(t)).normalized()
+  b=t.cross(a)
+  for i in range(N):
+   an=i*2*pi/N;vs.append(u+(a*cos(an)+b*sin(an))*(r if rs is None else rs[j]))
+   if j:
+    k=(j-1)*N+i;l=(j-1)*N+(i+1)%N
+    fs.append((k,l,l+N,k+N))
+ g.add(vs,fs+[tuple(reversed(range(N))),tuple(range(len(vs)-N,len(vs)))],m,True)
+ # datarkan tutup pipa
+ g.sm[-2:]=[False,False]
+def rod(a,b,r,m='ink',N=12,r2=None):pipe([a,b],r,m,N,[r,r if r2==None else r2])
+def disk(x,y,z,h,r,m,N=24,r2=None):rod((x,y,z),(x,y,z+h),r,m,N,r2)
+def ball(c,scale,m,n=12):
+ if web:n=min(n,6)
+ rings=n//2;v=[V(c)+V((0,0,-scale[2]))];fs=[]
+ for j in range(1,rings):
+  t=pi*j/rings
+  for i in range(n):
+   a=2*pi*i/n;v.append(V(c)+V((scale[0]*sin(t)*cos(a),scale[1]*sin(t)*sin(a),-scale[2]*cos(t))))
+   k=1+(j-1)*n+i;l=1+(j-1)*n+(i+1)%n
+   if j==1:fs.append((0,l,k))
+   else:fs.append((k-n,l-n,l,k))
+   if j==rings-1:fs.append((k,l,1+n*(rings-1)))
+ v.append(V(c)+V((0,0,scale[2])));g.add(v,fs,m,True)
+def slab(n,x1,x2,y1,y2,z,b,m,par=None):return cube(n,par,((x1+x2)/2,(y1+y2)/2,z-b/2),(x2-x1,y2-y1,b),m,'Site',.009)
+slab('Potongan_diorama',ix,Y,F-.65,back,-.27,.42,'base').modifiers[0].width=.09
+slab('Tanah',ix,Y,F,back,-.1,.17,'foundation')
+slab('Parkir',ix,Y,F,-D0,-.035,.065,'grout')
+slab('Teras_depan',X,Y,-D0,0,0,.1,'concrete')
+newroof=obj('Putih_depan',p=R,col='Architecture')
+front=obj('Fasad_sketsa',col='Architecture')
+def segment(n,p,a,b,z,h,w,m,col='Site'):
+ x,y=a;u,v=b
+ return cube(n,p,((x+u)/2,(y+v)/2,z+h/2),(math.hypot(u-x,v-y),w,h),m,col,.005,atan2(v-y,u-x))
+s1=(f,-D0+.12);s2=(-f,-D0+.12)
+s3=(f-entry_run,-D0+entry_rise+.12);s4=(-f-entry_run*.46,-D0+entry_rise*.46+.12)
+for i,(a,b) in enumerate([(s1,s3),(s2,s4),(s4,(X,s4[1]))]):
+ segment('Pembatas_diagonal_'+str(i),access,a,b,0,.86,.16,'plaster')
+ segment('Ambang_diagonal_'+str(i),access,a,b,.86,.06,.185,'wood')
+ if not block:
+  for j in range(1,16):
+   x,y=V(a).lerp(V(b),j/16)
+   cube('Reng_pintu_%d_%d'%(i,j),access,(x,y,1.083),(.036,.036,.326),'alloy','Site')
+  segment('Pegangan_'+str(i),access,a,b,1.245,.045,.062,'slate')
+for side in [0,1]:
+ y=-.23 if side else -D0+.33
+ for sg in [-1,1]:
+  a=(f+.22)*sg
+  for i in range(4):
+   x=a+sg*i*(W/2-f-.51)/3
+   cube('Tiang_depan_%d_%d_%d'%(side,sg,i),front,(x,y,E/2),(column_size,column_size,E),'concrete')
+ cube('Balok_depan_'+str(side),newroof,(mid,y,E+.11),(W,.22,.22),'plaster')
+cube('Plafon_putih',newroof,(mid,-D0/2-.06,E+.267),(W+.14,D0+.12,.094),'white')
+for j in [-1,1]:
+ half=D0/2+.14
+ objroof=cube('Bidang_putih_'+str(j),newroof,(mid,-D0/2+j*half/2,E+.39+roof_pitch*half/2),(W+.24,half*sqrt(1+roof_pitch**2),.083),'sheet')
+ objroof.rotation_euler.x=-j*atan2(roof_pitch,1)
+ cube('Lis_muka_'+str(j),newroof,(mid,-D0/2+j*(half-.045),E+.225),(W+.16,.083,.42),'white')
+ if not block:
+  def skin():
+   for i in range(1,117 if not web else 39):
+    box((W*(i/(117 if not web else 39)-.5),0,.049),(.041,half*sqrt(1+roof_pitch**2),.024),'sheet')
+  part('Rusuk_depan_'+str(j),objroof,(0,0,0),'Architecture',skin,key='Rusuk',lod=True)
+cube('Tutup_sisi',front,(Y-.08,-D0/2,E/2),(.16,D0,E),'wood')
+slab('Lintasan_muka',L,U,0,J,-.035,.065,'grout',access)
+slab('Lintasan_ujung',L,U,H-J,H,-.035,.065,'grout')
+slab('Halaman',L,U,J,H-J,G,.10+G,'pebble')
+slab('Lantai_baja',L-6,L,0,H,T,.1+T,'concrete')
+slab('Lantai_galeri',gx,X,cut,back,T,.1+T,'concrete')
+slab('Lantai_dalam',ix,gx,cut,back,T,.1+T,'tile')
+slab('Bibir_jalan',ix,Y,F-.65,F-.34,-.04,.23,'concrete')
+slab('Dasar_saluran',ix,Y,F-.34,F,-.22,.05,'void')
+slab('Ambang_saluran',-f,f,F-.34,F,0,.09,'tile',access)
+for i,(x1,x2) in enumerate([(X,-f),(f,Y)]):
+ cube('Alas_pagar_'+str(i),None,((x1+x2)/2,-D0+.12,.19),(x2-x1,.2,.38),'plaster')
+cube('Batas_akhir',None,((L-6+U)/2,H-.075,1.31),(court_width+6,.15,2.62),'plaster')
+if block:cube('Sisi_jendela',steel,(L-5.89,H/2,1.81),(.22,H,3.38),'plaster')
+bays=[.32+i*bay_spacing for i in range(int((H-.64)/bay_spacing)+1)]
+if H-bays[-1]>.8:bays.append(H-.32)
+cols=[]
+for wing,par,x1,x2,roof in [('Steel',steel,L-6,L,roof2)]:
+ for k,x in enumerate([x1+.26,x2-.26]):
+  for i,y in enumerate(bays):
+   if par==steel and k==0 and not block:continue
+   cols.append(cube(f'Column_{wing}_{k}_{i:02}',par,(x,y,T+eave_height/2),(column_size,column_size,eave_height),'concrete'))
+  cube('Beam_'+wing+str(k),roof,(x,H/2,E+.11),(.21,H,.22),'plaster')
+ a=roof_pitch*(1 if par==steel else -1)
+ edge=overhang if par==steel else -overhang
+ d=x2-x1+overhang
+ z=E+.4+d*abs(a)/2
+ o=cube('Skin_'+wing,roof,((x1+x2+edge)/2,H/2,z),(d*sqrt(1+a*a),H+.24,.09),'sheet')
+ o.rotation_euler.y=atan2(a,1)
+ 
+exec(compile((src/'selasar.py').read_text(encoding='utf-8-sig'),'selasar.py','exec'))
+if block:
+ cube('Konter',K,(0,0,counter_height/2),(counter_length,counter_depth,counter_height),'wood','Furniture')
+def layout():
+ for i in range(5):
+  x=(L+U)/2+(i-2)*(2.12+aisle_gap)
+  for j in range(8):
+   y=H/2+(j-3.5)*row_pitch+(.54 if j>3 else -.54)
+   if abs(x-(L+U)/2)+.79>court_width/2 or y<J+1 or y>H-J-1:continue
+   group('Outdoor',*court(x,y),G,-pi/2,i,j)
+ for i,(kind,x) in enumerate([('Metal',L-5.04),('Panel',L-1.43)]):
+  for j in range(9):
+   y=1.57+j*row_pitch
+   if y>H-2.48:continue
+   group(kind,*court(x,y),T,-pi/2,i+5,j)
+ for j in range(9):
+  y=cut+1.5+j*row_pitch
+  if y>back-1.2 or j==3:continue
+  group('OutdoorB',gx+1.57,y,T,0,7,j)
+ for i,(kind,y,start,num) in enumerate([('Bench',-1.68,-1.31,6),('Panel',-5.05,-1.31,6),('Panel',-8.55,3.65,4)]):
+  for j in range(num):
+   x=start+j*row_pitch
+   if x<Y-1.1:group(kind,x,y,0,pi/2,i+10,j)
+def group(kind,x,y,z,a,i,j):
+ par=A if kind=='Outdoor' else B
+ name=f'{kind}_{i:02}_{j:02}'
+ dx,dy=(.65,1.01) if kind!='Bench' else (1.13,.83)
+ if kind=='Metal':dx=.45
+ if kind!='Bench' and a:dx,dy=dy,dx
+ if kind=='OutdoorB':kind='Outdoor'
+ rects['A' if par==A else 'B'].append((x-dx,x+dx,y-dy,y+dy,z+.012))
+ if block:
+  cube('Table_'+name,par,(x,y,z+table_height/2),(1.08,.56,table_height),'clay','Furniture',rz=a)
+  for sign in [-1,1]:cube('Seat_'+name+str(sign),par,(x-sign*.73*sin(a),y+sign*.73*cos(a),z+seat_height/2),(1.04,.46,seat_height),'clay','Furniture',rz=a)
+ else:furniture(kind,x,y,z,a,name,par)
+if not block:exec(compile((src/'detail.py').read_text(encoding='utf-8-sig'),'detail.py','exec'))
+layout()
+for label,rect in rects.items():
+ def hit():
+  for l,r,b,t,h in rect:g.add([(l,b,h),(r,b,h),(r,t,h),(l,t,h)],[(0,1,2,3)],'clay')
+ o=part('HIT_'+label,None,(0,0,0),'Pick',hit);o.display_type='WIRE';o.hide_render=True
+if block:
+ for i,(x,y) in enumerate([(L+1,1),(U-1,1),(L+.65,H-1),(U-.65,H-1),(X+2,F+.5),(Y-2,F+.5)]):
+  part('Pohon_'+str(i),None,(x,y,0),'Plants',lambda:(disk(0,0,0,3,.115,'clay'),ball((0,0,3.7),(.65,.65,1.3),'clay')))
+ cube('Pagar_ujung',None,((L+U)/2,H-.14,2.84),(5,.15,.54),'clay')
+# Sketsa keseluruhan dari tim mengikat arah teras pada denah.
+for o in list(s.objects):
+ n=o.name
+ if o==steel or o==roof2 or n.startswith(('Lintasan_','Halaman','Paving_1','Paving_2','Batu_tepi','Batas_akhir','Pohon_halaman','Roster_','Stool_','Penanda_halaman','Papan_dua','Pagar_ujung','Pohon_0','Pohon_1','Pohon_2','Pohon_3','Bidang_sementara','Lantai_baja')):
+  x,y=court(o.location.x,o.location.y)
+  o.location.x=x;o.location.y=y;o.rotation_euler.z-=pi/2
+if mode=='test':
+ print('REVISI',bays,[(o.name,tuple(o.location)) for o in cols])
+ assert all(.14<o.location.y<H-.14 and abs(o.location.z+eave_height/2-E)<.001 for o in cols)
+ print('OK perubahan bentang');sys.exit(0)
+# Sumbu ambang lokal berada pada y=0 di file akhir
+for o in list(s.objects):
+ if o.parent is None:o.location.y+=D0
+def cam(n,loc,target,lens=32,ortho=0):
+ data=D.cameras.new(n);o=obj('CAM_'+n,data,None,loc,'Camera')
+ o.rotation_euler=(V(target)-V(loc)).to_track_quat('-Z','Y').to_euler()
+ o.location.y+=D0;data.lens=lens;data.clip_end=250
+ if ortho:data.type='ORTHO';data.ortho_scale=ortho
+ return o
+target=V(((ix+Y)/2,(F+back-.65)/2,1.24))
+az=radians(34);el=radians(38)
+iso=cam('ISO',target+65*V((sin(az)*cos(el),cos(az)*cos(el),sin(el))),target,32,63)
+cam('TOP',(target.x,target.y,50),(target.x,target.y,0),32,54).rotation_euler.z=pi
+cam('DEPAN_ATAS',(target.x,-3.6,48),(target.x,-3.6,0),32,41).rotation_euler.z=pi
+cam('DAPUR',(-2.8,3.13,9.73),(cx,-3.9,1.22),24)
+cam('TAPAK',target+55*V((.51,-.62,.6)),target,32,64)
+cam('FRONT',(target.x,-D0-37,2.35),(target.x,-D0,1.67),30)
+cam('ENTRY',(0,-D0-.21,1.55),(-6.2,-6,1.24),24)
+cam('COURT',(-.46,.21,1.68),(-.56,17,-.27),26)
+cam('WHITE',(-3.3,-3.4,1.47),(12,-3.52,1.42),26)
+cam('STEEL',(L-3.28,.65,T+1.55),(L-3.25,16,1.77),25)
+cam('CASHIER',(cx+5.96,cy,1.38),(cx,cy,1.66),24)
+cam('CORNER',(U-1.1,5,1.5),(L-5,H-2,1.55),28)
+cam('K06',(.14,-1.62,1.27),(cx,cy+1.52,1.6),25)
+cam('DETAIL',(-1.46,2.42,.78),(0,H/2-3.5*row_pitch-.54,.36),42)
+cam('PANEL',(2.65,-6.91,.89),(1.17,-5.05,.4),34)
+cam('JOINT',(L-1.23,bays[1]-.8,2.23),(L-.26,bays[1],E+.22),32)
+cam('TRAY',(cx+1.23,cy-2.42,1.78),(cx+.12,cy-2.75,1.09),36)
+cam('MIRROR',(L+.93,bays[1]-1.67,1.85),(L-.16,bays[1]-.22,2.43),38)
+cam('SIGN',(f+3.5,3.85,1.45),(f+1.3,.9,1.18),46)
+for n in ('COURT','STEEL','CORNER','DETAIL','JOINT','MIRROR','SIGN'):
+ camobj=D.objects['CAM_'+n];u,v=court(camobj.location.x,camobj.location.y-D0)
+ camobj.location.x=u;camobj.location.y=v+D0
+ camobj.rotation_euler.z-=pi/2
+cam('SAMBUNG',(cx+4.9,-.68,1.57),(X-.22,3.85,1.2),28)
+cam('SELASAR',(X-2.01,cut+.38,T+1.6),(X-2.45,back,T+1.29),28)
+cam('DALAM',(gx-2.83,cut+.62,T+1.55),(gx-.87,back-1,T+1.28),26)
+def light(n,typ,loc,tgt,power,size,col):
+ d=D.lights.new(n,typ);d.energy=power;d.color=col
+ if typ=='SUN':d.angle=size
+ else:d.size=size
+ o=obj(n,d,None,loc,'Lighting');o.rotation_euler=(V(tgt)-V(loc)).to_track_quat('-Z','Y').to_euler()
+ return o
+sun=light('Pagi','SUN',(9,-9,13),(0,0,0),4.25,.11,(1,.865,.69))
+fill=light('Pantul','AREA',(13,-3,18),(1,9,0),2200,14,(1,.88,.75))
+key=light('Kisi','AREA',(cx+.62,cy+D0,E-.12),(cx,cy+D0,0),162,4,(1,.82,.61))
+for j in range(2):
+ for i in range(5):
+  x,y=(X-2.86,kitchen_depth+(i+.5)*(back-cut)/5) if j else (X+(i+.5)*H/5,D0+back-2.86)
+  light('Pantul_teras_%d_%d'%(j,i),'AREA',(x,y,E-.34),(x,y,0),115 if not j else 93,3.35,(1,.94,.84))
+for i in range(7):
+ y=kitchen_depth+1.04+i*(back-cut-2.08)/6
+ light('Pantul_indoor_%d'%i,'AREA',((ix+gx)/2,y,E-.08),((ix+gx)/2,y,0),149,4,(1,.94,.87))
+for i in range(4):
+ for j in range(2):
+  x=-4+4.51*i;y=2.52+5.2*j
+  light('Pantul_depan_%d_%d'%(i,j),'AREA',(x,y,E-.16),(x,y,0),92,4,(1,.94,.87))
+stagefloor=cube('Studio',None,(0,0,-.715),(500,500,.05),'neutral','Lighting',0)
+def roofstate(opened):
+ for lamp in C['Lighting'].objects:
+  if lamp.name.startswith(('Pantul_depan','Pantul_teras','Pantul_indoor','Kisi')):lamp.hide_render=opened
+ for o in R.children_recursive:
+  o.hide_render=opened
+  o.hide_set(opened)
+def render(n,file,width=960,samples=12,opened=False,folder=out):
+ roofstate(opened);s.camera=D.objects['CAM_'+n];s.cycles.samples=samples
+ s.render.resolution_x=width;s.render.resolution_y=int(width*.75)
+ s.render.filepath=str(folder/(file+'.png'));s.render.image_settings.file_format='PNG'
+ print('RENDER',file,flush=True);bpy.ops.render.render(write_still=True)
+def save(path):
+ s.camera=iso;s.render.resolution_x=1600;s.render.resolution_y=1200;s.cycles.samples=36
+ s.render.filepath='//preview/ulang.png'
+ for ar in bpy.context.screen.areas if bpy.context.screen else []:
+  if ar.type=='VIEW_3D':
+   sp=ar.spaces.active;sp.region_3d.view_perspective='CAMERA';sp.overlay.show_overlays=False;sp.shading.color_type='MATERIAL';sp.shading.show_cavity=True;sp.shading.cavity_type='BOTH';sp.region_3d.view_camera_zoom=6
+ bpy.ops.wm.save_as_mainfile(filepath=str(path),compress=True)
+if block:
+ bpy.context.view_layer.material_override=mats['clay']
+ save(master)
+ for n in ['ISO','TOP','DEPAN_ATAS','ENTRY','FRONT','COURT','CORNER','STEEL','CASHIER','WHITE']:render(n,n,800,6,n in ['ISO','TOP','DEPAN_ATAS'])
+else:exec(compile((src/'finish.py').read_text(encoding='utf-8-sig'),'finish.py','exec'))

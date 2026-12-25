@@ -1,0 +1,36 @@
+00:00.032  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.2\5.2\datafiles\colormanagement\config.ocio
+D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\build_antheng.py:44: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  s.world.use_nodes=True
+00:02.078  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\build_antheng.py:89: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=D.materials.new(n);mats[n]=m;m.use_nodes=True
+Info: Saved as "antheng-blockout-v10.blend"
+RENDER ATAP
+00:07.844  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v10\ATAP.png'
+RENDER ISO
+00:10.500  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v10\ISO.png'
+RENDER TOP
+00:13.625  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v10\TOP.png'
+RENDER DEPAN_ATAS
+00:16.672  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v10\DEPAN_ATAS.png'
+RENDER TANGGA
+00:19.485  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v10\TANGGA.png'
+RENDER PONDASI
+00:22.297  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v10\PONDASI.png'
+RENDER ENTRY
+00:26.032  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v10\ENTRY.png'
+RENDER FRONT
+00:29.407  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v10\FRONT.png'
+RENDER COURT
+00:31.641  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v10\COURT.png'
+RENDER CORNER
+00:33.578  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v10\CORNER.png'
+RENDER STEEL
+00:35.750  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v10\STEEL.png'
+RENDER CASHIER
+00:37.985  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v10\CASHIER.png'
+RENDER WHITE
+00:40.125  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\preview-v10\WHITE.png'
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

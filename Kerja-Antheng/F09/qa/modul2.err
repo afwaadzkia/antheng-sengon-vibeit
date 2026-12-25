@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\modul_motor.py", line 57, in <module>
+    u,v=idx[:,0],idx[:,1]
+        ~~~^^^^^
+IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed
+
+Error: script failed, file: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\modul_motor.py', exiting.

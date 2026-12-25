@@ -1,0 +1,15 @@
+00:01.782  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Bersih Ninja 8951 8951 8926 0.1986166079336498
+Bersih NMAX 84660 42330 42330 0.15271062784422895
+Bersih PCX2 463851 463824 463820 0.2406885742359953
+RENDER cat09_SKUTER
+00:12.454  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\cat09_SKUTER.png'
+RENDER cat09_PARKIR_DUA
+00:15.500  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\cat09_PARKIR_DUA.png'
+RENDER cat09_BAGGER
+00:19.219  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\cat09_BAGGER.png'
+RENDER cat09_PARKIR_TIMUR
+00:22.469  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\cat09_PARKIR_TIMUR.png'
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

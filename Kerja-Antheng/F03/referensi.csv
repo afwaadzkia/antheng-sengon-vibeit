@@ -1,0 +1,47 @@
+﻿ID,status,sumber,arah,terlihat,tertutup,patokan cocok,konflik,keputusan
+IG-R01,"terbuka (720, 1280)",Sampul Reel,menuju ujung,"batang ramping, sandaran bilah, papan atas",alas pagar,H03 pagar terang dan jarak huruf di atas,indeks rak dan modul biru berbeda,gunakan siluet halaman
+IG-R02,"terbuka (720, 405)",Sampul Reel,serong konter,"kisi, panel, antrean malam",lantai,K04 kisi dan baris botol,indeks AC dan ruang lain berbeda,tanpa AC
+IG-R03,"terbuka (1170, 2080)",Sampul Reel,searah selasar,"titik cahaya di lorong, logam kiri dan kayu kanan",pangkal terjauh,T03 jendela memanjang dan rangka,sampul saja,dua baris berbeda
+IG-R04,"terbuka (720, 1280)",Sampul Reel,menyeberang teras,"plafon putih, titik lampu dan kolom",perabot tertutup orang,T02 deret kolom dan plafon rata,padat sesaat,pisahkan lampu
+IG-R05,"terbuka (720, 1280)",Sampul Reel,serong di bawah atap,"tepi baja, jendela seberang, pangkas",pertemuan penuh,R06 meja dekat paving dan garis jendela,basah,kilau hujan diabaikan
+IG-R06,"terbuka (720, 1280)",Sampul Reel,menyeberang halaman,"dudukan bulat, bangku blok dan kerikil",sisi jauh,H05 pohon kurus dan tepi blok,eksposur malam,modul bundar
+IG-R07,"terbuka (720, 1280)",Sampul Reel,serong sepanjang paving,"balok, cermin kanan, rak terang",isi rak,B03 kolom beton dan rangka teras,posisi absolut ambigu,braket dan ambalan
+IG-R08,"terbuka (1170, 2080)",Sampul Reel,dari teduh,lantai kotak dan pohon pangkas,kedua ujung,H04 paving dan cabang,lokasi belum pasti,tak mengunci posisi
+IG-R09,"terbuka (720, 1280)",Sampul Reel,parkir malam,"pohon besar, motor dan cahaya panjang",akses,D01 motor dan garis terang,lokasi belum pasti,hanya pembanding
+IG-P01,"terbuka (3024, 4032)","arsip konstruksi, lokasi dan kondisi akhir perlu dicek",sejajar pagar,"roster memanjang, celah dan rangka atap",ujung,B01 kisi dan alas rendah,roster lama,ritme saja
+IG-P02,"terbuka (3024, 4032)","arsip konstruksi, lokasi dan kondisi akhir perlu dicek",sudut luar,"pertemuan atap, ambang bertingkat",bagian dalam,H02 dua arah bidang dan kolom,tangga sementara mungkin berubah,beda elevasi saja
+IG-P03,"terbuka (3024, 4032)","arsip konstruksi, lokasi dan kondisi akhir perlu dicek",ke tetangga,batas rendah dan dinding tinggi,tepi akses,P09 pembatas dan atap tetangga,kepemilikan tak jelas,keluarkan tetangga
+IG-P04,"terbuka (2706, 3608)","arsip konstruksi, lokasi dan kondisi akhir perlu dicek",sepanjang koridor,bukaan kiri dan plafon,ujung koridor,P05 sudut plester dan bukaan,label fungsi,tanpa fungsi
+IG-P05,"terbuka (2455, 3273)","arsip konstruksi, lokasi dan kondisi akhir perlu dicek",melalui bukaan,ambang lebar dan plafon rata,sisi kiri,P04 plester dan garis atas,label lama,tanpa ruang tambahan
+IG-P06,"terbuka (3024, 4032)","arsip konstruksi, lokasi dan kondisi akhir perlu dicek",ke batas belakang,tanah kosong dan fondasi,hubungan ke aula,P07 pisang dan sisi lahan,label biliar,tanpa meja permainan
+IG-P07,"terbuka (2604, 3472)","arsip konstruksi, lokasi dan kondisi akhir perlu dicek",sisi luar,kolom dan lis tinggi,sambungan depan,P06 tanah dan rumpun,label permainan,abaikan fungsi
+IG-P08,"terbuka (3024, 4032)","arsip konstruksi, lokasi dan kondisi akhir perlu dicek",sejajar jalan,"pohon, garis kolom dan bahu jalan",akses aktif,D01 pohon dan garis atap,belum ada pagar akhir,banding lapisan
+IG-P09,"terbuka (3024, 4032)","arsip konstruksi, lokasi dan kondisi akhir perlu dicek",di sela atap,pohon muda dan dua bidang atap,ujung kiri,H02 pertemuan dan pohon tipis,vegetasi berubah,cek bentuk saja
+IG-P10,"terbuka (2431, 3241)","arsip konstruksi, lokasi dan kondisi akhir perlu dicek",dari bawah,kuda-kuda dan silang logam,penutup jadi,T06 kisi dan rusuk,bagian sudah tertutup,abaikan perancah
+TT-D01,"terbuka (497, 720)",Sampul video,serong malam,"motor, pagar dan cahaya tepi",ujung kiri kanan,D02 bilah dan pohon muda,akses belum jelas,pagar terbagi
+TT-D02,"terbuka (405, 720)",Sampul video,jalan menuju pagar,"potongan huruf, motor, batu",awal tulisan,D01 motor dan lis atap,pantulan terbalik,pelat kosong dekat jalan
+TT-D03,"terbuka (405, 720)",Sampul video,samping jalan,"paving, saluran dan pohon rindang",ujung gerai,D02 bibir batu dan motor,pelana belum terikat,hilangkan pelana
+TT-H01,"terbuka (1310, 2332)",Foto album,aksial ke pagar,"paving, kerikil, deret meja dan ujung papan",kiri kanan bangunan,H03 dua lorong dan pagar,perspektif lebar berbeda,sumbu COURT
+TT-H02,"terbuka (1440, 2560)",Foto album,diagonal ke sayap,"dua tepi atap, tiang, pipa balik",tumpuan jauh,H07 bilah dan lengan,jumlah lepas,modul hitam
+TT-H03,"terbuka (1440, 1918)",Foto album,aksial,"papan tinggi, dua jalur dan bilah",bagian belakang papan,H01 pagar dan paving,bukan D02,pelat ujung
+TT-H04,"terbuka (1608, 2144)",Foto album,serong dari paving,"bayang, kerikil, pangkas dan blok",kolom dekat,H05 batang tipis dan blok,bayang bergeser,jalur tepi
+TT-H05,"terbuka (2156, 3836)",Foto album,ke ujung malam,"pohon tipis, bangku, jalur",batas sisi jauh,H04 blok dan batas kerikil,warna lampu,bedakan bahan
+TT-H06,"terbuka (540, 720)",Sampul video,malam dari teduh,"cabang pangkas, meja, cahaya",detail depan,H03 pagar dan papan,lampu silau,cek siluet
+TT-H07,"terbuka (2160, 3840)",Foto album,dari meja,"lengan pipa, lipatan bilah dan batu",sambungan bawah,H02 celah dan lengkung,barang pribadi,modelkan rangka saja
+TT-T01,"terbuka (1270, 2256)",Foto album,ke sudut teras,"plafon lebar, rongga bangku dan tiang",ujung plafon,T02 lampu dan kolom,arah kasir tak pasti,plafon rata
+TT-T02,"terbuka (1608, 2144)",Foto album,sepanjang lorong,"panel kaki melengkung, slot, jalur",belakang baris,T03 slot dan tepi pirang,variasi kursi,potongan nyata
+TT-T03,"terbuka (1608, 2144)",Foto album,sepanjang baja,"jendela panjang, rusuk dan dua baris",ujung rangka,R03 logam kiri dan kayu kanan,kaca buram,tanpa ruang di balik
+TT-T04,"terbuka (2156, 3836)",Foto album,malam di bawah plafon,"titik cahaya, pembagi dan panel",tepi luar,T01 deret bangku dan lampu,kursi anak lepas,tanpa aksesori sementara
+TT-T05,"terbuka (864, 1716)",Foto album,tinggi duduk,"bibir gelap, penyekat dan kursi",plafon dekat,T02 celah dan bukaan samping,perspektif rendah,meja berpanel
+TT-T06,"terbuka (1440, 1518)",Foto album,dari bawah baja,"kipas, sorot, kisi dan tiang",banyak kaki,T03 dinding panjang dan rusuk,teks layar,braket di atap
+TT-K01,"terbuka (1326, 2356)",Foto album,frontal jauh,"bangku dekat, panel, bidang merek dan kisi",sisi kiri,K02 lis panel dan kisi,bangku terpisah,pisahkan meja
+TT-K02,"terbuka (1440, 1920)",Foto album,frontal rendah,"lis ganda, tiang bundar dan sabuk",ujung konter,K03 metal dan sabuk,logo belum diizinkan,pelat netral
+TT-K03,"terbuka (1608, 2144)",Foto album,serong kiri,"terminal, kipas dan bukaan kanan",belakang alat,K02 lis dan antrean,arah akses tidak pasti,sisakan jalur
+TT-K04,"terbuka (2156, 3836)",Foto album,serong malam,"kisi, botol, cahaya bawah",pangkal belakang,R02 kisi dan ritme panel,paparan tinggi,pisah cahaya
+TT-K05,"terbuka (1440, 2560)",Foto album,serong dekat,"serat, pompa dan tumpukan",kaki konter,K04 sambungan dan kisi,isi berubah,wadah netral
+TT-K06,"terbuka (1080, 1440)",Foto album,dari dudukan,"tepi atap, kolom dan sisi terbuka",sebagian muka,K01 bangku dan kisi,bangunan lain,cek bukaan saja
+TT-B01,"terbuka (1608, 2144)",Foto album,serong ke batas,"papan dua kaki, blok dan bangku",ujung kaki,H05 tepi dan bangku,tulisan privat,kuning kosong
+TT-B02,"terbuka (2156, 3836)",Foto album,frontal dinding,"panel kuning, bidang gelap dan undak",fungsi bidang,R07 sorot dan kuning,kaca belum pasti,bidang netral
+TT-B03,"terbuka (1608, 2144)",Foto album,ke atas tiang,"cermin, pelindung dan silang",braket belakang,R07 kisi dan kolom,pantulan distorsi,tanpa kalibrasi pantulan
+TT-B04,"terbuka (1920, 1440)",Foto album,dari atas konter,"baki, takik, kotak bertutup",dasar,B05 bibir dan bungkus,kaca lokal,tanpa etalase besar
+TT-B05,"terbuka (1576, 1440)",Foto album,diagonal ke baki,"slot, kemasan dan roti",isi jauh,B04 baki dan tutup,stok sesaat,siluet tanpa merek

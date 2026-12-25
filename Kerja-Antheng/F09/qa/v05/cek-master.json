@@ -1,0 +1,119 @@
+{
+  "versi": "5.2.0 LTS",
+  "scene": "Antheng · Studi Sengon v05",
+  "anak_atap": 142,
+  "kasir": [
+    -15.789999961853027,
+    5.809999942779541,
+    0.0
+  ],
+  "objek": 1106,
+  "bahan": [
+    "alloy",
+    "amber",
+    "bark",
+    "base",
+    "chrome",
+    "clay",
+    "concrete",
+    "cream",
+    "diffuser",
+    "edge",
+    "foundation",
+    "frost",
+    "glass",
+    "grout",
+    "ink",
+    "leaf",
+    "lightleaf",
+    "mirror",
+    "neutral",
+    "ochre",
+    "Panel_susu",
+    "Panel_susu_B",
+    "pebble",
+    "plaster",
+    "Profil_pintu",
+    "sand",
+    "shadowleaf",
+    "sheet",
+    "slate",
+    "tile",
+    "tile2",
+    "tile3",
+    "toast",
+    "twig",
+    "void",
+    "walnut",
+    "warm",
+    "white",
+    "wood",
+    "wrap"
+  ],
+  "tekstur": [
+    [
+      "concrete.jpg",
+      [
+        512,
+        512
+      ],
+      true
+    ],
+    [
+      "pebble.jpg",
+      [
+        512,
+        512
+      ],
+      true
+    ],
+    [
+      "wood.jpg",
+      [
+        512,
+        512
+      ],
+      true
+    ]
+  ],
+  "ray": [
+    105,
+    []
+  ],
+  "isolasi_sorot": [
+    "Chair_Outdoor_Outdoor_00_00_5",
+    "Chair_Outdoor_OutdoorB_07_00_277"
+  ],
+  "kamera": [
+    "CAM_ISO",
+    "CAM_TOP",
+    "CAM_DEPAN_ATAS",
+    "CAM_DAPUR",
+    "CAM_TAPAK",
+    "CAM_FRONT",
+    "CAM_ENTRY",
+    "CAM_PINTU",
+    "CAM_PINTU_SERONG",
+    "CAM_KELUAR",
+    "CAM_COURT",
+    "CAM_WHITE",
+    "CAM_STEEL",
+    "CAM_CASHIER",
+    "CAM_CORNER",
+    "CAM_K06",
+    "CAM_DETAIL",
+    "CAM_PANEL",
+    "CAM_JOINT",
+    "CAM_TRAY",
+    "CAM_MIRROR",
+    "CAM_SIGN",
+    "CAM_TANGGA",
+    "CAM_ARAH_TURUN",
+    "CAM_AKSON_TANGGA",
+    "CAM_AKSES_KM",
+    "CAM_PONDASI",
+    "CAM_SAMBUNG",
+    "CAM_SELASAR",
+    "CAM_DALAM"
+  ]
+}

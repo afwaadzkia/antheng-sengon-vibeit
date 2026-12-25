@@ -1,0 +1,80 @@
+{
+  "lod_wood": [
+    "JPEG",
+    [
+      512,
+      512
+    ],
+    [
+      "jfif",
+      "jfif_version",
+      "jfif_unit",
+      "jfif_density"
+    ]
+  ],
+  "lod_concrete": [
+    "JPEG",
+    [
+      512,
+      512
+    ],
+    [
+      "jfif",
+      "jfif_version",
+      "jfif_unit",
+      "jfif_density"
+    ]
+  ],
+  "lod_pebble": [
+    "JPEG",
+    [
+      512,
+      512
+    ],
+    [
+      "jfif",
+      "jfif_version",
+      "jfif_unit",
+      "jfif_density"
+    ]
+  ],
+  "poster": [
+    "WEBP",
+    [
+      1600,
+      1200
+    ],
+    [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ]
+  ],
+  "png": 58,
+  "panggilan_potensial": 2006,
+  "antheng-v10b.glb": [
+    2676140,
+    "708a405b8ac77175aca4d4486c03e8ba947b60acb7e9d5b00e7b80c4e31ce62c"
+  ],
+  "antheng-v10.webp": [
+    237962,
+    "0a41110c058f7ed54e2dbf8247734660a03f10d1705a96a7e59000e2941a49e5"
+  ],
+  "scene.json": [
+    519,
+    "58bad1b59a649c1f75bf541162ec7b7cc38fe3921fc15b52d1332e597190f0a5"
+  ],
+  "antheng-final-v10.blend": [
+    119479345,
+    "0b5927aed33f978c449b59aed3a288387710b695c59c5f3d8027f65c5b318737"
+  ],
+  "antheng-web-v10b.blend": [
+    1522875,
+    "ad3d67f03ba5a3a3a6daaa4dcbff882b1adc2c9a106a600eb022e3bdea8cdb18"
+  ],
+  "antheng-blockout-v11.blend": [
+    224278,
+    "140a23ae9b3993c9441a6ebbc7bbc4523496d587e13c404693e19dbeddc5304b"
+  ]
+}

@@ -1,0 +1,72 @@
+tree_small_02 ['blend', 'AO', 'arm', 'branch_ao', 'branch_arm', 'branch_diff', 'branch_disp', 'branch_nor_dx', 'branch_nor_gl', 'branch_rough', 'Diffuse', 'Displacement', 'leaves_alpha', 'leaves_ao', 'leaves_arm', 'leaves_diff', 'leaves_disp', 'leaves_nor_dx', 'leaves_nor_gl', 'leaves_rough', 'nor_dx', 'nor_gl', 'Rough', 'gltf', 'usd', 'fbx']
+jacaranda_tree ['blend', 'branches_ao', 'branches_arm', 'branches_diff', 'branches_disp', 'branches_nor_dx', 'branches_nor_gl', 'branches_rough', 'leaves_alpha', 'leaves_ao', 'leaves_arm', 'leaves_diff', 'leaves_disp', 'leaves_nor_dx', 'leaves_nor_gl', 'leaves_rough', 'trunk_ao', 'trunk_arm', 'trunk_diff', 'trunk_disp', 'trunk_nor_dx', 'trunk_nor_gl', 'trunk_rough', 'gltf', 'usd', 'fbx']
+smooth_concrete_floor ['Diffuse', 'nor_dx', 'nor_gl', 'blend', 'gltf', 'arm', 'AO', 'Displacement', 'Rough', 'mtlx']
+island_tree_01 ['blend', 'AO', 'arm', 'branches_ao', 'branches_arm', 'branches_diff', 'branches_disp', 'branches_nor_dx', 'branches_nor_gl', 'branches_rough', 'Diffuse', 'Displacement', 'leaves_alpha', 'leaves_ao', 'leaves_arm', 'leaves_diff', 'leaves_disp', 'leaves_nor_dx', 'leaves_nor_gl', 'leaves_rough', 'nor_dx', 'nor_gl', 'Rough', 'gltf', 'usd', 'fbx']
+gravel_floor_02 ['Diffuse', 'nor_dx', 'nor_gl', 'blend', 'gltf', 'arm', 'AO', 'Displacement', 'Rough', 'mtlx']
+white_plaster_02 ['Diffuse', 'nor_dx', 'nor_gl', 'blend', 'gltf', 'rough_ao', 'Bump', 'arm', 'AO', 'Displacement', 'Rough', 'spec', 'mtlx']
+cherry_veneer ['blend', 'AO', 'arm', 'Diffuse', 'Displacement', 'nor_dx', 'nor_gl', 'Rough', 'gltf', 'mtlx']
+teak_veneer ['blend', 'AO', 'arm', 'Diffuse', 'Displacement', 'nor_dx', 'nor_gl', 'Rough', 'gltf', 'mtlx']
+concrete_floor_02 ['Diffuse', 'Bump', 'arm', 'AO', 'Rough', 'spec', 'nor_dx', 'nor_gl', 'blend', 'gltf', 'Displacement', 'mtlx']
+gravel_floor_04 ['blend', 'AO', 'arm', 'Diffuse', 'Displacement', 'nor_dx', 'nor_gl', 'Rough', 'gltf', 'mtlx']
+american_walnut_veneer ['blend', 'AO', 'arm', 'Diffuse', 'Displacement', 'nor_dx', 'nor_gl', 'Rough', 'gltf', 'mtlx']
+metal_plate ['Diffuse', 'nor_dx', 'nor_gl', 'blend', 'gltf', 'Bump', 'Metal', 'arm', 'AO', 'Displacement', 'Rough', 'spec', 'mtlx']
+nor_gl.jpg 1287582 1287582
+nor_gl.jpg 1545680 1545680
+Diffuse.jpg 1240441 1240441
+tree_small_02_nor_gl_1k.jpg 1228646 1228646
+island_tree_01_nor_gl_1k.jpg 1207134 1207134
+jacaranda_tree_trunk_nor_gl_1k.jpg 1096100 1096100
+jacaranda_tree_trunk_diff_1k.jpg 896938 896938
+Diffuse.jpg 952532 952532
+jacaranda_tree_trunk_arm_1k.jpg 895975 895975
+tree_small_02_diff_1k.jpg 863246 863246
+Diffuse.jpg 861674 861674
+jacaranda_tree_branches_nor_gl_1k.jpg 819101 819101
+island_tree_01_branches_nor_gl_1k.jpg 819101 819101
+Diffuse.jpg 776097 776097
+island_tree_01_diff_1k.jpg 791327 791327
+Rough.jpg 775206 775206
+nor_gl.jpg 770307 770307
+Rough.jpg 731629 731629
+island_tree_01_arm_1k.jpg 727403 727403
+tree_small_02_arm_1k.jpg 708242 708242
+jacaranda_tree_leaves_nor_gl_1k.jpg 700843 700843
+Diffuse.jpg 692234 692234
+Rough.jpg 691712 691712
+tree_small_02_leaves_nor_gl_1k.jpg 681604 681604
+Rough.jpg 680926 680926
+nor_gl.jpg 652310 652310
+tree_small_02_leaves_arm_1k.jpg 633698 633698
+tree_small_02_branch_nor_gl_1k.jpg 581596 581596
+Diffuse.jpg 612194 612194
+Diffuse.jpg 579182 579182
+jacaranda_tree_leaves_diff_1k.jpg 533896 533896
+jacaranda_tree_branches_diff_1k.jpg 531544 531544
+nor_gl.jpg 529251 529251
+Diffuse.jpg 527219 527219
+island_tree_01_branches_diff_1k.jpg 528304 528304
+Rough.jpg 522104 522104
+island_tree_01_leaves_arm_1k.jpg 489476 489476
+Rough.jpg 488628 488628
+Diffuse.jpg 485750 485750
+jacaranda_tree_branches_arm_1k.jpg 484806 484806
+island_tree_01_branches_arm_1k.jpg 484806 484806
+tree_small_02_branch_diff_1k.jpg 449977 449977
+nor_gl.jpg 414945 414945
+nor_gl.jpg 410625 410625
+island_tree_01_leaves_nor_gl_1k.jpg 379443 379443
+tree_small_02_branch_arm_1k.jpg 375732 375732
+tree_small_02_leaves_diff_1k.jpg 340003 340003
+jacaranda_tree_leaves_arm_1k.jpg 332762 332762
+Rough.jpg 318550 318550
+Rough.jpg 295900 295900
+nor_gl.jpg 288037 288037
+Rough.jpg 269970 269970
+nor_gl.jpg 192757 192757
+jacaranda_tree.gltf 9526 9526
+island_tree_01_leaves_diff_1k.jpg 191886 191886
+tree_small_02.gltf 9075 9075
+island_tree_01.gltf 8576 8576
+island_tree_01.bin 60709812 60709812
+tree_small_02.bin 95102324 95102324
+jacaranda_tree.bin 208307808 208307808

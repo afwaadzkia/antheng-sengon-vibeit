@@ -1,0 +1,146 @@
+{
+  "antheng-final-v09.blend": {
+    "atap": {
+      "utama depan": [
+        4.3805,
+        "Rusuk_depan_-1"
+      ],
+      "kasir": [
+        3.727,
+        "Dapur_tutup"
+      ],
+      "dapur": [
+        3.727,
+        "Dapur_tutup"
+      ],
+      "balik tangga": [
+        3.727,
+        "Dapur_tutup"
+      ],
+      "koridor": [
+        3.756,
+        "Seng_atas_dapur"
+      ],
+      "selasar": [
+        3.242,
+        "Penutup_sel"
+      ],
+      "ruang tamu": [
+        3.145,
+        "Seng_indoor"
+      ],
+      "semi belakang": [
+        3.8727,
+        "Skin_Steel"
+      ],
+      "outdoor": [
+        null,
+        null
+      ],
+      "parkir": [
+        null,
+        null
+      ]
+    },
+    "urutan_turun": [
+      [
+        -13.332,
+        11.584,
+        0.0,
+        "Bordes_ujung_kasir"
+      ],
+      [
+        -13.502,
+        11.867,
+        -0.16,
+        "Anak_tangga_1"
+      ],
+      [
+        -13.667,
+        12.141,
+        -0.32,
+        "Anak_tangga_2"
+      ],
+      [
+        -13.822,
+        12.399,
+        -0.48,
+        "Jalur_turun"
+      ]
+    ],
+    "titik_lepas": [],
+    "skala_negatif": 0
+  },
+  "impor-v09.blend": {
+    "atap": {
+      "utama depan": [
+        4.3805,
+        "Rusuk_depan_-1"
+      ],
+      "kasir": [
+        3.727,
+        "Dapur_tutup"
+      ],
+      "dapur": [
+        3.727,
+        "Dapur_tutup"
+      ],
+      "balik tangga": [
+        3.727,
+        "Dapur_tutup"
+      ],
+      "koridor": [
+        3.727,
+        "Dapur_tutup"
+      ],
+      "selasar": [
+        3.242,
+        "Penutup_sel"
+      ],
+      "ruang tamu": [
+        3.116,
+        "Tutup_indoor"
+      ],
+      "semi belakang": [
+        3.8727,
+        "Skin_Steel"
+      ],
+      "outdoor": [
+        null,
+        null
+      ],
+      "parkir": [
+        null,
+        null
+      ]
+    },
+    "urutan_turun": [
+      [
+        -13.332,
+        11.584,
+        -0.0,
+        "Bordes_ujung_kasir"
+      ],
+      [
+        -13.502,
+        11.867,
+        -0.16,
+        "Anak_tangga_1"
+      ],
+      [
+        -13.667,
+        12.141,
+        -0.32,
+        "Anak_tangga_2"
+      ],
+      [
+        -13.822,
+        12.399,
+        -0.48,
+        "Jalur_turun"
+      ]
+    ],
+    "titik_lepas": [],
+    "skala_negatif": 0
+  }
+}

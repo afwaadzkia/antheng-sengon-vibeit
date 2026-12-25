@@ -1,0 +1,790 @@
+{
+ "waktu": "2026-12-25T17:25:42.705Z",
+ "peramban": "Edg/159.0.4402.78",
+ "results": [
+  {
+   "kelompok": "diorama",
+   "id": "U24",
+   "uji": "194 titik sinar tegak sesuai acuan",
+   "lulus": true,
+   "rincian": "194/194 "
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 320×640: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "zoom200: halaman tamu",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "768: halaman tamu",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "390: halaman tamu",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "320: halaman tamu",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 320×568: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "1440: halaman tamu",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "390: detail dengan galat isian",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "768: detail dengan galat isian",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "320: detail dengan galat isian",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "zoom200: detail dengan galat isian",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "1440: detail dengan galat isian",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 360×740: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "diorama",
+   "id": "U24",
+   "uji": "kamera awal: titik di area terbaca benar, patokan tidak memilih apa pun",
+   "lulus": true,
+   "rincian": "172/172 area, 22/22 bukan area "
+  },
+  {
+   "kelompok": "diorama",
+   "id": "U24",
+   "uji": "kamera diputar 60°: titik di area terbaca benar, patokan tidak memilih apa pun",
+   "lulus": true,
+   "rincian": "172/172 area, 22/22 bukan area "
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 390×844: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "diorama",
+   "id": "U24",
+   "uji": "setelah halaman digulir: titik di area terbaca benar, patokan tidak memilih apa pun",
+   "lulus": true,
+   "rincian": "172/172 area, 22/22 bukan area "
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 844×390: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "diorama",
+   "id": "U24",
+   "uji": "setelah kanvas menjadi tegak: titik di area terbaca benar, patokan tidak memilih apa pun",
+   "lulus": true,
+   "rincian": "172/172 area, 22/22 bukan area "
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 720×450: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "diorama",
+   "id": "U24",
+   "uji": "ketuk area-a di model memilih area-a",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 768×1024: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "320: menunggu",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "768: menunggu",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "diorama",
+   "id": "U24",
+   "uji": "ketuk area-b di model memilih area-b",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 960×540: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "320: staf menunggu",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "zoom200: menunggu",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "390: menunggu",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "320: disetujui",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "1440: menunggu",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 1280×600: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "768: staf menunggu",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "zoom200: staf menunggu",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "390: staf menunggu",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "768: disetujui",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "1440: staf menunggu",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "diorama",
+   "id": "U24",
+   "uji": "ketuk Kasir, antrean, dapur, tangga dan luar tidak memilih area",
+   "lulus": true,
+   "rincian": "1 patokan"
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "zoom200: disetujui",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "390: disetujui",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "320: staf disetujui",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "1440: disetujui",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "diorama",
+   "id": "U26",
+   "uji": "menyeret kamera tidak dianggap klik",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 1366×650: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "768: staf disetujui",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "390: staf disetujui",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "zoom200: staf disetujui",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "320: staf area",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "1440: staf disetujui",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "diorama",
+   "id": "U26",
+   "uji": "cubitan dan sentuhan yang dibatalkan tidak memilih",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "768: staf area",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "diorama",
+   "id": "U26",
+   "uji": "ketukan jari tunggal memilih satu kali",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 1440×900: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "zoom200: staf area",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "390: staf area",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "1440: staf area",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "320: ringkasan aktif tidak menutupi fokus",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "320: konsol bersih",
+   "lulus": true,
+   "rincian": "[]"
+  },
+  {
+   "kelompok": "diorama",
+   "id": "U24",
+   "uji": "atap tertutup: klik tidak menembus ke teras, tidak ada area tertukar",
+   "lulus": true,
+   "rincian": "37/87 titik B masih terlihat dari celah"
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 1920×1080: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "768: ringkasan aktif tidak menutupi fokus",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "768: konsol bersih",
+   "lulus": true,
+   "rincian": "[]"
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "zoom200: ringkasan aktif tidak menutupi fokus",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "zoom200: konsol bersih",
+   "lulus": true,
+   "rincian": "[]"
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "390: ringkasan aktif tidak menutupi fokus",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "390: konsol bersih",
+   "lulus": true,
+   "rincian": "[]"
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "1440: ringkasan aktif tidak menutupi fokus",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tampilan",
+   "id": "U30",
+   "uji": "1440: konsol bersih",
+   "lulus": true,
+   "rincian": "[]"
+  },
+  {
+   "kelompok": "diorama",
+   "id": "U24",
+   "uji": "atap dibuka lagi: titik di area terbaca benar, patokan tidak memilih apa pun",
+   "lulus": true,
+   "rincian": "172/172 area, 22/22 bukan area "
+  },
+  {
+   "kelompok": "diorama",
+   "id": "U26",
+   "uji": "penampil dilepas tanpa kanvas tersisa",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 320×640 3D: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 320×568 3D: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "transfer",
+   "id": "U31",
+   "uji": "ponsel 390: muatan awal ≤ 1 MB tanpa GLB dan Three.js",
+   "lulus": true,
+   "rincian": "617 KB; antheng-v10.webp 238 KB, pintu-1920-ClXPIM8f.webp 144 KB, denah-garis-CoxpYj5M.webp 100 KB, index-sQL7PKkE.js 94 KB"
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 360×740 3D: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 390×844 3D: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 844×390 3D: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 720×450 3D: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "transfer",
+   "id": "U31",
+   "uji": "ponsel 390: GLB ≤ 3 MB, total setelah klik ≤ 5 MB",
+   "lulus": true,
+   "rincian": "GLB 2676 KB, total 3459 KB"
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 768×1024 3D: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 960×540 3D: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 1280×600 3D: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 1366×650 3D: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 1440×900 3D: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 1920×1080 3D: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "transfer",
+   "id": "U31",
+   "uji": "ponsel 390: seluruh halaman dan tur",
+   "lulus": true,
+   "rincian": "total 4638 KB"
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 320×640 3D saat menunggu: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "jelajah",
+   "id": "U26",
+   "uji": "build: lima kali buka-tutup, 1 kanvas saat aktif dan 0 sesudahnya",
+   "lulus": true,
+   "rincian": "1→0 1→0 1→0 1→0 1→0"
+  },
+  {
+   "kelompok": "jelajah",
+   "id": "U26",
+   "uji": "build: listener dan simpul tidak bertambah",
+   "lulus": true,
+   "rincian": "listener 210→210, simpul 657→657, heap 8.4→9.2 MB"
+  },
+  {
+   "kelompok": "jelajah",
+   "id": "U26",
+   "uji": "build: konsol bersih",
+   "lulus": true,
+   "rincian": "[]"
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 320×568 3D saat menunggu: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 360×740 3D saat menunggu: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 390×844 3D saat menunggu: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 844×390 3D saat menunggu: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "transfer",
+   "id": "U31",
+   "uji": "desktop 1440: muatan awal ≤ 1 MB tanpa GLB dan Three.js",
+   "lulus": true,
+   "rincian": "617 KB; antheng-v10.webp 238 KB, pintu-1920-ClXPIM8f.webp 144 KB, denah-garis-CoxpYj5M.webp 100 KB, index-sQL7PKkE.js 94 KB"
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 720×450 3D saat menunggu: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 768×1024 3D saat menunggu: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 960×540 3D saat menunggu: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 1280×600 3D saat menunggu: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "transfer",
+   "id": "U31",
+   "uji": "desktop 1440: GLB ≤ 3 MB, total setelah klik ≤ 5 MB",
+   "lulus": true,
+   "rincian": "GLB 2676 KB, total 3459 KB"
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 1366×650 3D saat menunggu: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 1440×900 3D saat menunggu: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "panggung",
+   "id": "U30",
+   "uji": "panggung 1920×1080 3D saat menunggu: tidak ada yang bertumpuk",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "transfer",
+   "id": "U31",
+   "uji": "desktop 1440: seluruh halaman dan tur",
+   "lulus": true,
+   "rincian": "total 4638 KB"
+  },
+  {
+   "kelompok": "jelajah",
+   "id": "U26",
+   "uji": "dev: lima kali buka-tutup, 1 kanvas saat aktif dan 0 sesudahnya",
+   "lulus": true,
+   "rincian": "1→0 1→0 1→0 1→0 1→0"
+  },
+  {
+   "kelompok": "jelajah",
+   "id": "U26",
+   "uji": "dev: listener dan simpul tidak bertambah",
+   "lulus": true,
+   "rincian": "listener 215→215, simpul 663→663, heap 9.2→10.1 MB"
+  },
+  {
+   "kelompok": "jelajah",
+   "id": "U26",
+   "uji": "dev: konsol bersih",
+   "lulus": true,
+   "rincian": "[]"
+  },
+  {
+   "kelompok": "jelajah",
+   "id": "U26",
+   "uji": "lima kali batal cepat tidak menyisakan kanvas",
+   "lulus": true,
+   "rincian": "[]"
+  },
+  {
+   "kelompok": "jelajah",
+   "id": "U25",
+   "uji": "delapan perhentian tampil dengan judul dan satu gambar penuh",
+   "lulus": true,
+   "rincian": "Pintu serong, Begitu masuk, Teras depan, Kasir, Halaman tengah, Teras belakang, Selasar, Usulan ruang dalam"
+  },
+  {
+   "kelompok": "jelajah",
+   "id": "U25",
+   "uji": "kamera, atap, penanda dan tur tidak membuat atau mengubah permintaan",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "jelajah",
+   "id": "U25",
+   "uji": "konsol bersih",
+   "lulus": true,
+   "rincian": "[]"
+  },
+  {
+   "kelompok": "jelajah",
+   "id": "U26",
+   "uji": "menggulir seluruh tur tetap lancar",
+   "lulus": true,
+   "rincian": "siap 727 ms, bingkai median 10.0 ms, p95 10.2 ms, maks 17 ms"
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+00:00.047  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.2\5.2\datafiles\colormanagement\config.ocio
+METRIK {'versi': 'v05', 'bytes': 2550248, 'MB': 2.550248, 'nodes': 810, 'mesh': 128, 'primitif_unik': 219, 'material': 38, 'tri_unik': 43208, 'tri_tampil': 293796, 'images': [{'bufferView': 12, 'mimeType': 'image/jpeg', 'name': 'concrete'}, {'bufferView': 97, 'mimeType': 'image/jpeg', 'name': 'wood'}, {'bufferView': 208, 'mimeType': 'image/jpeg', 'name': 'pebble'}], 'extensions': ['KHR_materials_emissive_strength'], 'kontrak': {'AREA_A': 1, 'AREA_B': 1, 'HIT_A': 1, 'HIT_B': 1, 'ROOF_MAIN': 1, 'LANDMARK_CASHIER': 1}}
+00:02.844  blend            | Read blend: "D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F03\antheng-blockout-v09.blend"
+00:02.891  blend            | Read blend: "D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\antheng-final-v05.blend"
+RAY master 105 []
+00:03.641  blend            | Read blend: "D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\antheng-web-v05.blend"
+RAY web 105 []
+21:50:09 | INFO: Data are loaded, start creating Blender stuff
+21:50:09 | INFO: Blender create Mesh node ((1.0399999999999991, 0.18, 1.0900000000000003), 'plaster')
+21:50:09 | INFO: Blender create Mesh node ((1.04, 0.045, 2.28), 'slate')
+21:50:09 | INFO: Blender create Mesh node ((0.9400000000000013, 0.18, 3.37), 'plaster')
+21:50:09 | INFO: Blender create Mesh node ((5.611000000000001, 0.18, 3.37), 'plaster')
+21:50:09 | INFO: Blender create Mesh node ((12.5, 2.1999999999999993, 0.1), 'concrete')
+21:50:09 | INFO: Blender create Mesh node ((6.5, 0.168, 3.6100000000000003), 'plaster')
+21:50:09 | INFO: Blender create Mesh node ((10.6, 0.2, 0.38), 'plaster')
+21:50:09 | INFO: Blender create Mesh node ((4.8, 0.33999999999999986, 0.09), 'tile')
+21:50:09 | INFO: Blender create Mesh node Kisi_depan_0
+21:50:09 | INFO: Blender create Mesh node Kisi_depan_1
+21:50:09 | INFO: Blender create Mesh node ((14.0, 2, 0.065), 'grout')
+21:50:09 | INFO: Blender create Mesh node Papan_dua_kaki
+21:50:10 | INFO: Blender create Mesh node Paving_1
+21:50:10 | INFO: Blender create Mesh node ((1.825, 0.065, 0.7200000000000002), 'Panel_susu')
+21:50:10 | INFO: Blender create Mesh node ((2.077715180071888, 0.055, 2.798), 'Panel_susu')
+21:50:10 | INFO: Blender create Mesh node ((2.0777153929339742, 0.055, 2.798), 'Panel_susu_B')
+21:50:10 | INFO: Blender create Mesh node ((2.0777147724212433, 0.055, 2.798), 'Panel_susu')
+21:50:10 | INFO: Blender create Mesh node ((1.4336231229270506, 0.055, 2.798), 'Panel_susu')
+21:50:10 | INFO: Blender create Mesh node ((1.433623637008707, 0.055, 2.798), 'Panel_susu_B')
+21:50:10 | INFO: Blender create Mesh node ((2.0462498664855957, 0.055, 2.798), 'Panel_susu')
+21:50:10 | INFO: Blender create Mesh node ((2.046250343322754, 0.055, 2.798), 'Panel_susu_B')
+21:50:10 | INFO: Blender create Mesh node ((2.0462493896484375, 0.055, 2.798), 'Panel_susu')
+21:50:10 | INFO: Blender create Mesh node ((6.233145273455449, 0.085, 0.067), 'alloy')
+21:50:10 | INFO: Blender create Mesh node ((2.8672468257895063, 0.085, 0.067), 'alloy')
+21:50:10 | INFO: Blender create Mesh node ((8.185, 0.085, 0.067), 'alloy')
+21:50:10 | INFO: Blender create Mesh node ((3.66, 0.091, 0.064), 'alloy')
+21:50:10 | INFO: Blender create Mesh node ((0.047, 0.084, 0.7200000000000002), 'Profil_pintu')
+21:50:10 | INFO: Blender create Mesh node ((0.065, 0.087, 2.93), 'Profil_pintu')
+21:50:10 | INFO: Blender create Mesh node Lite_Chair_Outdoor
+21:50:10 | INFO: Blender create Mesh node Lite_Stool
+21:50:10 | INFO: Blender create Mesh node Lite_Table_Outdoor
+21:50:10 | INFO: Blender create Mesh node Lite_Chair_Bench
+21:50:10 | INFO: Blender create Mesh node Lite_Chair_Metal
+21:50:10 | INFO: Blender create Mesh node Lite_Chair_Panel
+21:50:10 | INFO: Blender create Mesh node Lite_Table_Bench
+21:50:10 | INFO: Blender create Mesh node Lite_Table_Metal
+21:50:10 | INFO: Blender create Mesh node Lite_Table_Panel
+21:50:10 | INFO: Blender create Mesh node ((20, 0.15, 2.62), 'plaster')
+21:50:10 | INFO: Blender create Mesh node Lite_Batu_saluran
+21:50:10 | INFO: Blender create Mesh node ((38.5, 0.3100000000000005, 0.23), 'concrete')
+21:50:10 | INFO: Blender create Mesh node ((26.0, 0.027, 0.036), 'tile')
+21:50:10 | INFO: Blender create Mesh node ((1.35, 0.1, 2.04), 'void')
+21:50:10 | INFO: Blender create Mesh node ((1.02, 0.11, 1.55), 'ochre')
+21:50:10 | INFO: Blender create Mesh node ((1.052, 0.07, 1.58), 'warm')
+21:50:10 | INFO: Blender create Mesh node Lite_Rak_R07
+21:50:10 | INFO: Blender create Mesh node ((1.68, 0.57, 0.156), 'tile')
+21:50:10 | INFO: Blender create Mesh node ((0.156, 10.828, 3.5900000000000003), 'plaster')
+21:50:10 | INFO: Blender create Mesh node ((0.18, 12.84, 3.6100000000000003), 'plaster')
+21:50:10 | INFO: Blender create Mesh node ((12.5, 0.18, 3.37), 'concrete')
+21:50:10 | INFO: Blender create Mesh node ((7.850000000000001, 11, 0.1), 'tile2')
+21:50:10 | INFO: Blender create Mesh node ((38.5, 0.33999999999999986, 0.05), 'void')
+21:50:10 | INFO: Blender create Mesh node Dudukan_jalan_dugaan
+21:50:10 | INFO: Blender create Mesh node ((4.649999999999999, 11, 0.1), 'concrete')
+21:50:10 | INFO: Blender create Mesh node ((0.25, 0.25, 3.37), 'concrete')
+21:50:10 | INFO: Blender create Mesh node ((0.16, 11, 3.37), 'wood')
+21:50:10 | INFO: Blender create Mesh node ((14.0, 22, 0.08800000000000001), 'pebble')
+21:50:10 | INFO: Blender create Mesh node HIT_A
+21:50:10 | INFO: Blender create Mesh node HIT_B
+21:50:10 | INFO: Blender create Mesh node Batas_kaca_dugaan
+21:50:10 | INFO: Blender create Mesh node ((0.176, 17.8, 3.25), 'plaster')
+21:50:10 | INFO: Blender create Mesh node ((6.24, 0.17, 3.25), 'concrete')
+21:50:10 | INFO: Blender create Mesh node Lis_indoor_dugaan
+21:50:10 | INFO: Blender create Mesh node Lite_Baki
+21:50:10 | INFO: Blender create Mesh node Lite_Roti0
+21:50:10 | INFO: Blender create Mesh node Lite_Roti1
+21:50:10 | INFO: Blender create Mesh node Lite_Bangku_depan_kasir
+21:50:10 | INFO: Blender create Mesh node Lite_bottle
+21:50:10 | INFO: Blender create Mesh node Kasir_tujuh_panel
+21:50:10 | INFO: Blender create Mesh node Lite_Kipas_meja
+21:50:10 | INFO: Blender create Mesh node Lite_Kotak_bertutup
+21:50:10 | INFO: Blender create Mesh node Panel_belakang_netral
+21:50:10 | INFO: Blender create Mesh node Lite_pump
+21:50:10 | INFO: Blender create Mesh node Lite_terminal
+21:50:10 | INFO: Blender create Mesh node Sabuk_1
+21:50:10 | INFO: Blender create Mesh node Sabuk_2
+21:50:10 | INFO: Blender create Mesh node Sabuk_3
+21:50:10 | INFO: Blender create Mesh node Lite_Tiang
+21:50:10 | INFO: Blender create Mesh node Lite_Cup
+21:50:10 | INFO: Blender create Mesh node ((6.0, 26, 0.22), 'concrete')
+21:50:10 | INFO: Blender create Mesh node ((6.5, 17.8, 0.1), 'tile')
+21:50:10 | INFO: Blender create Mesh node ((6.0, 17.8, 0.1), 'concrete')
+21:50:10 | INFO: Blender create Mesh node Lite_Motor
+21:50:10 | INFO: Blender create Mesh node ((38.5, 4.6, 0.065), 'grout')
+21:50:10 | INFO: Blender create Mesh node Paving_0
+21:50:11 | INFO: Blender create Mesh node Paving_2
+21:50:11 | INFO: Blender create Mesh node Penanda_halaman_tanpa_teks
+21:50:11 | INFO: Blender create Mesh node Lite_Botani_Pangkas
+21:50:11 | INFO: Blender create Mesh node Lite_Botani_Ramping
+21:50:11 | INFO: Blender create Mesh node Lite_Botani_Jalan
+21:50:11 | INFO: Blender create Mesh node ((38.5, 15.6, 0.24), 'concrete')
+21:50:11 | INFO: Blender create Mesh node ((38.5, 0.6500000000000004, 0.24), 'foundation')
+21:50:11 | INFO: Blender create Mesh node ((38.5, 36.25, 0.42), 'base')
+21:50:11 | INFO: Blender create Mesh node ((6.0, 0.17, 0.74), 'plaster')
+21:50:11 | INFO: Blender create Mesh node ((12.5, 0.07, 0.38), 'plaster')
+21:50:11 | INFO: Blender create Mesh node ((12.5, 13.2, 0.13), 'sheet')
+21:50:11 | INFO: Blender create Mesh node ((12.5, 13.2, 0.054), 'white')
+21:50:11 | INFO: Blender create Mesh node ((6.5, 17.8, 0.188), 'white')
+21:50:11 | INFO: Blender create Mesh node Lite_Tanam
+21:50:11 | INFO: Blender create Mesh node ((6.5, 17.8, 0.158), 'sheet')
+21:50:11 | INFO: Blender create Mesh node ((0.2, 17.8, 0.22), 'alloy')
+21:50:11 | INFO: Blender create Mesh node ((0.097, 17.8, 0.4), 'plaster')
+21:50:11 | INFO: Blender create Mesh node ((6, 0.1, 0.4), 'plaster')
+21:50:11 | INFO: Blender create Mesh node ((6, 17.8, 0.116), 'sheet')
+21:50:11 | INFO: Blender create Mesh node Rusuk_sel
+21:50:11 | INFO: Blender create Mesh node Lite_Sorot
+21:50:11 | INFO: Blender create Mesh node ((30.65, 0.22, 0.22), 'plaster')
+21:50:11 | INFO: Blender create Mesh node ((26.24, 5.691162443648924, 0.083), 'sheet')
+21:50:11 | INFO: Blender create Mesh node Lite_Rusuk
+21:50:11 | INFO: Blender create Mesh node Kisi_pijar
+21:50:11 | INFO: Blender create Mesh node ((26.16, 0.083, 0.42), 'white')
+21:50:11 | INFO: Blender create Mesh node ((26.14, 11.12, 0.094), 'white')
+21:50:11 | INFO: Blender create Mesh node Gable
+21:50:11 | INFO: Blender create Mesh node ((0.21, 26, 0.22), 'plaster')
+21:50:11 | INFO: Blender create Mesh node Lite_Grid_rusuk_sambungan
+21:50:11 | INFO: Blender create Mesh node Lite_Hub
+21:50:11 | INFO: Blender create Mesh node Rotor
+21:50:11 | INFO: Blender create Mesh node Lite_Lis_Baja
+21:50:11 | INFO: Blender create Mesh node ((6.478238100749308, 26.24, 0.09), 'sheet')
+21:50:11 | INFO: Blender create Mesh node Blok
+21:50:11 | INFO: Blender create Mesh node ((0.25, 0.25, 3.25), 'concrete')
+21:50:11 | INFO: Blender create Mesh node ((6, 0.15, 2.5), 'plaster')
+21:50:11 | INFO: Blender create Mesh node Lite_Cermin_cembung
+21:50:11 | INFO: Blender create Mesh node Jendela_menerus
+21:50:11 | INFO: Blender create Mesh node ((38.5, 35.6, 0.17), 'foundation')
+21:50:11 | INFO: Blender create Mesh node ((26.0, 11, 0.1), 'concrete')
+21:50:11 | INFO: Blender create Mesh node ((1.94, 0.32, 0.12), 'tile')
+21:50:11 | INFO: Blender create Mesh node Bordes_ujung_kasir
+21:50:11 | INFO: Blender create Mesh node ((1.915, 0.028, 0.002), 'grout')
+21:50:11 | INFO: glTF import finished in 1.61s
+RAY impor 185 []
+00:08.063  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:20.250  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\GLB_ISO.png'
+00:25.141  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\GLB_TOP.png'
+D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\src\verify.py:127: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=D.materials.new(k);m.use_nodes=True
+00:36.281  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\qa\HIT.png'
+Info: Saved as "impor-v05.blend"
+QA DONE
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

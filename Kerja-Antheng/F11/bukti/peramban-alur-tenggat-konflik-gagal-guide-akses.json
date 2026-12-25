@@ -1,0 +1,664 @@
+{
+ "waktu": "2026-12-25T17:22:56.516Z",
+ "peramban": "Edg/159.0.4402.78",
+ "results": [
+  {
+   "kelompok": "alur",
+   "id": "U03",
+   "uji": "memilih Area A dari daftar",
+   "lulus": true,
+   "rincian": "{\"judul\":\"Area A\\nHalaman terbuka di tengah\",\"isian\":\"Ajukan tempat di Area A\",\"daftar\":\"true,false\",\"foto\":\"Deretan meja dan kursi hitam mengapit jalur terbuka di halaman.\"}"
+  },
+  {
+   "kelompok": "konflik",
+   "id": "U05",
+   "uji": "tab tamu berubah, waktu cek area A tetap",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tenggat",
+   "id": "U04",
+   "uji": "detik 599 masih segar dan bisa diajukan",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U03",
+   "uji": "memilih Area B dari daftar",
+   "lulus": true,
+   "rincian": "{\"judul\":\"Area B\\nTeras depan, teras belakang dan selasar\",\"isian\":\"Ajukan tempat di Area B\",\"daftar\":\"false,true\",\"foto\":\"Teras depan berplafon dengan bangku dan kursi panel kayu.\"}"
+  },
+  {
+   "kelompok": "konflik",
+   "id": "U10",
+   "uji": "area penuh tidak bisa diajukan",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "konflik",
+   "id": "U10",
+   "uji": "area menjadi penuh saat ditinjau: tidak terkirim",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "konflik",
+   "id": "U10",
+   "uji": "area ditutup tidak bisa diajukan",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "konflik",
+   "id": "U06",
+   "uji": "petugas kedua diminta memeriksa ulang, data pertama bertahan",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "konflik",
+   "id": "U09",
+   "uji": "dua sesi kirim bersamaan: satu alokasi, satu kartu",
+   "lulus": true,
+   "rincian": "{\"aktif\":1,\"cards\":1}"
+  },
+  {
+   "kelompok": "konflik",
+   "id": "U09",
+   "uji": "yang kalah mendapat penjelasan",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "konflik",
+   "id": "U10",
+   "uji": "penerimaan dijeda mengunci pengajuan",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "konflik",
+   "id": "U09",
+   "uji": "sesi yang sama tidak bisa meminta area kedua",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U07",
+   "uji": "#jumlah \"0\" ditolak di dekat kolom",
+   "lulus": true,
+   "rincian": "{\"pesan\":\"Isi jumlah orang dengan angka bulat 1 sampai 4.\",\"salah\":\"true\",\"fokus\":\"jumlah\"}"
+  },
+  {
+   "kelompok": "konflik",
+   "id": "U17",
+   "uji": "batal saat menunggu melepas alokasi tanpa cek ulang",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U07",
+   "uji": "#jumlah \"5\" ditolak di dekat kolom",
+   "lulus": true,
+   "rincian": "{\"pesan\":\"Isi jumlah orang dengan angka bulat 1 sampai 4.\",\"salah\":\"true\",\"fokus\":\"jumlah\"}"
+  },
+  {
+   "kelompok": "tenggat",
+   "id": "U12",
+   "uji": "detik 119 disetujui dengan 900 detik penuh",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tenggat",
+   "id": "U12",
+   "uji": "detik 120 menjadi tidak dijawab, tanpa kode, tombol setuju hilang",
+   "lulus": true,
+   "rincian": "unanswered"
+  },
+  {
+   "kelompok": "tenggat",
+   "id": "U12",
+   "uji": "staf diingatkan melepas tanda yang telanjur dipasang",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tenggat",
+   "id": "U32",
+   "uji": "pembaca layar diberi tahu dua menit tersisa",
+   "lulus": true,
+   "rincian": "Permintaan Area A disetujui. Kamu punya 15 menit untuk menunjukkan kode di kasir."
+  },
+  {
+   "kelompok": "tenggat",
+   "id": "U04",
+   "uji": "detik 600 menjadi belum ada info dan terkunci",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "konflik",
+   "id": "U11",
+   "uji": "penolakan beralasan melepas alokasi tanpa kode",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tenggat",
+   "id": "U19",
+   "uji": "dibuka lagi setelah tenggat: sudah kedaluwarsa, kode tidak tampil",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "konflik",
+   "id": "U18",
+   "uji": "satu status akhir, satu pelepasan",
+   "lulus": true,
+   "rincian": "{\"status\":\"cancelled\",\"versi\":[1,2]}"
+  },
+  {
+   "kelompok": "tenggat",
+   "id": "U16",
+   "uji": "detik 899 sah",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U07",
+   "uji": "#jumlah \"2,5\" ditolak di dekat kolom",
+   "lulus": true,
+   "rincian": "{\"pesan\":\"Isi jumlah orang dengan angka bulat 1 sampai 4.\",\"salah\":\"true\",\"fokus\":\"jumlah\"}"
+  },
+  {
+   "kelompok": "tenggat",
+   "id": "U16",
+   "uji": "detik 900 kedaluwarsa, kode hilang dari kartu, alokasi lepas",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U07",
+   "uji": "#jumlah \"2.5\" ditolak di dekat kolom",
+   "lulus": true,
+   "rincian": "{\"pesan\":\"Isi jumlah orang dengan angka bulat 1 sampai 4.\",\"salah\":\"true\",\"fokus\":\"jumlah\"}"
+  },
+  {
+   "kelompok": "konflik",
+   "id": "U17",
+   "uji": "batal setelah disetujui melepas alokasi dan mewajibkan cek ulang",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "konflik",
+   "id": "U10",
+   "uji": "area yang perlu cek ulang terkunci",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U07",
+   "uji": "#jumlah \"\" ditolak di dekat kolom",
+   "lulus": true,
+   "rincian": "{\"pesan\":\"Isi jumlah orang dengan angka bulat 1 sampai 4.\",\"salah\":\"true\",\"fokus\":\"jumlah\"}"
+  },
+  {
+   "kelompok": "tenggat",
+   "id": "U04",
+   "uji": "semua basi: ringkasan jujur tanpa status pengganti",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "tenggat",
+   "id": "U20",
+   "uji": "setelah cek ulang, tab baru bisa mengajukan lagi",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U07",
+   "uji": "#jumlah \"dua\" ditolak di dekat kolom",
+   "lulus": true,
+   "rincian": "{\"pesan\":\"Isi jumlah orang dengan angka bulat 1 sampai 4.\",\"salah\":\"true\",\"fokus\":\"jumlah\"}"
+  },
+  {
+   "kelompok": "konflik",
+   "id": "U22",
+   "uji": "tanpa BroadcastChannel tab tamu menyusul lewat pembacaan berkala",
+   "lulus": true,
+   "rincian": "3.4 dtk"
+  },
+  {
+   "kelompok": "alur",
+   "id": "U07",
+   "uji": "#eta \"0\" ditolak di dekat kolom",
+   "lulus": true,
+   "rincian": "{\"pesan\":\"Isi perkiraan tiba dengan angka bulat 1 sampai 15 menit.\",\"salah\":\"true\",\"fokus\":\"eta\"}"
+  },
+  {
+   "kelompok": "konflik",
+   "id": "U08",
+   "uji": "kirim ulang dengan ID sama: satu alokasi dan satu catatan",
+   "lulus": true,
+   "rincian": "{\"jujur\":false,\"aksi\":1}"
+  },
+  {
+   "kelompok": "gagal",
+   "id": "U21",
+   "uji": "rekaman rusak tidak diganti diam-diam",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "gagal",
+   "id": "U23",
+   "uji": "GLB gagal: pesan jelas, tanpa kanvas",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "gagal",
+   "id": "U23",
+   "uji": "poster rusak: penanda disembunyikan, daftar jalan",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "gagal",
+   "id": "U23",
+   "uji": "jaringan lambat: ada kemajuan dan form tetap bisa dipakai",
+   "lulus": true,
+   "rincian": "Memuat model 3D… 0%\nBatal"
+  },
+  {
+   "kelompok": "gagal",
+   "id": "U21",
+   "uji": "penyimpanan diblokir: panduan jalan, tanpa status rekaan, tanpa form",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U07",
+   "uji": "#eta \"16\" ditolak di dekat kolom",
+   "lulus": true,
+   "rincian": "{\"pesan\":\"Masih terlalu jauh. Ajukan lagi saat perjalananmu tinggal 15 menit atau kurang.\",\"salah\":\"true\",\"fokus\":\"eta\"}"
+  },
+  {
+   "kelompok": "gagal",
+   "id": "U23",
+   "uji": "WebGL mati: daftar dan menu jalan",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "gagal",
+   "id": "U23",
+   "uji": "konteks hilang di tengah jalan ditangani",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "gagal",
+   "id": "U21",
+   "uji": "atur ulang dari tab staf memulihkan kedua tab",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "gagal",
+   "id": "U21",
+   "uji": "atur ulang hanya berjalan setelah dikonfirmasi",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "gagal",
+   "id": "U21",
+   "uji": "gagal tulis tidak mengaku berhasil",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "guide",
+   "id": "U01",
+   "uji": "guide \"/\" hanya berisi info",
+   "lulus": true,
+   "rincian": "Lewati navigasi\nPanduan kunjungan warung\nPanduan ini sedang disiapkan\n\nBelum ada"
+  },
+  {
+   "kelompok": "gagal",
+   "id": "U23",
+   "uji": "pengajuan lewat daftar selesai saat 3D gagal",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "gagal",
+   "id": "U21",
+   "uji": "kirim ulang setelah pulih menghasilkan satu permintaan",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U07",
+   "uji": "#eta \"1.5\" ditolak di dekat kolom",
+   "lulus": true,
+   "rincian": "{\"pesan\":\"Isi perkiraan tiba dengan angka bulat 1 sampai 15 menit.\",\"salah\":\"true\",\"fokus\":\"eta\"}"
+  },
+  {
+   "kelompok": "guide",
+   "id": "U01",
+   "uji": "guide \"#staf-simulasi\" hanya berisi info",
+   "lulus": true,
+   "rincian": "Lewati navigasi\nPanduan kunjungan warung\nPanduan ini sedang disiapkan\n\nBelum ada"
+  },
+  {
+   "kelompok": "gagal",
+   "id": "U23",
+   "uji": "katalog dan manifest hilang: daftar, menu, form jalan tanpa tombol 3D",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "gagal",
+   "id": "U21",
+   "uji": "panel staf menjelaskan hal yang sama",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U07",
+   "uji": "#eta \"\" ditolak di dekat kolom",
+   "lulus": true,
+   "rincian": "{\"pesan\":\"Isi perkiraan tiba dengan angka bulat 1 sampai 15 menit.\",\"salah\":\"true\",\"fokus\":\"eta\"}"
+  },
+  {
+   "kelompok": "guide",
+   "id": "U01",
+   "uji": "guide \"?mode=demo\" hanya berisi info",
+   "lulus": true,
+   "rincian": "Lewati navigasi\nPanduan kunjungan warung\nPanduan ini sedang disiapkan\n\nBelum ada"
+  },
+  {
+   "kelompok": "guide",
+   "id": "U01",
+   "uji": "guide \"?demo=1#staf-simulasi\" hanya berisi info",
+   "lulus": true,
+   "rincian": "Lewati navigasi\nPanduan kunjungan warung\nPanduan ini sedang disiapkan\n\nBelum ada"
+  },
+  {
+   "kelompok": "alur",
+   "id": "U07",
+   "uji": "1 orang dan 1 menit diterima",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "guide",
+   "id": "U01",
+   "uji": "guide \"#%73taf-simulasi\" hanya berisi info",
+   "lulus": true,
+   "rincian": "Lewati navigasi\nPanduan kunjungan warung\nPanduan ini sedang disiapkan\n\nBelum ada"
+  },
+  {
+   "kelompok": "guide",
+   "id": "U01",
+   "uji": "tanpa tautan rute selama tujuan belum terverifikasi",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "guide",
+   "id": "U02",
+   "uji": "guide tidak membuat basis data demo",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "guide",
+   "id": "U02",
+   "uji": "guide tidak meminta aset demo",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U07",
+   "uji": "4 orang dan 15 menit diterima",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "gagal",
+   "id": "U23",
+   "uji": "Coba lagi membuka 3D tanpa menghilangkan permintaan",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "gagal",
+   "id": "U26",
+   "uji": "dibatalkan saat mengunduh: tidak ada kanvas yang muncul belakangan",
+   "lulus": true,
+   "rincian": "[]"
+  },
+  {
+   "kelompok": "alur",
+   "id": "U32",
+   "uji": "menunggu tanpa kode, batas jawaban 18.42.00 WIB",
+   "lulus": true,
+   "rincian": "Staf sedang mengecek  Area A · 4 orang · perkiraan 10 menit  Tempat belum disisihkan. Biarkan halaman ini terbuka.  2 menit 00 detik Batas jawaban 18.42.00 WIB  Batalkan permintaan Cek lagi Staf simulasi · Buka di tab kedua pada perangkat ini"
+  },
+  {
+   "kelompok": "guide",
+   "id": "U02",
+   "uji": "aset demo dijawab 404 oleh guide",
+   "lulus": true,
+   "rincian": "[404,404,404,404]"
+  },
+  {
+   "kelompok": "alur",
+   "id": "U11",
+   "uji": "setuju tanpa centang ditolak dan permintaan tetap menunggu",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U32",
+   "uji": "kode sama di dua tab, batas 18.56.00 WIB, sisa 15 menit penuh",
+   "lulus": true,
+   "rincian": "Tempatmu sudah disiapkan  Area A · 4 orang  Kode simulasi AN-6111  15 menit 00 detik Tunjukkan kode ke kasir sebelum 18.56.00 WIB  Dari pintu serong, kasir ada di sebelah kiri.  Batalkan reservasi Cek lagi"
+  },
+  {
+   "kelompok": "alur",
+   "id": "U25",
+   "uji": "pilih B dan buka menu tidak mengubah reservasi A",
+   "lulus": true,
+   "rincian": "Area A · Disetujui\nsisa 15 menit 00 detik"
+  },
+  {
+   "kelompok": "alur",
+   "id": "U25",
+   "uji": "ringkasan mengembalikan ke kartu dengan kode yang sama",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U13",
+   "uji": "muat ulang pada detik 300: sisa 10 menit, batas tetap 18.56.00",
+   "lulus": true,
+   "rincian": "10 menit 00 detik Tunjukkan kode ke kasir sebelum 18.56.00 WIB"
+  },
+  {
+   "kelompok": "alur",
+   "id": "U14",
+   "uji": "laporan basi dan jeda tidak menghapus kode",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "akses",
+   "id": "U30",
+   "uji": "Tab pertama menawarkan lompatan ke pilihan area",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U15",
+   "uji": "kode salah tidak mencatat kedatangan",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U15",
+   "uji": "kode benar mencatat satu kedatangan dan melepas alokasi",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "guide",
+   "id": "U31",
+   "uji": "seluruh berkas termuat relatif di /coba/warkop/",
+   "lulus": true,
+   "rincian": "[]"
+  },
+  {
+   "kelompok": "alur",
+   "id": "U20",
+   "uji": "area wajib dicek ulang setelah tamu tiba",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U20",
+   "uji": "membuka penerimaan saja belum membuka area",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "akses",
+   "id": "U30",
+   "uji": "pengajuan selesai hanya dengan keyboard, fokus selalu terlihat",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U20",
+   "uji": "cek ulang membuka pengajuan baru",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U32",
+   "uji": "pita simulasi tampil dan kode tidak ada di URL tamu",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U32",
+   "uji": "konsol tamu bersih",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U32",
+   "uji": "pita simulasi tampil dan kode tidak ada di URL staf",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U32",
+   "uji": "konsol staf bersih",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "alur",
+   "id": "U32",
+   "uji": "jam awal sesuai contoh",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "akses",
+   "id": "U30",
+   "uji": "pengurangan gerak: tanpa intro, tanpa animasi, kamera berpindah langsung",
+   "lulus": true,
+   "rincian": "{\"moving\":0,\"partial\":0}"
+  },
+  {
+   "kelompok": "akses",
+   "id": "U29",
+   "uji": "kategori kosong punya jalan kembali",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "akses",
+   "id": "U29",
+   "uji": "setiap kategori menyaring dan Semua memulihkan",
+   "lulus": true,
+   "rincian": "{\"Semua\":7,\"Kopi\":2,\"Bukan kopi\":2,\"Makan\":2,\"Camilan\":1,\"Paket rombongan\":0}"
+  },
+  {
+   "kelompok": "akses",
+   "id": "U29",
+   "uji": "detail tanpa catatan isi mengatakannya terus terang",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "akses",
+   "id": "U29",
+   "uji": "kartu permintaan tetap ada",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "akses",
+   "id": "U28",
+   "uji": "menu dan harga berlabel simulasi",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "akses",
+   "id": "U01",
+   "uji": "salin alamat punya cadangan manual, tanpa tombol rute tebakan",
+   "lulus": true,
+   "rincian": ""
+  },
+  {
+   "kelompok": "akses",
+   "id": "U30",
+   "uji": "tombol kembali mempertahankan area dan isian",
+   "lulus": true,
+   "rincian": ""
+  }
+ ]
+}

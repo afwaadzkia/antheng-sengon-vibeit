@@ -1,0 +1,6 @@
+﻿"Kode","Objek","Titik awal","Titik akhir","Nilai","Satuan","Metode","Foto terkait","Tanggal","Pencatat","Status"
+"U01","Bentang kolom","Pusat kolom 1","Pusat kolom 2","","cm","","","","","Belum diukur"
+"U02","Jalur masuk","Tepi kiri","Tepi kanan","","cm","","","","","Belum diukur"
+"U03","Lebar meja","Sisi kiri","Sisi kanan","","cm","","","","","Belum diukur"
+"U04","Tinggi konter","Lantai","Permukaan","","cm","","","","","Belum diukur"
+"U05","Lebar fasad","Ujung terverifikasi A","Ujung terverifikasi B","","m","","","","","Belum diukur"

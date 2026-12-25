@@ -1,0 +1,19 @@
+# Bisa dibuat ulang
+node_modules/
+dist/
+__pycache__/
+*.pyc
+
+# Cadangan otomatis Blender
+*.blend[0-9]
+*.blend[0-9][0-9]
+
+# Rahasia dan pengaturan pribadi
+.env
+.env.*
+.claude/settings.local.json
+
+# Sistem
+.DS_Store
+Thumbs.db
+desktop.ini

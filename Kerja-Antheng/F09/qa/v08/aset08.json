@@ -1,0 +1,593 @@
+{
+  "Asli_CVO": {
+    "titik": 141502,
+    "segitiga": 242092,
+    "luas_hampir_nol": 0,
+    "ganda_indeks": 0,
+    "tepi_terbuka": 39152,
+    "tepi_lebih_dua": 0,
+    "material": 1,
+    "peta": {
+      "material_baseColor.jpeg": {
+        "px": [
+          2048,
+          2048
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "material_metallicRoughness.png": {
+        "px": [
+          2048,
+          2048
+        ],
+        "espace": "Non-Color",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "material_normal.jpeg": {
+        "px": [
+          2048,
+          2048
+        ],
+        "espace": "Non-Color",
+        "tertanam": true,
+        "tersambung": true
+      }
+    },
+    "uv": [
+      [
+        "UVMap",
+        4.999999873689376e-06,
+        0.9999930262565613
+      ],
+      [
+        "UVMap.001",
+        4.999999873689376e-06,
+        0.9999930262565613
+      ],
+      [
+        "UVMap.002",
+        4.999999873689376e-06,
+        0.9999930262565613
+      ],
+      [
+        "UVMap.003",
+        4.999999873689376e-06,
+        0.9999930262565613
+      ]
+    ]
+  },
+  "Asli_M3": {
+    "titik": 8028,
+    "segitiga": 6618,
+    "luas_hampir_nol": 0,
+    "ganda_indeks": 0,
+    "tepi_terbuka": 7872,
+    "tepi_lebih_dua": 0,
+    "material": 9,
+    "peta": {},
+    "uv": [
+      [
+        "UVMap",
+        -0.010944485664367676,
+        1.0000001192092896
+      ]
+    ]
+  },
+  "Asli_NMAX": {
+    "titik": 84207,
+    "segitiga": 84660,
+    "luas_hampir_nol": 0,
+    "ganda_indeks": 0,
+    "tepi_terbuka": 69246,
+    "tepi_lebih_dua": 0,
+    "material": 31,
+    "peta": {
+      "inox_copy1_0_baseColor.jpeg": {
+        "px": [
+          128,
+          128
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "Metal_Aluminum_Anodized_baseColor.jpeg": {
+        "px": [
+          256,
+          256
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "YAMAHA_MIO_SPORTY_CW_baseColor.jpeg": {
+        "px": [
+          512,
+          256
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "motor_yamaha_nmax_2_emissive.jpeg": {
+        "px": [
+          512,
+          512
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "ko_copy_1_baseColor.jpeg": {
+        "px": [
+          2048,
+          1024
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "motor_yamaha_nmax_emissive.jpeg": {
+        "px": [
+          512,
+          512
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "ko_copy_baseColor.jpeg": {
+        "px": [
+          2048,
+          1024
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "inox_copy1_baseColor.jpeg": {
+        "px": [
+          128,
+          128
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      }
+    },
+    "uv": [
+      [
+        "UVMap",
+        -4.248325824737549,
+        4.871425151824951
+      ]
+    ]
+  },
+  "Asli_Ninja": {
+    "titik": 9284,
+    "segitiga": 8951,
+    "luas_hampir_nol": 25,
+    "ganda_indeks": 0,
+    "tepi_terbuka": 8603,
+    "tepi_lebih_dua": 0,
+    "material": 6,
+    "peta": {
+      "bem2_metallic_baseColor.png": {
+        "px": [
+          8,
+          8
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      }
+    },
+    "uv": [
+      [
+        "UVMap",
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "Asli_PCX2": {
+    "titik": 299819,
+    "segitiga": 463851,
+    "luas_hampir_nol": 4,
+    "ganda_indeks": 0,
+    "tepi_terbuka": 124612,
+    "tepi_lebih_dua": 65,
+    "material": 32,
+    "peta": {
+      "disco_de_freio_baseColor.png": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "uni_hondaChromeLogo_alpha_baseColor.png": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "Material.008_baseColor.jpeg": {
+        "px": [
+          512,
+          512
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "logo_baseColor.png": {
+        "px": [
+          512,
+          512
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      }
+    },
+    "uv": [
+      [
+        "UVMap",
+        -1143865.875,
+        10240.0009765625
+      ],
+      [
+        "UVMap.001",
+        -1143865.875,
+        442.38494873046875
+      ]
+    ]
+  },
+  "Asli_R1": {
+    "titik": 101940,
+    "segitiga": 92768,
+    "luas_hampir_nol": 0,
+    "ganda_indeks": 0,
+    "tepi_terbuka": 92414,
+    "tepi_lebih_dua": 0,
+    "material": 31,
+    "peta": {
+      "Front_End_baseColor.png": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "Lights_-_Plastic_baseColor.png": {
+        "px": [
+          512,
+          512
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "Mechanicals_baseColor.png": {
+        "px": [
+          2048,
+          2048
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "Sprocket_baseColor.png": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "Rims_baseColor.png": {
+        "px": [
+          512,
+          512
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "Rear_Tire_baseColor.png": {
+        "px": [
+          512,
+          512
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "Brake_Discs_baseColor.png": {
+        "px": [
+          512,
+          512
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "Main_Decals_baseColor.png": {
+        "px": [
+          2048,
+          2048
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "Front_Tire_baseColor.png": {
+        "px": [
+          512,
+          512
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "Display_baseColor.png": {
+        "px": [
+          1024,
+          512
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "Muffler_baseColor.png": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "Exhaust_baseColor.png": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "Chain_baseColor.png": {
+        "px": [
+          256,
+          256
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      }
+    },
+    "uv": [
+      [
+        "UVMap",
+        -0.001000046730041504,
+        4.99852180480957
+      ],
+      [
+        "UVMap.001",
+        0.0,
+        3.990715980529785
+      ]
+    ]
+  },
+  "PH_jacaranda_tree_master": {
+    "titik": 686485,
+    "segitiga": 649818,
+    "luas_hampir_nol": 0,
+    "ganda_indeks": 0,
+    "tepi_terbuka": 658566,
+    "tepi_lebih_dua": 6308,
+    "material": 3,
+    "peta": {
+      "jacaranda_tree_trunk_diff_1k.jpg": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "jacaranda_tree_trunk_nor_gl_1k.jpg": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "Non-Color",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "jacaranda_tree_trunk_arm_1k.jpg": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "Non-Color",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "jacaranda_tree_branches_diff_1k.jpg": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "jacaranda_tree_branches_nor_gl_1k.jpg": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "Non-Color",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "jacaranda_tree_branches_arm_1k.jpg": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "Non-Color",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "jacaranda_tree_leaves_diff_1k.jpg": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "jacaranda_tree_leaves_nor_gl_1k.jpg": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "Non-Color",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "jacaranda_tree_leaves_arm_1k.jpg": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "Non-Color",
+        "tertanam": true,
+        "tersambung": true
+      }
+    },
+    "uv": [
+      [
+        "UVMap",
+        -2.3170318603515625,
+        575.1121215820312
+      ]
+    ]
+  },
+  "PH_tree_small_02_master": {
+    "titik": 384318,
+    "segitiga": 467022,
+    "luas_hampir_nol": 0,
+    "ganda_indeks": 0,
+    "tepi_terbuka": 290000,
+    "tepi_lebih_dua": 4218,
+    "material": 3,
+    "peta": {
+      "tree_small_02_diff_1k.jpg": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "tree_small_02_nor_gl_1k.jpg": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "Non-Color",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "tree_small_02_arm_1k.jpg": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "Non-Color",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "tree_small_02_branch_diff_1k.jpg": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "tree_small_02_branch_nor_gl_1k.jpg": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "Non-Color",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "tree_small_02_branch_arm_1k.jpg": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "Non-Color",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "tree_small_02_leaves_diff_1k.jpg": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "sRGB",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "tree_small_02_leaves_nor_gl_1k.jpg": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "Non-Color",
+        "tertanam": true,
+        "tersambung": true
+      },
+      "tree_small_02_leaves_arm_1k.jpg": {
+        "px": [
+          1024,
+          1024
+        ],
+        "espace": "Non-Color",
+        "tertanam": true,
+        "tersambung": true
+      }
+    },
+    "uv": [
+      [
+        "UVMap",
+        0.0,
+        0.996068000793457
+      ]
+    ]
+  }
+}

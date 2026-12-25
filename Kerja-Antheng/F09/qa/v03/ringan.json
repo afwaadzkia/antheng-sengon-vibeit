@@ -1,0 +1,21 @@
+{
+  "objek": 775,
+  "mesh": 113,
+  "tris_dasar_unik": 43028,
+  "tris_dasar_tampil": 293640,
+  "bahan": 38,
+  "gambar": {
+    "concrete.jpg": [
+      512,
+      512
+    ],
+    "pebble.jpg": [
+      512,
+      512
+    ],
+    "wood.jpg": [
+      512,
+      512
+    ]
+  }
+}

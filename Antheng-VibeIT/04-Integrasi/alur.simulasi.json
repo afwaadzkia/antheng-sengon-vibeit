@@ -1,0 +1,37 @@
+{
+  "mode": "demo",
+  "time_zone": "Asia/Jakarta",
+  "clock": "fixed_fixture",
+  "request": {
+    "action_id": "sim-001",
+    "area_id": "area-a",
+    "party_size": 4,
+    "eta_minutes": 10,
+    "requested_at": "2026-12-25T11:40:00Z",
+    "respond_by": "2026-12-25T11:42:00Z"
+  },
+  "approval": {
+    "action_id": "sim-002",
+    "physical_mark_confirmed": true,
+    "confirmed_at": "2026-12-25T11:41:00Z",
+    "hold_until": "2026-12-25T11:56:00Z",
+    "arrival_code": "AN-4821"
+  },
+  "independent_cases": [
+    {
+      "action": "arrive",
+      "at": "2026-12-25T11:55:59Z",
+      "expected": "arrived"
+    },
+    {
+      "action": "arrive",
+      "at": "2026-12-25T11:56:00Z",
+      "expected": "expired"
+    },
+    {
+      "action": "cancel",
+      "at": "2026-12-25T11:45:00Z",
+      "expected": "cancelled"
+    }
+  ]
+}

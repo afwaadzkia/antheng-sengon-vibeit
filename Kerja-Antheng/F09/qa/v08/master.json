@@ -1,0 +1,297 @@
+{
+  "objek": 1032,
+  "mesh": 152,
+  "tris_dasar_unik": 2107520,
+  "tris_dasar_tampil": 8529631,
+  "bahan": 150,
+  "gambar": {
+    "american_walnut_veneer_Diffuse.jpg": [
+      1024,
+      1024
+    ],
+    "american_walnut_veneer_nor_gl.jpg": [
+      1024,
+      1024
+    ],
+    "american_walnut_veneer_Rough.jpg": [
+      1024,
+      1024
+    ],
+    "bem2_metallic_baseColor.png": [
+      8,
+      8
+    ],
+    "Brake_Discs_baseColor.png": [
+      512,
+      512
+    ],
+    "brushed_concrete_04_Diffuse.jpg": [
+      1024,
+      1024
+    ],
+    "brushed_concrete_04_nor_gl.jpg": [
+      1024,
+      1024
+    ],
+    "brushed_concrete_04_Rough.jpg": [
+      1024,
+      1024
+    ],
+    "Chain_baseColor.png": [
+      256,
+      256
+    ],
+    "cherry_veneer_Diffuse.jpg": [
+      1024,
+      1024
+    ],
+    "cherry_veneer_nor_gl.jpg": [
+      1024,
+      1024
+    ],
+    "cherry_veneer_Rough.jpg": [
+      1024,
+      1024
+    ],
+    "concrete_floor_03_Diffuse.jpg": [
+      1024,
+      1024
+    ],
+    "concrete_floor_03_nor_gl.jpg": [
+      1024,
+      1024
+    ],
+    "concrete_floor_03_Rough.jpg": [
+      1024,
+      1024
+    ],
+    "disco_de_freio_baseColor.png": [
+      1024,
+      1024
+    ],
+    "Display_baseColor.png": [
+      1024,
+      512
+    ],
+    "Exhaust_baseColor.png": [
+      1024,
+      1024
+    ],
+    "Front_End_baseColor.png": [
+      1024,
+      1024
+    ],
+    "Front_Tire_baseColor.png": [
+      512,
+      512
+    ],
+    "gravel_floor_02_Diffuse.jpg": [
+      1024,
+      1024
+    ],
+    "gravel_floor_02_nor_gl.jpg": [
+      1024,
+      1024
+    ],
+    "gravel_floor_02_Rough.jpg": [
+      1024,
+      1024
+    ],
+    "inox_copy1_0_baseColor.jpeg": [
+      128,
+      128
+    ],
+    "inox_copy1_baseColor.jpeg": [
+      128,
+      128
+    ],
+    "jacaranda_tree_branches_arm_1k.jpg": [
+      1024,
+      1024
+    ],
+    "jacaranda_tree_branches_diff_1k.jpg": [
+      1024,
+      1024
+    ],
+    "jacaranda_tree_branches_nor_gl_1k.jpg": [
+      1024,
+      1024
+    ],
+    "jacaranda_tree_leaves_arm_1k.jpg": [
+      1024,
+      1024
+    ],
+    "jacaranda_tree_leaves_diff_1k.jpg": [
+      1024,
+      1024
+    ],
+    "jacaranda_tree_leaves_nor_gl_1k.jpg": [
+      1024,
+      1024
+    ],
+    "jacaranda_tree_trunk_arm_1k.jpg": [
+      1024,
+      1024
+    ],
+    "jacaranda_tree_trunk_diff_1k.jpg": [
+      1024,
+      1024
+    ],
+    "jacaranda_tree_trunk_nor_gl_1k.jpg": [
+      1024,
+      1024
+    ],
+    "ko_copy_1_baseColor.jpeg": [
+      2048,
+      1024
+    ],
+    "ko_copy_baseColor.jpeg": [
+      2048,
+      1024
+    ],
+    "Lights_-_Plastic_baseColor.png": [
+      512,
+      512
+    ],
+    "logo_baseColor.png": [
+      512,
+      512
+    ],
+    "Main_Decals_baseColor.png": [
+      2048,
+      2048
+    ],
+    "Material.008_baseColor.jpeg": [
+      512,
+      512
+    ],
+    "material_baseColor.jpeg": [
+      2048,
+      2048
+    ],
+    "material_metallicRoughness.png": [
+      2048,
+      2048
+    ],
+    "material_normal.jpeg": [
+      2048,
+      2048
+    ],
+    "Mechanicals_baseColor.png": [
+      2048,
+      2048
+    ],
+    "Metal_Aluminum_Anodized_baseColor.jpeg": [
+      256,
+      256
+    ],
+    "metal_plate_02_Diffuse.jpg": [
+      1024,
+      1024
+    ],
+    "metal_plate_02_nor_gl.jpg": [
+      1024,
+      1024
+    ],
+    "metal_plate_02_Rough.jpg": [
+      1024,
+      1024
+    ],
+    "motor_yamaha_nmax_2_emissive.jpeg": [
+      512,
+      512
+    ],
+    "motor_yamaha_nmax_emissive.jpeg": [
+      512,
+      512
+    ],
+    "Muffler_baseColor.png": [
+      1024,
+      1024
+    ],
+    "polyhaven_kloofendal_48d_partly_cloudy_puresky.hdr": [
+      1024,
+      512
+    ],
+    "Rear_Tire_baseColor.png": [
+      512,
+      512
+    ],
+    "Rims_baseColor.png": [
+      512,
+      512
+    ],
+    "Sprocket_baseColor.png": [
+      1024,
+      1024
+    ],
+    "teak_veneer_Diffuse.jpg": [
+      1024,
+      1024
+    ],
+    "teak_veneer_nor_gl.jpg": [
+      1024,
+      1024
+    ],
+    "teak_veneer_Rough.jpg": [
+      1024,
+      1024
+    ],
+    "tree_small_02_arm_1k.jpg": [
+      1024,
+      1024
+    ],
+    "tree_small_02_branch_arm_1k.jpg": [
+      1024,
+      1024
+    ],
+    "tree_small_02_branch_diff_1k.jpg": [
+      1024,
+      1024
+    ],
+    "tree_small_02_branch_nor_gl_1k.jpg": [
+      1024,
+      1024
+    ],
+    "tree_small_02_diff_1k.jpg": [
+      1024,
+      1024
+    ],
+    "tree_small_02_leaves_arm_1k.jpg": [
+      1024,
+      1024
+    ],
+    "tree_small_02_leaves_diff_1k.jpg": [
+      1024,
+      1024
+    ],
+    "tree_small_02_leaves_nor_gl_1k.jpg": [
+      1024,
+      1024
+    ],
+    "tree_small_02_nor_gl_1k.jpg": [
+      1024,
+      1024
+    ],
+    "uni_hondaChromeLogo_alpha_baseColor.png": [
+      1024,
+      1024
+    ],
+    "white_plaster_02_Diffuse.jpg": [
+      1024,
+      1024
+    ],
+    "white_plaster_02_nor_gl.jpg": [
+      1024,
+      1024
+    ],
+    "white_plaster_02_Rough.jpg": [
+      1024,
+      1024
+    ],
+    "YAMAHA_MIO_SPORTY_CW_baseColor.jpeg": [
+      512,
+      256
+    ]
+  }
+}

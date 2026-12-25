@@ -1,0 +1,8 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "antheng-demo", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "developing/antheng-web", "run", "dev"], "port": 5173 },
+    { "name": "antheng-demo-preview", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "developing/antheng-web", "run", "preview:demo"], "port": 4173 },
+    { "name": "antheng-guide-preview", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "developing/antheng-web", "run", "preview:guide"], "port": 4174 }
+  ]
+}

@@ -1,0 +1,26 @@
+﻿parameter,nilai,satuan,status,ID bukti,titik awal,titik akhir,alasan,komponen terdampak,cara memeriksa ulang
+court_width,14,m,dugaan,TT-H01 TT-H03,tepi kiri kerikil,tepi kanan,lima sumbu contoh,baris dan sayap,Ukur tepi kiri kerikil ke tepi kanan dan foto kedua titik pada bidang sama
+court_depth,16,m,dugaan,TT-H01 TT-H04,nat pertama,nat akhir,dua lorong,lantai dan HIT,Ukur nat pertama ke nat akhir dan foto kedua titik pada bidang sama
+entry_width,3.2,m,dugaan,TT-D01 TT-D02,pagar kiri,pagar kanan,celah simulasi,ambang dan pagar,Ukur pagar kiri ke pagar kanan dan foto kedua titik pada bidang sama
+entry_offset,0,m,dugaan,TT-D01 TT-H01,pusat halaman,pusat masuk,garis pandang,tapak dan HIT,Ukur pusat halaman ke pusat masuk dan foto kedua titik pada bidang sama
+paver_pitch,0.4,m,dugaan,TT-H01 TT-H04,nat,nat berikut,pola persegi,paving,Ukur nat ke nat berikut dan foto kedua titik pada bidang sama
+gravel_inset,0.012,m,dugaan,TT-H04 TT-H07,paving,kerikil,bahan terpisah,kaki luar,Ukur paving ke kerikil dan foto kedua titik pada bidang sama
+walkway_width,2,m,dugaan,TT-H01 TT-H04,ambang,kerikil,jalur silang,tepi dan kursi,Ukur ambang ke kerikil dan foto kedua titik pada bidang sama
+terrace_level,0.12,m,dugaan,TT-B02 IG-R07,paving,lantai teduh,ada beda level,seluruh teras,Ukur paving ke lantai teduh dan foto kedua titik pada bidang sama
+bay_spacing,3.86,m,dugaan,TT-T01 TT-T06,sumbu 1,sumbu 2,modul utama,kolom rangka lampu,Ukur sumbu 1 ke sumbu 2 dan foto kedua titik pada bidang sama
+column_size,0.25,m,dugaan,IG-R07 TT-T02,sisi kolom,sisi lawan,profil persegi,struktur,Ukur sisi kolom ke sisi lawan dan foto kedua titik pada bidang sama
+eave_height,3.25,m,dugaan,TT-T01 TT-T06,lantai,kepala tiang,ruang bebas,atap perangkat,Ukur lantai ke kepala tiang dan foto kedua titik pada bidang sama
+roof_pitch,0.135,m/m,dugaan,TT-H02 IG-P02,tepi,naik per meter,arah lembar,penutup,Ukur tepi ke naik per meter dan foto kedua titik pada bidang sama
+overhang,0.42,m,dugaan,TT-H02 IG-R07,batas lantai,tepi atap,naungan,lis,Ukur batas lantai ke tepi atap dan foto kedua titik pada bidang sama
+seat_width,0.5,m,dugaan,TT-H02 TT-T02,kiri dudukan,kanan dudukan,pasangan,kursi,Ukur kiri dudukan ke kanan dudukan dan foto kedua titik pada bidang sama
+seat_height,0.36,m,dugaan,TT-T02 TT-H02,telapak,dudukan,postur rendah,kaki,Ukur telapak ke dudukan dan foto kedua titik pada bidang sama
+table_height,0.54,m,dugaan,TT-T03 TT-H01,lantai,atas daun,ruang lutut,meja,Ukur lantai ke atas daun dan foto kedua titik pada bidang sama
+row_pitch,2.48,m,dugaan,TT-H03 TT-T04,sumbu meja,sumbu berikut,barisan,grup dan HIT,Ukur sumbu meja ke sumbu berikut dan foto kedua titik pada bidang sama
+aisle_gap,0.6,m,dugaan,TT-H01 TT-H03,modul dasar,sumbu tambahan,ruang jalan,lorong,Ukur modul dasar ke sumbu tambahan dan foto kedua titik pada bidang sama
+counter_length,7.1,m,dugaan,TT-K01 TT-K02,ujung kiri,ujung kanan,ritme lis,panel dan antre,Ukur ujung kiri ke ujung kanan dan foto kedua titik pada bidang sama
+counter_depth,0.92,m,dugaan,TT-K03 TT-K05,muka,belakang,ruang baki,konter,Ukur muka ke belakang dan foto kedua titik pada bidang sama
+counter_height,1.02,m,dugaan,TT-K02 TT-K04,lantai,atas,relasi dengan sabuk,panel dispenser,Ukur lantai ke atas dan foto kedua titik pada bidang sama
+counter_offset,0,m,dugaan,TT-K06 TT-K01,sumbu teras,sumbu konter,belum ada ikatan,kasir,Ukur sumbu teras ke sumbu konter dan foto kedua titik pada bidang sama
+fence_pitch,0.155,m,dugaan,TT-B01 TT-D01,bilah,bilah berikut,pola celah,pagar,Ukur bilah ke bilah berikut dan foto kedua titik pada bidang sama
+sign_offset,6.1,m,dugaan,TT-D02 TT-D03,sumbu masuk,sumbu pelat,potongan depan,pelat jalan,Ukur sumbu masuk ke sumbu pelat dan foto kedua titik pada bidang sama
+parking_depth,4.6,m,dugaan,TT-D01 TT-D03,pagar,bibir saluran,lapisan parkir,alas jalan pohon,Ukur pagar ke bibir saluran dan foto kedua titik pada bidang sama

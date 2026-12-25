@@ -1,0 +1,39 @@
+{
+  "versi": "v10",
+  "bytes": 2676140,
+  "MB": 2.67614,
+  "nodes": 947,
+  "mesh": 178,
+  "primitif_unik": 397,
+  "material": 52,
+  "tri_unik": 60255,
+  "tri_tampil": 380656,
+  "images": [
+    {
+      "bufferView": 12,
+      "mimeType": "image/jpeg",
+      "name": "lod_wood"
+    },
+    {
+      "bufferView": 79,
+      "mimeType": "image/jpeg",
+      "name": "lod_concrete"
+    },
+    {
+      "bufferView": 272,
+      "mimeType": "image/jpeg",
+      "name": "lod_pebble"
+    }
+  ],
+  "extensions": [
+    "KHR_materials_emissive_strength"
+  ],
+  "kontrak": {
+    "AREA_A": 1,
+    "AREA_B": 1,
+    "HIT_A": 1,
+    "HIT_B": 1,
+    "ROOF_MAIN": 1,
+    "LANDMARK_CASHIER": 1
+  }
+}

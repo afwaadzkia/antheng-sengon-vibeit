@@ -1,0 +1,39 @@
+{
+  "versi": "v07",
+  "bytes": 2891920,
+  "MB": 2.89192,
+  "nodes": 829,
+  "mesh": 150,
+  "primitif_unik": 252,
+  "material": 45,
+  "tri_unik": 56229,
+  "tri_tampil": 303310,
+  "images": [
+    {
+      "bufferView": 12,
+      "mimeType": "image/jpeg",
+      "name": "concrete"
+    },
+    {
+      "bufferView": 97,
+      "mimeType": "image/jpeg",
+      "name": "wood"
+    },
+    {
+      "bufferView": 208,
+      "mimeType": "image/jpeg",
+      "name": "pebble"
+    }
+  ],
+  "extensions": [
+    "KHR_materials_emissive_strength"
+  ],
+  "kontrak": {
+    "AREA_A": 1,
+    "AREA_B": 1,
+    "HIT_A": 1,
+    "HIT_B": 1,
+    "ROOF_MAIN": 1,
+    "LANDMARK_CASHIER": 1
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "antheng-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "vite --mode demo --port 5173",
+    "dev:guide": "vite --mode guide --port 5174",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.node.json",
+    "test": "node --test \"tests/unit/*.test.ts\"",
+    "test:browser": "node tests/browser/run.mjs",
+    "build": "npm run typecheck && npm run build:demo && npm run build:guide && npm run check:dist",
+    "build:demo": "vite build --mode demo",
+    "build:guide": "vite build --mode guide",
+    "check:dist": "node scripts/check-dist.mjs",
+    "preview:demo": "vite preview --mode demo --port 4173",
+    "preview:guide": "vite preview --mode guide --port 4174"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.188.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}

@@ -1,0 +1,531 @@
+00:01.797  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Bersih Ninja 8951 8951 8926 0.1986166079336498
+Bersih NMAX 84660 42330 42330 0.15271062784422895
+Bersih PCX2 463851 463824 463820 0.2406885742359953
+PERMUKAAN PH_jacaranda_tree_master 649818
+PERMUKAAN Asli_NMAX 42330
+PERMUKAAN Asli_R1 92768
+PERMUKAAN PH_tree_small_02_master 467022
+TOPO ['HIT_B', 40, 160, 0, 0, 0, 24]
+PERMUKAAN Asli_CVO 242092
+PERMUKAAN Asli_Ninja 8926
+TOPO ['HIT_A', 40, 160, 0, 0, 0, 40]
+PERMUKAAN Asli_PCX2 463820
+PERMUKAAN Asli_M3 6618
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpk4f87zsf\textures\bem2_metallic_baseColor.png' cannot be made relative for Image 'bem2_metallic_baseColor.png'
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpxoh9yz9s\textures\Brake_Discs_baseColor.png' cannot be made relative for Image 'Brake_Discs_baseColor.png'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpxoh9yz9s\textures\Chain_baseColor.png' cannot be made relative for Image 'Chain_baseColor.png'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpdx0_ljdt\textures\disco_de_freio_baseColor.png' cannot be made relative for Image 'disco_de_freio_baseColor.png'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpxoh9yz9s\textures\Display_baseColor.png' cannot be made relative for Image 'Display_baseColor.png'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpxoh9yz9s\textures\Exhaust_baseColor.png' cannot be made relative for Image 'Exhaust_baseColor.png'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpxoh9yz9s\textures\Front_End_baseColor.png' cannot be made relative for Image 'Front_End_baseColor.png'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpxoh9yz9s\textures\Front_Tire_baseColor.png' cannot be made relative for Image 'Front_Tire_baseColor.png'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpbrhan5rq\textures\inox_copy1_0_baseColor.jpeg' cannot be made relative for Image 'inox_copy1_0_baseColor.jpeg'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpbrhan5rq\textures\inox_copy1_baseColor.jpeg' cannot be made relative for Image 'inox_copy1_baseColor.jpeg'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpbrhan5rq\textures\ko_copy_1_baseColor.jpeg' cannot be made relative for Image 'ko_copy_1_baseColor.jpeg'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpbrhan5rq\textures\ko_copy_baseColor.jpeg' cannot be made relative for Image 'ko_copy_baseColor.jpeg'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpxoh9yz9s\textures\Lights_-_Plastic_baseColor.png' cannot be made relative for Image 'Lights_-_Plastic_baseColor.png'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpdx0_ljdt\textures\logo_baseColor.png' cannot be made relative for Image 'logo_baseColor.png'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpxoh9yz9s\textures\Main_Decals_baseColor.png' cannot be made relative for Image 'Main_Decals_baseColor.png'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpdx0_ljdt\textures\Material.008_baseColor.jpeg' cannot be made relative for Image 'Material.008_baseColor.jpeg'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpk4zexrbn\textures\material_baseColor.jpeg' cannot be made relative for Image 'material_baseColor.jpeg'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpk4zexrbn\textures\material_metallicRoughness.png' cannot be made relative for Image 'material_metallicRoughness.png'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpk4zexrbn\textures\material_normal.jpeg' cannot be made relative for Image 'material_normal.jpeg'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpxoh9yz9s\textures\Mechanicals_baseColor.png' cannot be made relative for Image 'Mechanicals_baseColor.png'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpbrhan5rq\textures\Metal_Aluminum_Anodized_baseColor.jpeg' cannot be made relative for Image 'Metal_Aluminum_Anodized_baseColor.jpeg'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpbrhan5rq\textures\motor_yamaha_nmax_2_emissive.jpeg' cannot be made relative for Image 'motor_yamaha_nmax_2_emissive.jpeg'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpbrhan5rq\textures\motor_yamaha_nmax_emissive.jpeg' cannot be made relative for Image 'motor_yamaha_nmax_emissive.jpeg'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpxoh9yz9s\textures\Muffler_baseColor.png' cannot be made relative for Image 'Muffler_baseColor.png'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpxoh9yz9s\textures\Rear_Tire_baseColor.png' cannot be made relative for Image 'Rear_Tire_baseColor.png'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpxoh9yz9s\textures\Rims_baseColor.png' cannot be made relative for Image 'Rims_baseColor.png'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpxoh9yz9s\textures\Sprocket_baseColor.png' cannot be made relative for Image 'Sprocket_baseColor.png'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpdx0_ljdt\textures\uni_hondaChromeLogo_alpha_baseColor.png' cannot be made relative for Image 'uni_hondaChromeLogo_alpha_baseColor.png'
+00:16.609  reports          | WARNING Path 'C:\Users\AFWA\AppData\Local\Temp\tmpbrhan5rq\textures\YAMAHA_MIO_SPORTY_CW_baseColor.jpeg' cannot be made relative for Image 'YAMAHA_MIO_SPORTY_CW_baseColor.jpeg'
+Info: Saved as "antheng-final-v10.blend"
+Info: Saved as "antheng-web-v10.blend"
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+22:39:14 | INFO: Starting glTF 2.0 export
+22:39:14 | INFO: Extracting primitive: Lite_Bingkai_lorong
+22:39:14 | INFO: Primitives created: 4
+22:39:14 | INFO: Extracting primitive: Lite_Galeri_ujung_U11
+22:39:14 | INFO: Primitives created: 6
+22:39:14 | INFO: Extracting primitive: Lite_Gerabah_U11
+22:39:14 | INFO: Primitives created: 3
+22:39:14 | INFO: Extracting primitive: Lite_Lapisan_ruang_servis
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: Lite_Lis_dinding_putih
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: Lite_Nat_galeri
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: PH_tree_small_02_web
+22:39:14 | INFO: Primitives created: 3
+22:39:14 | INFO: Extracting primitive: Lite_Celah_saluran
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((1.0399999999999991, 0.18, 1.0900000000000003), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((1.04, 0.045, 2.28), 'slate')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((0.9400000000000013, 0.18, 3.37), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((5.611000000000001, 0.18, 3.37), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((12.5, 2.1999999999999993, 0.1), 'concrete')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((6.5, 0.168, 3.85), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((10.6, 0.2, 0.38), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((4.8, 0.33999999999999986, 0.09), 'tile')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Kisi_depan_0
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: Kisi_depan_1
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: ((14.0, 2, 0.065), 'grout')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Papan_dua_kaki
+22:39:14 | INFO: Primitives created: 3
+22:39:14 | INFO: Extracting primitive: Lite_Paving_1
+22:39:14 | INFO: Primitives created: 4
+22:39:14 | INFO: Extracting primitive: ((1.825, 0.065, 0.7200000000000002), 'Panel_susu')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((2.077715180071888, 0.055, 2.798), 'Panel_susu')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((2.0777153929339742, 0.055, 2.798), 'Panel_susu_B')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((2.0777147724212433, 0.055, 2.798), 'Panel_susu')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((1.4336231229270506, 0.055, 2.798), 'Panel_susu')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((1.433623637008707, 0.055, 2.798), 'Panel_susu_B')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((2.0462498664855957, 0.055, 2.798), 'Panel_susu')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((2.046250343322754, 0.055, 2.798), 'Panel_susu_B')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((2.0462493896484375, 0.055, 2.798), 'Panel_susu')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((6.233145273455449, 0.085, 0.067), 'alloy')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((2.8672468257895063, 0.085, 0.067), 'alloy')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((8.185, 0.085, 0.067), 'alloy')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((3.66, 0.091, 0.064), 'alloy')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((0.047, 0.084, 0.7200000000000002), 'Profil_pintu')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((0.065, 0.087, 2.93), 'Profil_pintu')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Lite_Chair_Outdoor
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Lite_Stool
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: Lite_Table_Outdoor
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Lite_Chair_Bench
+22:39:14 | INFO: Primitives created: 3
+22:39:14 | INFO: Extracting primitive: Lite_Chair_Metal
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Lite_Chair_Panel
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: Lite_Table_Bench
+22:39:14 | INFO: Primitives created: 4
+22:39:14 | INFO: Extracting primitive: Lite_Table_Metal
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: Lite_Table_Panel
+22:39:14 | INFO: Primitives created: 4
+22:39:14 | INFO: Extracting primitive: ((20, 0.15, 2.62), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Lite_Batu_saluran
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((38.5, 0.3100000000000005, 0.23), 'concrete')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((26.0, 0.027, 0.036), 'tile')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((1.35, 0.1, 2.04), 'void')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((1.02, 0.11, 1.55), 'ochre')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((1.052, 0.07, 1.58), 'warm')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Lite_Rak_R07
+22:39:14 | INFO: Primitives created: 4
+22:39:14 | INFO: Extracting primitive: ((1.68, 0.57, 0.156), 'tile')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((0.156, 10.828, 3.5900000000000003), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((0.18, 12.84, 3.85), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((12.5, 0.18, 3.37), 'concrete')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((7.850000000000001, 11, 0.1), 'tile2')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((38.5, 0.33999999999999986, 0.05), 'void')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Dudukan_jalan_dugaan
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: ((4.649999999999999, 11, 0.1), 'concrete')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((0.25, 0.25, 3.37), 'concrete')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((0.16, 11, 3.37), 'wood')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((14.0, 22, 0.08800000000000001), 'pebble')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: HIT_A
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: HIT_B
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Batas_kaca_dugaan
+22:39:14 | INFO: Primitives created: 4
+22:39:14 | INFO: Extracting primitive: ((0.176, 17.8, 3.25), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((6.24, 0.17, 3.25), 'concrete')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Lis_indoor_dugaan
+22:39:14 | INFO: Primitives created: 3
+22:39:14 | INFO: Extracting primitive: Lite_Kursi_U11
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: Lite_Batang_U11
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: Lite_Meja_jendela_U11
+22:39:14 | INFO: Primitives created: 4
+22:39:14 | INFO: Extracting primitive: Lite_Meja_U11
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: Lite_Panel_tinggi_U11
+22:39:14 | INFO: Primitives created: 6
+22:39:14 | INFO: Extracting primitive: Lite_Relief_bukit_konsep_U11
+22:39:14 | INFO: Primitives created: 10
+22:39:14 | INFO: Extracting primitive: Lite_Sofa_U11
+22:39:14 | INFO: Primitives created: 4
+22:39:14 | INFO: Extracting primitive: Lite_Tepi_masuk_U11
+22:39:14 | INFO: Primitives created: 4
+22:39:14 | INFO: Extracting primitive: Lite_Tinggi_U11
+22:39:14 | INFO: Primitives created: 3
+22:39:14 | INFO: Extracting primitive: Lite_Triptych_kopi_U11
+22:39:14 | INFO: Primitives created: 3
+22:39:14 | INFO: Extracting primitive: LOD_M3
+22:39:14 | INFO: Primitives created: 9
+22:39:14 | INFO: Extracting primitive: LOD_CVO
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | WARNING: Mesh LOD_Ninja is not valid, and may be exported wrongly
+22:39:14 | INFO: Extracting primitive: LOD_Ninja
+22:39:14 | INFO: Primitives created: 6
+22:39:14 | WARNING: Mesh LOD_NMAX is not valid, and may be exported wrongly
+22:39:14 | INFO: Extracting primitive: LOD_NMAX
+22:39:14 | INFO: Primitives created: 19
+22:39:14 | WARNING: Mesh LOD_PCX2 is not valid, and may be exported wrongly
+22:39:14 | INFO: Extracting primitive: LOD_PCX2
+22:39:14 | INFO: Primitives created: 28
+22:39:14 | WARNING: Mesh LOD_R1 is not valid, and may be exported wrongly
+22:39:14 | INFO: Extracting primitive: LOD_R1
+22:39:14 | INFO: Primitives created: 22
+22:39:14 | INFO: Extracting primitive: Lite_Baki
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: Lite_Roti0
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: Lite_Roti1
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: Lite_Bangku_depan_kasir
+22:39:14 | INFO: Primitives created: 3
+22:39:14 | INFO: Extracting primitive: Lite_Bilah_muka_kasir
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: Lite_bottle
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: Kasir_tujuh_panel
+22:39:14 | INFO: Primitives created: 5
+22:39:14 | INFO: Extracting primitive: Lite_Kipas_meja
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: Lite_Kotak_bertutup
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: Lite_Kredensa_kasir_U11
+22:39:14 | INFO: Primitives created: 4
+22:39:14 | INFO: Extracting primitive: Panel_belakang_netral
+22:39:14 | INFO: Primitives created: 5
+22:39:14 | INFO: Extracting primitive: Lite_pump
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: Lite_terminal
+22:39:14 | INFO: Primitives created: 3
+22:39:14 | INFO: Extracting primitive: Sabuk_1
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Sabuk_2
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Sabuk_3
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Lite_Tiang
+22:39:14 | INFO: Primitives created: 3
+22:39:14 | INFO: Extracting primitive: Lite_Cup
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: ((6.0, 26, 0.22), 'concrete')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((6.5, 17.8, 0.1), 'tile')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((6.0, 17.8, 0.1), 'concrete')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((38.5, 4.6, 0.065), 'grout')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Lite_Paving_0
+22:39:14 | INFO: Primitives created: 4
+22:39:14 | INFO: Extracting primitive: Lite_Paving_2
+22:39:14 | INFO: Primitives created: 4
+22:39:14 | INFO: Extracting primitive: Penanda_halaman_tanpa_teks
+22:39:14 | INFO: Primitives created: 4
+22:39:14 | INFO: Extracting primitive: PH_jacaranda_tree_web
+22:39:14 | INFO: Primitives created: 3
+22:39:14 | INFO: Extracting primitive: ((38.5, 15.6, 0.48), 'concrete')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((38.5, 0.6500000000000004, 0.48), 'foundation')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((38.5, 36.25, 0.42), 'base')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((6.0, 0.17, 0.74), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((0.157, 11, 0.165), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((12.5, 0.07, 0.38), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((12.5, 13.2, 0.13), 'sheet')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((0.8, 2.1999999999999993, 0.132), 'sheet')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((0.083, 2.1999999999999993, 0.357), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((0.84, 0.094, 0.526), 'sheet')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((0.072, 13.2, 0.297), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((13.3, 0.059, 0.6900000000000004), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((0.8, 2.1999999999999993, 0.053), 'white')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((12.5, 13.2, 0.054), 'white')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Lite_Seng_atas_dapur
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Lite_Seng_bordes
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Lite_Tanam
+22:39:14 | INFO: Primitives created: 3
+22:39:14 | INFO: Extracting primitive: Lite_Kap_U11
+22:39:14 | INFO: Primitives created: 4
+22:39:14 | INFO: Extracting primitive: Lite_Plafon_kisi_kayu_U11
+22:39:14 | INFO: Primitives created: 3
+22:39:14 | INFO: Extracting primitive: ((6.5, 0.072, 0.316), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((0.078, 17.8, 0.324), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((6.5, 17.8, 0.188), 'white')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Lite_Seng_indoor
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((6.5, 17.8, 0.158), 'sheet')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((0.2, 17.8, 0.22), 'alloy')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((0.193, 17.8, 0.12), 'sheet')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Lite_Garis_sel
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: ((0.097, 17.8, 0.4), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((6, 0.1, 0.4), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((6, 17.8, 0.116), 'sheet')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Rusuk_sel
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: ((0.112, 17.8, 0.045), 'sheet')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Lite_Sorot
+22:39:14 | INFO: Primitives created: 4
+22:39:14 | INFO: Extracting primitive: ((6, 0.114, 0.05), 'sheet')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((6, 0.153, 0.75), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Lite_Ambang_cahaya_U11
+22:39:14 | INFO: Primitives created: 2
+22:39:14 | INFO: Extracting primitive: ((30.65, 0.22, 0.22), 'plaster')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((26.24, 5.691162443648924, 0.083), 'sheet')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Lite_Rusuk
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Kisi_pijar
+22:39:14 | INFO: Primitives created: 3
+22:39:14 | INFO: Extracting primitive: ((26.16, 0.083, 0.42), 'white')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((26.14, 11.12, 0.094), 'white')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: ((0.164, 11, 0.22), 'wood')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Lite_Talang_ruang_depan
+22:39:14 | INFO: Primitives created: 3
+22:39:14 | INFO: Extracting primitive: ((26.255, 0.205, 0.077), 'sheet')
+22:39:14 | INFO: Primitives created: 1
+22:39:14 | INFO: Extracting primitive: Gable
+22:39:14 | INFO: Primitives created: 1
+22:39:15 | INFO: Extracting primitive: ((0.21, 26, 0.22), 'plaster')
+22:39:15 | INFO: Primitives created: 1
+22:39:15 | INFO: Extracting primitive: Lite_Grid_rusuk_sambungan
+22:39:15 | INFO: Primitives created: 2
+22:39:15 | INFO: Extracting primitive: Lite_Hub
+22:39:15 | INFO: Primitives created: 2
+22:39:15 | INFO: Extracting primitive: Rotor
+22:39:15 | INFO: Primitives created: 1
+22:39:15 | INFO: Extracting primitive: Lite_Lis_Baja
+22:39:15 | INFO: Primitives created: 2
+22:39:15 | INFO: Extracting primitive: ((5.98, 0.152, 0.936), 'plaster')
+22:39:16 | INFO: Primitives created: 1
+22:39:16 | INFO: Extracting primitive: ((6.478238100749308, 26.24, 0.09), 'sheet')
+22:39:16 | INFO: Primitives created: 1
+22:39:16 | INFO: Extracting primitive: Lite_Talang_teras
+22:39:16 | INFO: Primitives created: 2
+22:39:16 | INFO: Extracting primitive: Blok
+22:39:16 | INFO: Primitives created: 3
+22:39:16 | INFO: Extracting primitive: ((0.25, 0.25, 3.25), 'concrete')
+22:39:17 | INFO: Primitives created: 1
+22:39:17 | INFO: Extracting primitive: ((6, 0.15, 2.5), 'plaster')
+22:39:17 | INFO: Primitives created: 1
+22:39:17 | INFO: Extracting primitive: Lite_Ambang_baja_U11
+22:39:17 | INFO: Primitives created: 2
+22:39:17 | INFO: Extracting primitive: Lite_Cermin_cembung
+22:39:17 | INFO: Primitives created: 4
+22:39:17 | INFO: Extracting primitive: Jendela_menerus
+22:39:17 | INFO: Primitives created: 5
+22:39:17 | INFO: Extracting primitive: ((38.5, 35.6, 0.17), 'foundation')
+22:39:17 | INFO: Primitives created: 1
+22:39:17 | INFO: Extracting primitive: ((26.0, 11, 0.1), 'concrete')
+22:39:17 | INFO: Primitives created: 1
+22:39:17 | INFO: Extracting primitive: ((1.94, 0.32, 0.31999999999999995), 'tile')
+22:39:17 | INFO: Primitives created: 1
+22:39:17 | INFO: Extracting primitive: ((1.94, 0.32, 0.15999999999999998), 'tile')
+22:39:17 | INFO: Primitives created: 1
+22:39:17 | INFO: Extracting primitive: Bordes_ujung_kasir
+22:39:17 | INFO: Primitives created: 1
+22:39:17 | INFO: Extracting primitive: ((1.915, 0.028, 0.002), 'grout')
+22:39:18 | INFO: Primitives created: 1
+22:39:18 | INFO: Finished glTF 2.0 export in 4.047175884246826 s
+
+GLB 2676180
+00:21.828  blend            | Read blend: "D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\antheng-final-v10.blend"
+RENDER TERBUKA
+00:38.219  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\TERBUKA.png'
+RENDER TERTUTUP
+00:57.922  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\TERTUTUP.png'
+RENDER NUANSA
+01:32.844  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\NUANSA.png'
+RENDER DUDUK
+02:06.516  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\DUDUK.png'
+RENDER JENDELA
+02:17.516  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\JENDELA.png'
+RENDER RELIEF
+02:26.406  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\RELIEF.png'
+RENDER AMBANG_INDOOR
+02:35.297  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\AMBANG_INDOOR.png'
+RENDER CASA
+02:44.516  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\CASA.png'
+RENDER MEJA_KOPI
+02:53.219  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\MEJA_KOPI.png'
+RENDER SUDUT_TERAS
+03:00.250  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\SUDUT_TERAS.png'
+RENDER GALERI
+03:08.703  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\GALERI.png'
+RENDER RINCIAN
+03:16.031  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\RINCIAN.png'
+RENDER BATAS_DAPUR
+03:33.766  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\BATAS_DAPUR.png'
+RENDER DALAM
+03:58.766  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\DALAM.png'
+RENDER BAGGER
+04:24.641  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\BAGGER.png'
+RENDER SKUTER
+04:38.953  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\SKUTER.png'
+RENDER CVO
+04:56.344  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\CVO.png'
+RENDER CVO_PROFIL
+05:13.422  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\CVO_PROFIL.png'
+RENDER DEPAN_ATAS
+05:22.672  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\DEPAN_ATAS.png'
+RENDER TOP
+05:34.156  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\TOP.png'
+RENDER ATAP
+05:44.109  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\ATAP.png'
+RENDER NAUNGAN
+05:49.641  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\NAUNGAN.png'
+RENDER PARKIR
+05:54.734  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\PARKIR.png'
+RENDER MOBIL
+06:00.016  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\MOBIL.png'
+RENDER PARKIR_TIMUR
+06:06.359  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\PARKIR_TIMUR.png'
+RENDER PARKIR_DUA
+06:16.453  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\PARKIR_DUA.png'
+RENDER TAMAN
+06:21.719  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\TAMAN.png'
+RENDER TANGGA
+06:26.906  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\TANGGA.png'
+RENDER ARAH_TURUN
+06:32.141  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\ARAH_TURUN.png'
+RENDER AKSON_TANGGA
+06:38.516  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\AKSON_TANGGA.png'
+RENDER PONDASI
+06:43.906  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\PONDASI.png'
+RENDER AKSES_KM
+06:49.156  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\AKSES_KM.png'
+RENDER PINTU
+06:54.234  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\PINTU.png'
+RENDER PINTU_SERONG
+06:59.500  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\PINTU_SERONG.png'
+RENDER ENTRY
+07:05.109  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\ENTRY.png'
+RENDER KELUAR
+07:10.187  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\KELUAR.png'
+RENDER TAPAK
+07:16.797  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\TAPAK.png'
+RENDER DAPUR
+07:22.344  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\DAPUR.png'
+RENDER CASHIER
+07:28.016  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\CASHIER.png'
+RENDER WHITE
+07:33.281  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\WHITE.png'
+RENDER STEEL
+07:38.484  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\STEEL.png'
+RENDER COURT
+07:43.250  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\COURT.png'
+RENDER DETAIL
+07:48.109  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\DETAIL.png'
+RENDER PANEL
+07:53.453  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\PANEL.png'
+RENDER TRAY
+07:58.969  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\TRAY.png'
+RENDER MIRROR
+08:04.219  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\MIRROR.png'
+RENDER JOINT
+08:09.062  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\JOINT.png'
+RENDER SIGN
+08:14.172  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\SIGN.png'
+RENDER FRONT
+08:18.281  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\FRONT.png'
+RENDER CORNER
+08:22.859  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\CORNER.png'
+RENDER SAMBUNG
+08:28.016  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\SAMBUNG.png'
+RENDER SELASAR
+08:32.922  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\SELASAR.png'
+RENDER K06
+08:38.125  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\K06.png'
+RENDER MALAM_INDOOR
+08:53.453  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\MALAM_INDOOR.png'
+RENDER MALAM_GALERI
+09:01.203  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\MALAM_GALERI.png'
+RENDER MALAM_KASIR
+09:09.750  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\MALAM_KASIR.png'
+RENDER MALAM_HALAMAN
+09:16.094  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\MALAM_HALAMAN.png'
+RENDER MALAM
+09:22.906  render           | Saved: 'D:\Antheng\Antheng-Sengon-React-VibeIT\Kerja-Antheng\F09\preview\v10\MALAM.png'
+
+Blender quit

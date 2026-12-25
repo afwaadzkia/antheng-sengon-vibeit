@@ -1,0 +1,92 @@
+[
+  {
+    "Kipas_gantung_3": [
+      3.51,
+      false
+    ],
+    "Column_Steel_1_01": [
+      1.745,
+      false
+    ],
+    "Plafon_putih": [
+      3.637,
+      false
+    ],
+    "Kisi_pijar": [
+      3.43,
+      false
+    ],
+    "Kasir_tujuh_panel": [
+      0.0,
+      false
+    ],
+    "HIT_A": [
+      0.0,
+      true
+    ],
+    "HIT_B": [
+      0.0,
+      true
+    ]
+  },
+  {
+    "Kipas_gantung_3": [
+      9.51,
+      false
+    ],
+    "Column_Steel_1_01": [
+      1.745,
+      false
+    ],
+    "Plafon_putih": [
+      9.637,
+      false
+    ],
+    "Kisi_pijar": [
+      9.43,
+      false
+    ],
+    "Kasir_tujuh_panel": [
+      0.0,
+      false
+    ],
+    "HIT_A": [
+      0.0,
+      true
+    ],
+    "HIT_B": [
+      0.0,
+      true
+    ]
+  },
+  {
+    "Kipas_gantung_3": [
+      3.51,
+      true
+    ],
+    "Column_Steel_1_01": [
+      1.745,
+      false
+    ],
+    "Plafon_putih": [
+      3.637,
+      true
+    ],
+    "Kisi_pijar": [
+      3.43,
+      true
+    ],
+    "Kasir_tujuh_panel": [
+      0.0,
+      false
+    ],
+    "HIT_A": [
+      0.0,
+      true
+    ],
+    "HIT_B": [
+      0.0,
+      true
+    ]
+  }
+]
